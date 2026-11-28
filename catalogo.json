@@ -901,13 +901,13 @@
       "nome": "Nexus Cockpit C6",
       "autor": "Cildo Jr",
       "descricao": "Visual Nexus Cockpit com as telas do Scania Smart Dash: o centro troca de página (mídia, motor e consumo, hodômetro de viagem, tempo de direção, combustível e AdBlue, pressões, suspensão e componentes, nível de carga, notificações, mapa e modo simples) enquanto os relógios, luzes e barras ficam fixos. Velocímetro com limite de velocidade, conta-giros com marcha, arcos de combustível e temperatura.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-11-28",
       "jogos": "ETS2",
-      "tamanhoMB": 2.3,
-      "miniatura": "miniaturas/nexus_scania_cockpit.jpg",
+      "tamanhoMB": 3.3,
+      "miniatura": "miniaturas/nexus_cockpit_c6.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_scania_cockpit.simhubdash",
-      "novidades": "Versão 1.4 (teste): Nexus Central (CarPlay) na primeira página, sempre ligada por trás (a música e o vídeo não recarregam ao trocar de página); ícones da dock e abas abrem Música, Mapa, Spotify, a tela inicial e os Ajustes da central. Página Motor e consumo com três mostradores e entrada animada. As transições e a central na página aparecem no app novo (branch scania-paginas)."
+      "novidades": "Versão 1.5: miniatura nova e prévia dentro do painel (aparece na grade de painéis instalados). Nexus Central (CarPlay) na primeira página, sempre ligada por trás (a música e o vídeo não recarregam ao trocar de página); ícones da dock e abas abrem Música, Mapa, Spotify, a tela inicial e os Ajustes da central. Página Motor e consumo com três mostradores e entrada animada. As transições e a central na página aparecem no app novo (branch scania-paginas)."
     }
   ],
   "abas": [
