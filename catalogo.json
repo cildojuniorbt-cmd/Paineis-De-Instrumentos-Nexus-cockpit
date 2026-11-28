@@ -901,13 +901,13 @@
       "nome": "Nexus Scania Cockpit",
       "autor": "Cildo Jr",
       "descricao": "Visual Nexus Cockpit com as telas do Scania Smart Dash: o centro troca de página (mídia, motor e consumo, hodômetro de viagem, tempo de direção, combustível e AdBlue, pressões, suspensão e componentes, nível de carga, notificações, mapa e modo simples) enquanto os relógios, luzes e barras ficam fixos. Velocímetro com limite de velocidade, conta-giros com marcha, arcos de combustível e temperatura.",
-      "versao": "1.2",
+      "versao": "1.3",
       "atualizado": "2026-11-28",
       "jogos": "ETS2",
-      "tamanhoMB": 2.2,
+      "tamanhoMB": 2.3,
       "miniatura": "miniaturas/nexus_scania_cockpit.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_scania_cockpit.simhubdash",
-      "novidades": "Versão 1.2: luzes-espia no padrão real dos caminhões (setas, farol baixo e alto, cruise, freio de estacionamento, pressão do ar, óleo, temperatura, combustível, bloqueio do diferencial, eixo levantado e retarder), alinhadas no recorte de cima e apagadas quando desligadas. Setas de troca de página centralizadas ao lado do conteúdo. Para a troca só do miolo e para tempo de direção, rumo, hora do jogo e temperatura externa, use o app com as camadas fixas (branch scania-paginas)."
+      "novidades": "Versão 1.3 (teste): página Motor e consumo redesenhada com três mostradores circulares (óleo, água e pressão do óleo) e faixa de consumo, com entrada animada por elemento. Transições configuradas no painel (profundidade nesta página, deslizar nas outras): aparecem no app novo (branch scania-paginas). No app atual o painel funciona normalmente, sem animação."
     }
   ],
   "abas": [
