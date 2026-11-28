@@ -833,7 +833,7 @@
     },
     {
       "id": "nexus_cockpit_a65",
-      "nome": "Nexus Cockpit A65",
+      "nome": "Nexus Cockpit C1",
       "autor": "Cildo Jr",
       "descricao": "Painel Nexus Cockpit com central multimídia estilo CarPlay (Música, YouTube, Mapa ao vivo e mais), conta-giros com traços que acendem, velocidade, marcha, status do caminhão (motor, cabine, chassi e rodas), água, óleo, ar e bateria com barrinhas, combustível em 6 segmentos, odômetro, autonomia, carga, distância e consumo. Setas, pisca-alerta e luzes de alerta. 4 modos de condução: as faixas e detalhes mudam de cor com o modo.",
       "versao": "2.5",
@@ -846,7 +846,7 @@
     },
     {
       "id": "nexus_cockpit_a66",
-      "nome": "Nexus Cockpit A66",
+      "nome": "Nexus Cockpit C2",
       "autor": "Cildo Jr",
       "descricao": "Painel imersivo: o mapa ao vivo ocupa a tela toda atrás de uma moldura de vidro com dois mostradores (marcha, RPM e temperatura; velocidade e combustível), 14 luzes reais, hora, data, cruise e distância/tempo até o destino. A barra de apps da Nexus Central fica embaixo: Música, Rádio e Spotify abrem um card no meio com o mapa desfocado atrás, o YouTube abre em janela ou em tela cheia, e o Mapa volta para o mapa em tela cheia. 4 modos de condução.",
       "versao": "1.1",
@@ -859,7 +859,7 @@
     },
     {
       "id": "nexus_cockpit_a67",
-      "nome": "Nexus Cockpit A67",
+      "nome": "Nexus Cockpit C3",
       "autor": "Cildo Jr",
       "descricao": "Painel Nexus Cockpit em estilo esportivo com caminhão em destaque e central multimídia Nexus (Música, YouTube, Mapa e mais): velocidade, rpm, marcha (PRN D), combustível e AdBlue com barrinhas, água e pressão do óleo, carga, eixos, distância, tempo restante e hora de chegada. Setas, pisca-alerta e luzes reais do caminhão. 4 modos de condução.",
       "versao": "1.0",
@@ -872,7 +872,7 @@
     },
     {
       "id": "nexus_cockpit_a68",
-      "nome": "Nexus Cockpit A68",
+      "nome": "Nexus Cockpit C4",
       "autor": "Cildo Jr",
       "descricao": "Painel Nexus Cockpit em visual claro com conta-giros e velocímetro de anel aceso e central multimídia Nexus no meio: marcha, rpm, temperatura e combustível com barrinhas, distância e tempo até o destino. Setas, pisca-alerta e luzes reais do caminhão. 4 modos de condução.",
       "versao": "1.0",
@@ -885,7 +885,7 @@
     },
     {
       "id": "nexus_cockpit_a69",
-      "nome": "Nexus Cockpit A69",
+      "nome": "Nexus Cockpit C5",
       "autor": "Cildo Jr",
       "descricao": "Painel Nexus Cockpit com mostradores em leque que acendem do zero até o valor real e central multimídia Nexus no meio: velocidade, rpm, marcha, combustível, temperatura, autonomia, carga, eixos, distância, tempo restante e hora de chegada. Setas, pisca-alerta e luzes reais do caminhão. 4 modos de condução.",
       "versao": "1.0",
@@ -898,7 +898,7 @@
     },
     {
       "id": "nexus_scania_cockpit",
-      "nome": "Nexus Scania Cockpit",
+      "nome": "Nexus Cockpit C6",
       "autor": "Cildo Jr",
       "descricao": "Visual Nexus Cockpit com as telas do Scania Smart Dash: o centro troca de página (mídia, motor e consumo, hodômetro de viagem, tempo de direção, combustível e AdBlue, pressões, suspensão e componentes, nível de carga, notificações, mapa e modo simples) enquanto os relógios, luzes e barras ficam fixos. Velocímetro com limite de velocidade, conta-giros com marcha, arcos de combustível e temperatura.",
       "versao": "1.3",
