@@ -913,14 +913,14 @@
       "id": "nexus_cockpit_c7",
       "nome": "Nexus Cockpit C7",
       "autor": "Cildo Jr",
-      "descricao": "Painel premium cinza e branco com quatro vistas: Clássica (relógios grandes e mapa no meio), Mapa em tela cheia (relógios encolhem para os cantos), Central (Nexus Central grande) e Esportiva (conta-giros no centro). Os relógios deslizam e mudam de tamanho entre as vistas; toque nas vistas embaixo ou no conta-giros para trocar.",
-      "versao": "1.0",
+      "descricao": "Painel preto e vermelho com quatro vistas: Clássica (relógios grandes, mapa e viagem no meio), Mapa em tela cheia (relógios encolhem para os cantos), Central (Nexus Central no meio) e Esportiva (conta-giros no centro, velocidade grande, barras e uma onda de luz que se mexe conforme o caminhão acelera). Os relógios deslizam e mudam de tamanho entre as vistas.",
+      "versao": "1.1",
       "atualizado": "2026-11-28",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 1.1,
+      "tamanhoMB": 6.1,
       "miniatura": "miniaturas/nexus_cockpit_c7.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C7.simhubdash",
-      "novidades": "Painel novo (teste). As vistas e as animações aparecem no app novo (branch scania-paginas); no app atual o painel abre, mas sem trocar de vista corretamente."
+      "novidades": "Versão 1.1: visual novo a partir dos modelos, onda viva na vista Esportiva e botão de tela cheia no mapa. As vistas, as animações e a onda aparecem no app novo (branch scania-paginas)."
     }
   ],
   "abas": [
