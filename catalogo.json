@@ -6,13 +6,13 @@
       "nome": "Nexus Cockpit A1",
       "autor": "Cildo Jr",
       "descricao": "Painel digital com 5 páginas: computador de bordo, cruise control, navegação, multimídia e visão geral, mais a página de Manutenção.",
-      "versao": "2.4",
+      "versao": "2.5",
       "atualizado": "2026-11-16",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 27.3,
       "miniatura": "miniaturas/nexus_cockpit.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A1.simhubdash",
-      "novidades": "Versão 2.4: Varredura de todos os marcadores (barras e ponteiros) ao ligar a chave. Velocímetro digital refeito (número único, centralizado). Animação de abertura ao ligar a chave e painel apagando ao desligar, varredura dos ponteiros, temperatura piscando em azul com motor frio, luzes de injeção e bateria no teste de ignição. Reserva de combustível piscando e câmbio M/D/L/H."
+      "novidades": "Versão 2.5: a página do mapa mostra o mapa ao vivo (com a próxima conversão e a placa de limite), e a página Multimídia abre a Nexus Central no quadro. Versão 2.4: Varredura de todos os marcadores (barras e ponteiros) ao ligar a chave. Velocímetro digital refeito (número único, centralizado). Animação de abertura ao ligar a chave e painel apagando ao desligar, varredura dos ponteiros, temperatura piscando em azul com motor frio, luzes de injeção e bateria no teste de ignição. Reserva de combustível piscando e câmbio M/D/L/H."
     },
     {
       "id": "nexus_cockpit_a2",
