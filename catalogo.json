@@ -947,6 +947,45 @@
       "miniatura": "miniaturas/nexus_cockpit_c9.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C9.simhubdash",
       "novidades": "Com o app 1.9.23: ao desligar a ignição aparece o Até logo, o painel escurece e fecha. Versão 1.0 (precisa do app 1.9.22): ícones apagados até a função ligar (farol baixo branco, alto azul, injeção, temperatura azul piscando com motor frio, freio de mão, ACC verde), assistente de faixa nas linhas de luz da estrada, setas, próxima conversão, música da Central, seletor de modo (Comfort com as cores do modelo; Eco verde, Sport vermelho, Heavy âmbar), partida com varredura e Bem-vindo."
+    },
+    {
+      "id": "nexus_cockpit_c10",
+      "nome": "Nexus Cockpit C10",
+      "autor": "Cildo Jr",
+      "descricao": "Painel da série C com moldura cromada NEXUS: mapa 3D ao vivo no meio com a próxima conversão, o caminhão na estrada na frente, mostradores de RPM (com marcha) e velocidade com ponteiro de luz, cartões de vidro com diesel, água, bateria e AdBlue, e luzes que só acendem quando ligadas. Páginas: Mapa, Central (Nexus Central) e Bordo (viagem e motor).",
+      "versao": "1.0",
+      "atualizado": "2026-11-29",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 5.8,
+      "miniatura": "miniaturas/nexus_cockpit_c10.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C10.simhubdash",
+      "novidades": "Versão 1.0 (precisa do app 1.9.23): partida com varredura e Bem-vindo, despedida com Até logo ao desligar, cor por modo (Comfort ciano, Eco verde, Sport vermelho, Heavy âmbar)."
+    },
+    {
+      "id": "nexus_cockpit_c11",
+      "nome": "Nexus Cockpit C11",
+      "autor": "Cildo Jr",
+      "descricao": "Painel da série C quase quadrado (bom para tablet), com moldura prata NEXUS: mapa 3D ao vivo entre os mostradores com a próxima conversão, RPM com marcha e velocidade com ponteiro de luz, e barra prata embaixo com diesel, água, bateria e AdBlue. Luzes que só acendem quando ligadas. Páginas: Mapa, Central (Nexus Central) e Bordo.",
+      "versao": "1.0",
+      "atualizado": "2026-11-29",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 5.0,
+      "miniatura": "miniaturas/nexus_cockpit_c11.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C11.simhubdash",
+      "novidades": "Versão 1.0 (precisa do app 1.9.23): partida com varredura e Bem-vindo, despedida com Até logo ao desligar, cor por modo (Comfort azul, Eco verde, Sport vermelho, Heavy âmbar)."
+    },
+    {
+      "id": "nexus_cockpit_c12",
+      "nome": "Nexus Cockpit C12 Peterbilt",
+      "autor": "Cildo Jr",
+      "descricao": "Painel clássico Peterbilt da série C: madeira com aros cromados, mostradores grandes de RPM e velocidade com ponteiro, seis relógios pequenos com ponteiro (pressão e temperatura do óleo, diesel, água, ar e bateria), luzes nos nichos de cima com hora e temperatura, setas verdes dentro dos mostradores, velocidade digital e a Nexus Central na tela do meio. Páginas: Central, Mapa e Bordo.",
+      "versao": "1.0",
+      "atualizado": "2026-11-29",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 5.6,
+      "miniatura": "miniaturas/nexus_cockpit_c12.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C12.simhubdash",
+      "novidades": "Versão 1.0 (precisa do app 1.9.23): os 8 ponteiros varrem na partida, Bem-vindo na tela do meio, despedida com Até logo ao desligar, cor por modo (Comfort âmbar, Eco verde, Sport vermelho, Heavy azul)."
     }
   ],
   "abas": [
