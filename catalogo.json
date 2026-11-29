@@ -967,7 +967,7 @@
       "nome": "BTB A2",
       "autor": "Cildo Jr",
       "descricao": "Painel de botões completo com velocímetro e computador de bordo ao vivo, iluminação, sinalização, condução e câmeras. Com o mapa ao vivo do app.",
-      "versao": "1.1",
+      "versao": "1.2",
       "atualizado": "2026-11-29",
       "jogos": "ETS2",
       "tamanhoMB": 0.3,
@@ -978,7 +978,7 @@
         "pagina1.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo nome. Botão com efeito de apertado e só o ícone acende; botões da arte sem função ficam apagados; toques corrigidos (não sai mais da tela sem querer). Mapa ao vivo do app no lugar da foto do mapa. Precisa da versão nova do app."
+      "novidades": "Só o mapa ao vivo no lugar do mapa da arte (sem a placa de velocidade borrada por cima). Novo nome. Botão com efeito de apertado e só o ícone acende; botões da arte sem função ficam apagados; toques corrigidos (não sai mais da tela sem querer). Mapa ao vivo do app no lugar da foto do mapa. Precisa da versão nova do app."
     },
     {
       "id": "btb003",
@@ -1003,7 +1003,7 @@
       "nome": "BTB A4",
       "autor": "Cildo Jr",
       "descricao": "Button Box com mostradores e dados da viagem ao vivo, iluminação, cruise control, retarder e eixos. Com o mapa ao vivo do app.",
-      "versao": "1.1",
+      "versao": "1.2",
       "atualizado": "2026-11-29",
       "jogos": "ETS2",
       "tamanhoMB": 0.4,
@@ -1014,14 +1014,14 @@
         "pagina1.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo nome. Botão com efeito de apertado e só o ícone acende; botões da arte sem função ficam apagados; toques corrigidos (não sai mais da tela sem querer). Mapa ao vivo do app no lugar da foto do mapa. Precisa da versão nova do app."
+      "novidades": "Só o mapa ao vivo no lugar do mapa da arte (sem a placa de velocidade borrada por cima). Novo nome. Botão com efeito de apertado e só o ícone acende; botões da arte sem função ficam apagados; toques corrigidos (não sai mais da tela sem querer). Mapa ao vivo do app no lugar da foto do mapa. Precisa da versão nova do app."
     },
     {
       "id": "btb005",
       "nome": "BTB A5",
       "autor": "Cildo Jr",
       "descricao": "Layout compacto com velocímetro e conta-giros ao vivo, botões grandes e cruise control. Com o mapa ao vivo do app.",
-      "versao": "1.1",
+      "versao": "1.2",
       "atualizado": "2026-11-29",
       "jogos": "ETS2",
       "tamanhoMB": 0.3,
@@ -1032,7 +1032,7 @@
         "pagina1.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo nome. Botão com efeito de apertado e só o ícone acende; botões da arte sem função ficam apagados; toques corrigidos (não sai mais da tela sem querer). Mapa ao vivo do app no lugar da foto do mapa. Precisa da versão nova do app."
+      "novidades": "Só o mapa ao vivo no lugar do mapa da arte (sem a placa de velocidade borrada por cima). Novo nome. Botão com efeito de apertado e só o ícone acende; botões da arte sem função ficam apagados; toques corrigidos (não sai mais da tela sem querer). Mapa ao vivo do app no lugar da foto do mapa. Precisa da versão nova do app."
     },
     {
       "id": "btb006",
