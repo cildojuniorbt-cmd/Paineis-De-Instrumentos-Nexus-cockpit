@@ -1220,15 +1220,15 @@
     }
   ],
   "app": {
-    "versao": "1.9.20",
-    "codigo": 30,
+    "versao": "1.9.24",
+    "codigo": 34,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Rota no mapa: escolha o destino por cidade ou toque longo (ou automático pelo frete); aparece na tela Mapa e nos painéis. Correção da tela Mapa."
+    "notas": "Novas chaves em No caminhão: câmera de ré na multimídia do caminhão, sensor de ré com bipe e HUD no para-brisa. O mapa do app manda a rota para o HUD. Downloads mais seguros e ajustes nos painéis."
   },
   "programa": {
-    "versao": "1.9.11",
-    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup.exe",
-    "notas": "Cálculo de rota pelas estradas do mapa, com mão única e conversões do jogo; mais mapas reconhecidos (El Dourado, RBR, Reforma, NTTF, Alaska)."
+    "versao": "1.9.13",
+    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.13.exe",
+    "notas": "HUD no para-brisa do caminhão: 11 estilos, cores (ou pela cor do modo de condução), itens de cada estilo, boas-vindas e despedida na ignição, seta da próxima conversão e mapa com as ruas de verdade. Câmera de ré real na multimídia do caminhão e sensor de ré com bipe, sem mod .scs."
   },
   "mac": {
     "versao": "1.9.3",
@@ -1236,6 +1236,13 @@
     "notas": "Primeira versão para Mac: programa, plugin do ETS2/ATS e app de painel."
   },
   "noticias": [
+    {
+      "id": "2026-11-29-hud-1913",
+      "data": "2026-11-29",
+      "titulo": "HUD no para-brisa, câmera e sensor de ré",
+      "texto": "Programa do PC 1.9.13 e app 1.9.24: HUD no para-brisa com 11 estilos e mapa com as ruas, câmera de ré real na multimídia do caminhão e sensor de ré com bipe, sem mod .scs. Ligue em Configurações da Nexus Central, em No caminhão. Pode levar uns 5 minutos para o GitHub atualizar.",
+      "onde": "programa"
+    },
     {
       "id": "2026-11-26-a67-a69",
       "data": "2026-11-26",
