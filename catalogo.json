@@ -914,13 +914,13 @@
       "nome": "Nexus Cockpit C7",
       "autor": "Cildo Jr",
       "descricao": "Painel preto e vermelho com quatro vistas: Clássica (relógios grandes, mapa e viagem no meio), Mapa em tela cheia (relógios encolhem para os cantos), Central (Nexus Central no meio) e Esportiva (conta-giros no centro, velocidade grande, barras e uma onda de luz que se mexe conforme o caminhão acelera). Os relógios deslizam e mudam de tamanho entre as vistas.",
-      "versao": "1.1",
+      "versao": "1.2",
       "atualizado": "2026-11-28",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 6.1,
       "miniatura": "miniaturas/nexus_cockpit_c7.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C7.simhubdash",
-      "novidades": "Versão 1.1: visual novo a partir dos modelos, onda viva na vista Esportiva e botão de tela cheia no mapa. As vistas, as animações e a onda aparecem no app novo (branch scania-paginas)."
+      "novidades": "Versão 1.2: vista Esportiva sem o botão Manutenção, com os quatro botões de vista centralizados. Com o app novo, a Nexus Central não fica mais com os botões de cima do player sobre a fileira de apps. Versão 1.1: visual novo a partir dos modelos, onda viva na vista Esportiva e botão de tela cheia no mapa. As vistas, as animações e a onda aparecem no app novo (branch scania-paginas)."
     }
   ],
   "abas": [
