@@ -927,13 +927,13 @@
       "nome": "Nexus Cockpit C8",
       "autor": "Cildo Jr",
       "descricao": "Painel dourado (série C) com o mapa 3D ao vivo no fundo e uma estrada no meio com assistente de faixa. Quatro páginas: Estrada (velocidade grande, faixas e seta do caminhão), Central (Nexus Central), Desempenho (arco de rotação, marcha, temperaturas e pressões) e Viagem (carga, destino, jornada e caminhão). Barra de luz de cima acende com a rotação e os ícones ficam apagados até a função ligar.",
-      "versao": "1.0",
+      "versao": "1.1",
       "atualizado": "2026-11-29",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 2.9,
       "miniatura": "miniaturas/nexus_cockpit_c8.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C8.simhubdash",
-      "novidades": "Versão 1.0 (precisa do app 1.9.22): mapa 3D ao vivo, assistente de faixa, farol baixo branco e alto azul, injeção, temperatura azul piscando com motor frio, alerta, freio de mão, ACC verde, setas, próxima conversão da rota, música da Central, seletor de modo (dourado no Comfort; Eco verde, Sport vermelho, Heavy azul), partida com varredura e Bem-vindo."
+      "novidades": "Versão 1.1: Nexus Central maior, encaixada entre a barra de cima e o seletor de modo, com moldura dourada; com o app 1.9.22 a Central usa a cor do modo. Versão 1.0 (precisa do app 1.9.22): mapa 3D ao vivo, assistente de faixa, farol baixo branco e alto azul, injeção, temperatura azul piscando com motor frio, alerta, freio de mão, ACC verde, setas, próxima conversão da rota, música da Central, seletor de modo (dourado no Comfort; Eco verde, Sport vermelho, Heavy azul), partida com varredura e Bem-vindo."
     }
   ],
   "abas": [
