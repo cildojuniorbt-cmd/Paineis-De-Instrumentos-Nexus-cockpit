@@ -380,14 +380,14 @@
       "id": "nexus_cockpit_a30",
       "nome": "Nexus Cockpit A30 Metallica IVECO S-Way",
       "autor": "Cildo Jr",
-      "descricao": "Painel Metallica com IVECO S-Way: palco, raios que dão clarão ao trocar de modo e na abertura, ponteiros de RPM e velocidade, barras de óleo, temperatura, ar, bateria e combustível, e fileira completa de luzes.",
-      "versao": "1.3",
-      "atualizado": "2026-11-26",
+      "descricao": "Edição limitada Metallica com IVECO S-Way em formato largo: dois mostradores com ponteiro (velocidade e RPM), Nexus Central na tela do meio, raios elétricos vivos no friso de cima, logo Metallica, combustível e AdBlue em segmentos, ar, óleo, água, bateria, cruise e luzes que acendem só quando ligadas. Páginas: Central, Viagem e Motor.",
+      "versao": "2.0",
+      "atualizado": "2026-11-29",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 38.8,
+      "tamanhoMB": 5.0,
       "miniatura": "miniaturas/nexus_cockpit_a30.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A30.simhubdash",
-      "novidades": "Versão 1.3: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Versão 1.2: Mapa esmaecido contornando os círculos, varredura do RPM, animação maior. os raios agora se mexem em animação (descem, acendem e tremem) na abertura e ao trocar o modo de condução. Primeira versão: raios do fundo animados na abertura e ao trocar o modo de condução, logo Nexus e nome do caminhão na animação inicial, 4 modos de condução, mapa e manutenção."
+      "novidades": "Versão 2.0 (precisa do app 1.9.22): visual novo e mais largo. Raios elétricos animados que caem mais conforme a velocidade, viram tempestade no fim do giro e dão rajada na partida e na troca de modo. Partida da série C com varredura e Bem-vindo; cor por modo (Comfort azul, Eco verde, Sport vermelho, Heavy amarelo). Versão 1.3: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Versão 1.2: Mapa esmaecido contornando os círculos, varredura do RPM, animação maior. os raios agora se mexem em animação (descem, acendem e tremem) na abertura e ao trocar o modo de condução. Primeira versão: raios do fundo animados na abertura e ao trocar o modo de condução, logo Nexus e nome do caminhão na animação inicial, 4 modos de condução, mapa e manutenção."
     },
     {
       "id": "nexus_cockpit_a31",
