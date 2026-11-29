@@ -393,27 +393,27 @@
       "id": "nexus_cockpit_a31",
       "nome": "Nexus Cockpit A31 Metallica IVECO Hi-Way",
       "autor": "Cildo Jr",
-      "descricao": "Edição limitada Metallica com IVECO Hi-Way em formato largo: show no palco. Céu de tempestade com raios vivos caindo atrás dos mostradores, torres de treliça com refletores, multidão na frente com a luz do palco na cor do modo, mostradores cromados (RPM com o M e velocidade) com ponteiro, Nexus Central na tela do meio e barra de baixo com diesel, AdBlue, hodômetro, viagem, autonomia, consumo, água, ar e bateria. Páginas: Central, Mapa e Estrada.",
-      "versao": "2.0",
+      "descricao": "Edição limitada Metallica em formato largo: show no palco com tempestade, refletores e multidão. Conta-giros e velocímetro com arco de segmentos e ponteiro, Nexus Central na tela do meio, marcha, cruise e equalizador vivo na placa de baixo, raios vivos no céu e barra completa com diesel, hodômetro, viagem, autonomia, consumo, AdBlue, água, ar e bateria. Páginas: Central, Mapa e Bordo.",
+      "versao": "3.0",
       "atualizado": "2026-11-29",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 4.0,
+      "tamanhoMB": 6.2,
       "miniatura": "miniaturas/nexus_cockpit_a31.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A31.simhubdash",
-      "novidades": "Versão 2.0 (precisa do app 1.9.23): visual novo de palco, bem mais largo. Raios animados na tempestade (mais raios com mais velocidade, rajada na partida e na troca de modo). Partida da série C com varredura e Bem-vindo; cor por modo (Comfort vermelho, Eco verde, Sport laranja, Heavy azul). Versão 1.3: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Versão 1.2: Mapa esmaecido contornando os círculos, varredura do RPM, animação maior. os raios agora se mexem em animação (descem, acendem e tremem) na abertura e ao trocar o modo de condução. Primeira versão: raios do fundo animados na abertura e ao trocar o modo de condução, logo Nexus e nome do caminhão na animação inicial, 4 modos de condução, mapa e manutenção."
+      "novidades": "Versão 3.0 (precisa do app 1.9.23): visual novo a partir do modelo do palco, com raios e equalizador animados, arcos de segmentos e ponteiros com varredura na partida. Cor por modo (Comfort azul, Eco verde, Sport vermelho, Heavy amarelo)."
     },
     {
       "id": "nexus_cockpit_a29",
       "nome": "Nexus Cockpit A29 Metallica IVECO S-Way Digital",
       "autor": "Cildo Jr",
-      "descricao": "Edição limitada Metallica com IVECO S-Way, toda digital e em formato largo: arcos de segmentos para RPM (com a marcha grande no meio) e velocidade (número grande), fibra de carbono com grade hexagonal, molduras de neon na cor do modo, raios vivos subindo pelas laterais e correndo pelas faixas, Nexus Central na tela do meio e barra de baixo completa. Páginas: Central, Mapa e Bordo.",
-      "versao": "2.0",
+      "descricao": "Edição limitada Metallica em formato largo, com 3 páginas: Esportiva (velocidade gigante, marcha e RPM com ponteiros nas laterais e equalizador vivo que pula com o motor e com a música), Bordo (caminhão com conta-giros em arco de segmentos, velocímetro na serpente e cartões de óleo, ar, carga e destino) e Desempenho (conta-giros grande com ponteiro, ondas vivas que reagem à aceleração, velocidade, destino e cartões). Raios vivos nas laterais, luzes que só acendem quando ligadas e barra de bordo completa.",
+      "versao": "3.0",
       "atualizado": "2026-11-29",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 3.5,
+      "tamanhoMB": 11.3,
       "miniatura": "miniaturas/nexus_cockpit_a29.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A29.simhubdash",
-      "novidades": "Versão 2.0 (precisa do app 1.9.23): visual digital novo, bem mais largo. Raios animados (mais raios com mais velocidade, rajada na partida e na troca de modo). Partida da série C com varredura e Bem-vindo; cor por modo (Comfort ciano, Eco verde, Sport vermelho, Heavy âmbar). Versão 1.3: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Versão 1.2: Painel de luzes embaixo, animação maior, sem barra cobrindo. os raios agora se mexem em animação (descem, acendem e tremem) na abertura e ao trocar o modo de condução. Primeira versão: arcos de RPM e velocidade animados, raios do fundo animados na abertura e ao trocar o modo de condução, logo Nexus e nome do caminhão na animação inicial, 4 modos de condução, mapa e manutenção."
+      "novidades": "Versão 3.0 (precisa do app 1.9.23): visual novo a partir do modelo vermelho, com equalizador, ondas e raios animados, arcos de segmentos e ponteiros com varredura na partida. Cor por modo (Comfort vermelho, Eco verde, Sport laranja, Heavy amarelo)."
     },
     {
       "id": "nexus_cockpit_a32",
