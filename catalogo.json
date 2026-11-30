@@ -6,13 +6,13 @@
       "nome": "Nexus Cockpit A1",
       "autor": "Cildo Jr",
       "descricao": "Painel digital com 5 páginas: computador de bordo, cruise control, navegação, multimídia e visão geral, mais a página de Manutenção.",
-      "versao": "2.6",
+      "versao": "2.7",
       "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 27.9,
       "miniatura": "miniaturas/nexus_cockpit.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A1.simhubdash",
-      "novidades": "Versão 2.6 (precisa do app 1.9.26): luzes-espia novas, iguais às de caminhão de verdade (apagadas por baixo e acesas por cima). Partida pelo motor do app: o painel acende pela linha de luz e os ponteiros varrem junto com a checagem dos sistemas. Troca de página com esmaecimento. Versão 2.5: a página do mapa mostra o mapa ao vivo (com a próxima conversão e a placa de limite), e a página Multimídia abre a Nexus Central no quadro. Versão 2.4: Varredura de todos os marcadores (barras e ponteiros) ao ligar a chave. Velocímetro digital refeito (número único, centralizado). Animação de abertura ao ligar a chave e painel apagando ao desligar, varredura dos ponteiros, temperatura piscando em azul com motor frio, luzes de injeção e bateria no teste de ignição. Reserva de combustível piscando e câmbio M/D/L/H."
+      "novidades": "Versão 2.7: setas piscando em verde, como no C6. Versão 2.6 (precisa do app 1.9.26): luzes-espia novas, iguais às de caminhão de verdade (apagadas por baixo e acesas por cima). Partida pelo motor do app: o painel acende pela linha de luz e os ponteiros varrem junto com a checagem dos sistemas. Troca de página com esmaecimento. Versão 2.5: a página do mapa mostra o mapa ao vivo (com a próxima conversão e a placa de limite), e a página Multimídia abre a Nexus Central no quadro. Versão 2.4: Varredura de todos os marcadores (barras e ponteiros) ao ligar a chave. Velocímetro digital refeito (número único, centralizado). Animação de abertura ao ligar a chave e painel apagando ao desligar, varredura dos ponteiros, temperatura piscando em azul com motor frio, luzes de injeção e bateria no teste de ignição. Reserva de combustível piscando e câmbio M/D/L/H."
     },
     {
       "id": "nexus_cockpit_a2",
@@ -836,65 +836,65 @@
       "nome": "Nexus Cockpit C1",
       "autor": "Cildo Jr",
       "descricao": "Painel Nexus Cockpit com central multimídia estilo CarPlay (Música, YouTube, Mapa ao vivo e mais), conta-giros com traços que acendem, velocidade, marcha, status do caminhão (motor, cabine, chassi e rodas), água, óleo, ar e bateria com barrinhas, combustível em 6 segmentos, odômetro, autonomia, carga, distância e consumo. Setas, pisca-alerta e luzes de alerta. 4 modos de condução: as faixas e detalhes mudam de cor com o modo.",
-      "versao": "2.8",
+      "versao": "2.9",
       "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 22.1,
       "miniatura": "miniaturas/nexus_cockpit_a65_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A65.simhubdash",
-      "novidades": "Versão 2.8 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 2.7 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: barra de luz varrendo. Versão 2.6 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Versão 2.5: toque da central multimídia de volta; a central aparece aos poucos no fim da animação de abertura. Versão 2.4: animação de abertura de volta, cobrindo a central multimídia. Versão 2.3: a animação de abertura cobre a central multimídia, que só aparece com o painel pronto. Versão 2.2: a central multimídia só aparece depois da animação de abertura. Versão 2.1: central multimídia do tamanho certo dentro da moldura e com toque liberado. Versão 2.0: visual novo com a central multimídia (estilo CarPlay) no lugar do mapa e do cartão de música. Versão 1.2: multimídia integrada: a janela da esquerda alterna mapa e música (toque na seta de navegação ou na nota musical) e o cartão do meio mostra a música que toca no PC. pisca-alerta piscando as duas setas juntas, abertura com o logo inteiro e nome do jogo corrigido. Painel novo."
+      "novidades": "Versão 2.9: setas piscando em verde, como no C6. Versão 2.8 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 2.7 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: barra de luz varrendo. Versão 2.6 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Versão 2.5: toque da central multimídia de volta; a central aparece aos poucos no fim da animação de abertura. Versão 2.4: animação de abertura de volta, cobrindo a central multimídia. Versão 2.3: a animação de abertura cobre a central multimídia, que só aparece com o painel pronto. Versão 2.2: a central multimídia só aparece depois da animação de abertura. Versão 2.1: central multimídia do tamanho certo dentro da moldura e com toque liberado. Versão 2.0: visual novo com a central multimídia (estilo CarPlay) no lugar do mapa e do cartão de música. Versão 1.2: multimídia integrada: a janela da esquerda alterna mapa e música (toque na seta de navegação ou na nota musical) e o cartão do meio mostra a música que toca no PC. pisca-alerta piscando as duas setas juntas, abertura com o logo inteiro e nome do jogo corrigido. Painel novo."
     },
     {
       "id": "nexus_cockpit_a66",
       "nome": "Nexus Cockpit C2",
       "autor": "Cildo Jr",
       "descricao": "Painel imersivo: o mapa ao vivo ocupa a tela toda atrás de uma moldura de vidro com dois mostradores (marcha, RPM e temperatura; velocidade e combustível), 14 luzes reais, hora, data, cruise e distância/tempo até o destino. A barra de apps da Nexus Central fica embaixo: Música, Rádio e Spotify abrem um card no meio com o mapa desfocado atrás, o YouTube abre em janela ou em tela cheia, e o Mapa volta para o mapa em tela cheia. 4 modos de condução.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 15.6,
       "miniatura": "miniaturas/nexus_cockpit_a66.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A66.simhubdash",
-      "novidades": "Versão 1.4 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 1.3 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: círculo abrindo do centro. Versão 1.2 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Novo estilo imersivo com a barra da Nexus Central"
+      "novidades": "Versão 1.5: setas piscando em verde, como no C6. Versão 1.4 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 1.3 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: círculo abrindo do centro. Versão 1.2 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Novo estilo imersivo com a barra da Nexus Central"
     },
     {
       "id": "nexus_cockpit_a67",
       "nome": "Nexus Cockpit C3",
       "autor": "Cildo Jr",
       "descricao": "Painel Nexus Cockpit em estilo esportivo com caminhão em destaque e central multimídia Nexus (Música, YouTube, Mapa e mais): velocidade, rpm, marcha (PRN D), combustível e AdBlue com barrinhas, água e pressão do óleo, carga, eixos, distância, tempo restante e hora de chegada. Setas, pisca-alerta e luzes reais do caminhão. 4 modos de condução.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 21.1,
       "miniatura": "miniaturas/nexus_cockpit_a67.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A67.simhubdash",
-      "novidades": "Versão 1.3 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 1.2 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: tela descendo como monitor. Versão 1.1 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Painel novo."
+      "novidades": "Versão 1.4: setas piscando em verde, como no C6. Versão 1.3 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 1.2 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: tela descendo como monitor. Versão 1.1 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Painel novo."
     },
     {
       "id": "nexus_cockpit_a68",
       "nome": "Nexus Cockpit C4",
       "autor": "Cildo Jr",
       "descricao": "Painel Nexus Cockpit em visual claro com conta-giros e velocímetro de anel aceso e central multimídia Nexus no meio: marcha, rpm, temperatura e combustível com barrinhas, distância e tempo até o destino. Setas, pisca-alerta e luzes reais do caminhão. 4 modos de condução.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 26.2,
       "miniatura": "miniaturas/nexus_cockpit_a68.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A68.simhubdash",
-      "novidades": "Versão 1.3 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 1.2 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: abrindo do meio para os lados. Versão 1.1 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Painel novo."
+      "novidades": "Versão 1.4: setas piscando em verde, como no C6. Versão 1.3 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 1.2 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: abrindo do meio para os lados. Versão 1.1 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Painel novo."
     },
     {
       "id": "nexus_cockpit_a69",
       "nome": "Nexus Cockpit C5",
       "autor": "Cildo Jr",
       "descricao": "Painel Nexus Cockpit com mostradores em leque que acendem do zero até o valor real e central multimídia Nexus no meio: velocidade, rpm, marcha, combustível, temperatura, autonomia, carga, eixos, distância, tempo restante e hora de chegada. Setas, pisca-alerta e luzes reais do caminhão. 4 modos de condução.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 20.9,
       "miniatura": "miniaturas/nexus_cockpit_a69.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A69.simhubdash",
-      "novidades": "Versão 1.3 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 1.2 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: acendendo em blocos. Versão 1.1 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Painel novo."
+      "novidades": "Versão 1.4: setas piscando em verde, como no C6. Versão 1.3 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 1.2 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: acendendo em blocos. Versão 1.1 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Painel novo."
     },
     {
       "id": "nexus_scania_cockpit",
@@ -953,26 +953,26 @@
       "nome": "Nexus Cockpit C10",
       "autor": "Cildo Jr",
       "descricao": "Painel da série C com moldura cromada NEXUS: mapa 3D ao vivo no meio com a próxima conversão, o caminhão na estrada na frente, mostradores de RPM (com marcha) e velocidade com ponteiro de luz, cartões de vidro com diesel, água, bateria e AdBlue, e luzes que só acendem quando ligadas. Páginas: Mapa, Central (Nexus Central) e Bordo (viagem e motor).",
-      "versao": "1.1",
-      "atualizado": "2026-11-29",
+      "versao": "1.2",
+      "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 8.2,
       "miniatura": "miniaturas/nexus_cockpit_c10.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C10.simhubdash",
-      "novidades": "Versão 1.1 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: círculo abrindo do centro. Versão 1.0 (precisa do app 1.9.23): partida com varredura e Bem-vindo, despedida com Até logo ao desligar, cor por modo (Comfort ciano, Eco verde, Sport vermelho, Heavy âmbar)."
+      "novidades": "Versão 1.2: setas piscando em verde, como no C6. Versão 1.1 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: círculo abrindo do centro. Versão 1.0 (precisa do app 1.9.23): partida com varredura e Bem-vindo, despedida com Até logo ao desligar, cor por modo (Comfort ciano, Eco verde, Sport vermelho, Heavy âmbar)."
     },
     {
       "id": "nexus_cockpit_c11",
       "nome": "Nexus Cockpit C11",
       "autor": "Cildo Jr",
       "descricao": "Painel da série C quase quadrado (bom para tablet), com moldura prata NEXUS: mapa 3D ao vivo entre os mostradores com a próxima conversão, RPM com marcha e velocidade com ponteiro de luz, e barra prata embaixo com diesel, água, bateria e AdBlue. Luzes que só acendem quando ligadas. Páginas: Mapa, Central (Nexus Central) e Bordo.",
-      "versao": "1.1",
-      "atualizado": "2026-11-29",
+      "versao": "1.2",
+      "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 7.4,
       "miniatura": "miniaturas/nexus_cockpit_c11.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C11.simhubdash",
-      "novidades": "Versão 1.1 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: acendendo em blocos. Versão 1.0 (precisa do app 1.9.23): partida com varredura e Bem-vindo, despedida com Até logo ao desligar, cor por modo (Comfort azul, Eco verde, Sport vermelho, Heavy âmbar)."
+      "novidades": "Versão 1.2: setas piscando em verde, como no C6. Versão 1.1 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: acendendo em blocos. Versão 1.0 (precisa do app 1.9.23): partida com varredura e Bem-vindo, despedida com Até logo ao desligar, cor por modo (Comfort azul, Eco verde, Sport vermelho, Heavy âmbar)."
     },
     {
       "id": "nexus_cockpit_c12",
