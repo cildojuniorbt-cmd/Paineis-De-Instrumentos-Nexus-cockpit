@@ -1223,7 +1223,7 @@
     "versao": "1.9.24",
     "codigo": 34,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Novas chaves em No caminhão: câmera de ré na multimídia do caminhão, sensor de ré com bipe e HUD no para-brisa. O mapa do app manda a rota para o HUD. Downloads mais seguros e ajustes nos painéis."
+    "notas": "Central de avisos do caminhão: checagem dos sistemas ao ligar a ignição, avisos em destaque com OK, sino com contador e resumo da entrega. Série C com Até logo ao desligar e jeitos diferentes de abrir na partida; raios, ondas e equalizador vivos nos painéis Metallica. Novas chaves em No caminhão: câmera de ré na multimídia do caminhão, sensor de ré com bipe e HUD no para-brisa. O mapa do app manda a rota para o HUD. Downloads mais seguros e ajustes nos painéis."
   },
   "programa": {
     "versao": "1.9.13",
