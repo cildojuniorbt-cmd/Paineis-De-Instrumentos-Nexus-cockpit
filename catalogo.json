@@ -986,6 +986,19 @@
       "miniatura": "miniaturas/nexus_cockpit_c12.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C12.simhubdash",
       "novidades": "Versão 1.1 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: barra de luz varrendo. Versão 1.0 (precisa do app 1.9.23): os 8 ponteiros varrem na partida, Bem-vindo na tela do meio, despedida com Até logo ao desligar, cor por modo (Comfort âmbar, Eco verde, Sport vermelho, Heavy azul)."
+    },
+    {
+      "id": "nexus_cockpit_b1",
+      "nome": "Nexus Cockpit B1",
+      "autor": "Cildo Jr",
+      "descricao": "Painel de teste do Motor B: ponteiros com peso (sobem e assentam como num painel de verdade), partida em etapas (tensão cai e a luz do painel pisca no arranque, o ar enche depois que o motor pega, com a luz de ar baixo acesa até chegar ao ponto), setas verdes com tic-tac de relé, bússola, navegação, barras de ar e tensão, combustível e temperatura em segmentos e o sino de notificações.",
+      "versao": "1.1",
+      "atualizado": "2026-11-30",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 6.2,
+      "miniatura": "miniaturas/nexus_cockpit_b1.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B1.simhubdash",
+      "novidades": "Versão 1.1 de teste (precisa do app 1.9.27): caminhão de verdade no centro."
     }
   ],
   "abas": [
@@ -2450,20 +2463,5 @@
   ],
   "recursos": {
     "mapa": false
-  },
-  "teste": [
-    {
-      "id": "nexus_cockpit_b1",
-      "nome": "Nexus Cockpit B1",
-      "autor": "Cildo Jr",
-      "descricao": "Painel de teste do Motor B: ponteiros com peso (sobem e assentam como num painel de verdade), partida em etapas (tensão cai e a luz do painel pisca no arranque, o ar enche depois que o motor pega, com a luz de ar baixo acesa até chegar ao ponto), setas verdes com tic-tac de relé, bússola, navegação, barras de ar e tensão, combustível e temperatura em segmentos e o sino de notificações.",
-      "versao": "1.1",
-      "atualizado": "2026-11-30",
-      "jogos": "ETS2 / ATS",
-      "tamanhoMB": 6.2,
-      "miniatura": "miniaturas/nexus_cockpit_b1.jpg",
-      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B1.simhubdash",
-      "novidades": "Versão 1.1 de teste (precisa do app 1.9.27): caminhão de verdade no centro."
-    }
-  ]
+  }
 }
