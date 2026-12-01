@@ -1328,9 +1328,9 @@
     "notas": "Tema de cor: escolha a cor dos menus e botões em Configurações (9 cores). Séries nos painéis e Button Box (Série A, Série C, BTB A, BTB C) para achar mais rápido. Menus organizados: o atalho Mídia abre a Nexus Central em tela cheia. Diário do caminhoneiro com receita, custo por km e lucro de cada viagem. Downloads da Comunidade continuam mesmo saindo da tela e retomam se a internet cair."
   },
   "programa": {
-    "versao": "1.9.13",
-    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.13.exe",
-    "notas": "HUD no para-brisa do caminhão: 11 estilos, cores (ou pela cor do modo de condução), itens de cada estilo, boas-vindas e despedida na ignição, seta da próxima conversão e mapa com as ruas de verdade. Câmera de ré real na multimídia do caminhão e sensor de ré com bipe, sem mod .scs."
+    "versao": "1.9.14",
+    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.14.exe",
+    "notas": "Tema de cor: escolha a cor do programa em Configurações (as mesmas 9 cores do app). Nova aba Avisos e viagem em Recursos: liga e desliga cada aviso (avisos na tela, checagem na ignição, pausa obrigatória, copiloto falando os avisos, resumo da entrega, multas e Diário). O custo por km do Diário usa o preço do diesel do Smart Fuel."
   },
   "mac": {
     "versao": "1.9.3",
@@ -1338,6 +1338,13 @@
     "notas": "Primeira versão para Mac: programa, plugin do ETS2/ATS e app de painel."
   },
   "noticias": [
+    {
+      "id": "2026-11-30-pc-1914",
+      "data": "2026-11-30",
+      "titulo": "Programa do PC 1.9.14: tema de cor e avisos",
+      "texto": "Programa do PC 1.9.14: escolha a cor do programa em Configurações e ligue ou desligue cada aviso do caminhão na nova aba Avisos e viagem, em Recursos. Pode levar uns 5 minutos para o GitHub atualizar.",
+      "onde": "programa"
+    },
     {
       "id": "2026-11-30-app-1928",
       "data": "2026-11-30",
