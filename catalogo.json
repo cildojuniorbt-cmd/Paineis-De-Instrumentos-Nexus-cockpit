@@ -991,14 +991,14 @@
       "id": "nexus_cockpit_b1",
       "nome": "Nexus Cockpit B1",
       "autor": "Cildo Jr",
-      "descricao": "Painel de teste do Motor B: ponteiros com peso (sobem e assentam como num painel de verdade), partida em etapas (tensão cai e a luz do painel pisca no arranque, o ar enche depois que o motor pega, com a luz de ar baixo acesa até chegar ao ponto), setas verdes com tic-tac de relé, bússola, navegação, barras de ar e tensão, combustível e temperatura em segmentos e o sino de notificações.",
-      "versao": "1.1",
+      "descricao": "Painel novo da Série B com quatro layouts que trocam sozinhos com o modo de condução: Sport com dois mostradores de ponteiro, Comfort com o mostrador central, o caminhão na faixa e a Central, Eco com a barra de giro verde/amarela/vermelha e a música, e Heavy com as escadas de giro, a Central e o caminhão com ar, óleo, água e pneus. Motor B (ponteiros e barras com peso, partida em etapas, setas com tic-tac, avisos rápidos, sons, modo noturno), ignição da Série C e mensagens do veículo da Série B.",
+      "versao": "2.0",
       "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 6.2,
+      "tamanhoMB": 8.0,
       "miniatura": "miniaturas/nexus_cockpit_b1.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B1.simhubdash",
-      "novidades": "Versão 1.1 de teste (precisa do app 1.9.27): caminhão de verdade no centro."
+      "novidades": "Versão 2.0 (precisa do app 1.9.28): painel totalmente novo com 4 layouts, um para cada modo de condução."
     },
     {
       "id": "nexus_cockpit_b2",
