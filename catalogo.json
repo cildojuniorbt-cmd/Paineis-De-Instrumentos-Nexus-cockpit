@@ -1322,10 +1322,10 @@
     }
   ],
   "app": {
-    "versao": "1.9.27",
-    "codigo": 37,
+    "versao": "1.9.28",
+    "codigo": 38,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Motor B: ponteiros com peso de verdade (passam um pouco do ponto e assentam, tremem de leve na marcha lenta, combustível e temperatura sobem devagar), partida em etapas (a tensão cai e a luz do painel tremula no arranque, o ar enche depois que o motor pega com a luz de ar baixo acesa) e setas com tic-tac de relé. Bússola que gira com o rumo nos painéis novos. Nova Série D (antigos A52 a A56). Painéis em teste aparecem com o modo de teste ligado."
+    "notas": "Tema de cor: escolha a cor dos menus e botões em Configurações (9 cores). Séries nos painéis e Button Box (Série A, Série C, BTB A, BTB C) para achar mais rápido. Menus organizados: o atalho Mídia abre a Nexus Central em tela cheia. Diário do caminhoneiro com receita, custo por km e lucro de cada viagem. Downloads da Comunidade continuam mesmo saindo da tela e retomam se a internet cair."
   },
   "programa": {
     "versao": "1.9.13",
@@ -1338,6 +1338,13 @@
     "notas": "Primeira versão para Mac: programa, plugin do ETS2/ATS e app de painel."
   },
   "noticias": [
+    {
+      "id": "2026-11-30-app-1928",
+      "data": "2026-11-30",
+      "titulo": "Tema de cor, séries e Diário do caminhoneiro",
+      "texto": "App 1.9.28: escolha a cor do app em Configurações, painéis e Button Box separados por série (Série A, Série C, BTB A...), atalho Mídia com a Nexus Central em tela cheia, Diário do caminhoneiro com custo por km e lucro, e downloads da Comunidade que não param ao sair da tela. Pode levar uns 5 minutos para o GitHub atualizar.",
+      "onde": "app"
+    },
     {
       "id": "2026-11-29-hud-1913",
       "data": "2026-11-29",
