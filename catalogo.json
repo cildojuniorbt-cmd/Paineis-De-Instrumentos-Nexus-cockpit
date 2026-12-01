@@ -1018,13 +1018,13 @@
       "nome": "Nexus Cockpit B3",
       "autor": "Cildo Jr",
       "descricao": "Painel laranja de três mostradores com páginas que mudam com o modo de condução, no mostrador da direita: Heavy com o caminhão, ar e óleo; Sport com o giro digital e a barra de troca; Comfort com a navegação e o mapa redondo; Eco com o computador de bordo e a nota. Matriz de LED com a marcha (Sport) ou o limite da via, telinhas com viagem, data, hora, temperatura, música e peso, luzes da própria arte acendendo e o Motor B (ponteiros com peso, partida, setas com tic-tac, avisos rápidos, sons). A engrenagem e o menu trocam de página; os botões redondos trocam a música.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-01",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 8.7,
       "miniatura": "miniaturas/nexus_cockpit_b3.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B3.simhubdash",
-      "novidades": "Versão 1.3: o mapa do modo Comfort agora é redondo, dentro do mostrador."
+      "novidades": "Versão 1.4: Bem-vindo dentro do mostrador sem nada aparecendo atrás (app 1.9.33), seta da navegação sem encostar no ícone do diesel e sem a distância repetida."
     }
   ],
   "abas": [
