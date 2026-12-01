@@ -1243,6 +1243,82 @@
         "pagina1_icones.png"
       ],
       "novidades": "Novo nome. Botão com efeito de apertado e só o ícone acende; botões da arte sem função ficam apagados; toques corrigidos (não sai mais da tela sem querer). Precisa da versão nova do app."
+    },
+    {
+      "id": "btb014",
+      "nome": "BTB C2",
+      "autor": "Cildo Jr",
+      "descricao": "Série C: displays que ligam com a ignição (tela de boas-vindas), botões que acendem com a chave e a Central Nexus no lugar do mapa. Precisa do app novo (efeitos da Série B/C).",
+      "versao": "1.0",
+      "atualizado": "2026-11-30",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 0.6,
+      "miniatura": "miniaturas/btb_014.jpg",
+      "pasta": "buttonbox/btb014/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": ""
+    },
+    {
+      "id": "btb015",
+      "nome": "BTB C3",
+      "autor": "Cildo Jr",
+      "descricao": "Série C: relógios analógicos ao vivo, dois displays que ligam com a ignição (tela de boas-vindas) e botões que acendem com a chave. Precisa do app novo (efeitos da Série B/C).",
+      "versao": "1.0",
+      "atualizado": "2026-11-30",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.1,
+      "miniatura": "miniaturas/btb_015.jpg",
+      "pasta": "buttonbox/btb015/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": ""
+    },
+    {
+      "id": "btb016",
+      "nome": "BTB C4",
+      "autor": "Cildo Jr",
+      "descricao": "Série C, em pé (retrato): mídia, navegação, ações rápidas, relógios real e do jogo e botões que acendem com a chave. Precisa do app novo (efeitos da Série B/C).",
+      "versao": "1.0",
+      "atualizado": "2026-11-30",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 0.6,
+      "miniatura": "miniaturas/btb_016.jpg",
+      "pasta": "buttonbox/btb016/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": ""
+    },
+    {
+      "id": "btb017",
+      "nome": "BTB B1",
+      "autor": "Cildo Jr",
+      "descricao": "Série B, desenhado do zero: botão giratório dos faróis, alerta grande, piloto automático redondo como no volante, seletor do retarder de 0 a 5, freio de estacionamento cogumelo, chave de ignição e START/STOP. Display grande com velocidade, marcha, RPM, combustível, AdBlue, ar e temperatura. Acende com a chave, teste de lâmpadas, cliques e luz de fundo à noite. Precisa do app novo (efeitos da Série B/C).",
+      "versao": "1.0",
+      "atualizado": "2026-11-30",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 0.5,
+      "miniatura": "miniaturas/btb_017.jpg",
+      "pasta": "buttonbox/btb017/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": ""
     }
   ],
   "app": {
