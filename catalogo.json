@@ -1306,12 +1306,69 @@
       "nome": "BTB B1",
       "autor": "Cildo Jr",
       "descricao": "Série B, desenhado do zero: botão giratório dos faróis, alerta grande, piloto automático redondo como no volante, seletor do retarder de 0 a 5, freio de estacionamento cogumelo, chave de ignição e START/STOP. Display grande com velocidade, marcha, RPM, combustível, AdBlue, ar e temperatura. Acende com a chave, teste de lâmpadas, cliques e luz de fundo à noite. Precisa do app novo (efeitos da Série B/C).",
-      "versao": "1.0",
-      "atualizado": "2026-11-30",
+      "versao": "1.1",
+      "atualizado": "2026-12-01",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 0.5,
       "miniatura": "miniaturas/btb_017.jpg",
       "pasta": "buttonbox/btb017/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Botão giratório dos faróis e chave de ignição que giram para a posição certa; LEDs só acendem com a função ativa."
+    },
+    {
+      "id": "btb018",
+      "nome": "BTB C5",
+      "autor": "Cildo Jr",
+      "descricao": "Série C, ETS2 Control Box: interruptores de alavanca que sobem e descem, giratórios do limpador, do retarder e da ignição, relógios ao vivo (turbo, velocidade e RPM) e botões que acendem com a chave. Precisa do app novo.",
+      "versao": "1.0",
+      "atualizado": "2026-12-01",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 0.9,
+      "miniatura": "miniaturas/btb_018.jpg",
+      "pasta": "buttonbox/btb018/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": ""
+    },
+    {
+      "id": "btb019",
+      "nome": "BTB C6",
+      "autor": "Cildo Jr",
+      "descricao": "Série C com o mapa nativo do app, relógios de turbo, combustível e RPM que varrem a escala na partida, chave de ignição que gira (0 / I / II), botões AUX que afundam, display de viagem com páginas e LEDs que acendem só com a função ativa. Precisa do app novo.",
+      "versao": "1.0",
+      "atualizado": "2026-12-01",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 0.8,
+      "miniatura": "miniaturas/btb_019.jpg",
+      "pasta": "buttonbox/btb019/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": ""
+    },
+    {
+      "id": "btb020",
+      "nome": "BTB C7",
+      "autor": "Cildo Jr",
+      "descricao": "Série C Essencial, em azul: mapa nativo do app, velocidade com arco ao vivo, giratórios do limpador e do retarder que mudam de posição a cada nível, retarder por nível (suave, médio, forte) e LEDs que acendem só com a função ativa. Precisa do app novo.",
+      "versao": "1.0",
+      "atualizado": "2026-12-01",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 0.8,
+      "miniatura": "miniaturas/btb_020.jpg",
+      "pasta": "buttonbox/btb020/",
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
