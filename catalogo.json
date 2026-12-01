@@ -1005,13 +1005,13 @@
       "nome": "Nexus Cockpit B2",
       "autor": "Cildo Jr",
       "descricao": "Painel premium da Série B com aros cromados e vidro, e o melhor dos dois motores. Motor B: ponteiros com peso, partida em etapas, setas com tic-tac, avisos rápidos no meio do painel, sons de painel, modo noturno e 4 estilos para escolher (Clássico, Esportivo, Discreto e Navegação com mapa na tela toda). Série C: abertura na ignição, Bem-vindo e Até logo, cor dos brilhos e ponteiros pelo modo de condução. Mensagens do veículo no estilo próprio da Série B. Páginas: Central, Mapa, Bordo e Mensagens.",
-      "versao": "1.2",
+      "versao": "1.3",
       "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 5.6,
       "miniatura": "miniaturas/nexus_cockpit_b2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B2.simhubdash",
-      "novidades": "Versão 1.2 (precisa do app 1.9.28): visual novo com aros cromados, mensagens do veículo no estilo da Série B, estilos, avisos rápidos, sons e modo noturno."
+      "novidades": "Versão 1.3 (precisa do app 1.9.28): o estilo muda sozinho com o modo de condução (Eco: Clássico, Comfort: Discreto, Sport: Esportivo, Heavy: Clássico); o botão ESTILO continua trocando na mão, inclusive para a Navegação."
     }
   ],
   "abas": [
