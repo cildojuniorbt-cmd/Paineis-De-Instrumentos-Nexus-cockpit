@@ -999,6 +999,19 @@
       "miniatura": "miniaturas/nexus_cockpit_b1.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B1.simhubdash",
       "novidades": "Versão 1.1 de teste (precisa do app 1.9.27): caminhão de verdade no centro."
+    },
+    {
+      "id": "nexus_cockpit_b2",
+      "nome": "Nexus Cockpit B2",
+      "autor": "Cildo Jr",
+      "descricao": "Painel digital feito do zero com o melhor dos dois motores. Motor B: ponteiros com peso, partida em etapas (tensão cai, luz do painel tremula, ar enche com a luz de ar baixo) e setas com tic-tac de relé. Série C: abertura na ignição, Bem-vindo e Até logo na tela central, cor dos brilhos e ponteiros pelo modo de condução, troca de página com profundidade e notificações no sino. Mostradores de giro e velocidade, marcha grande, barras de ar e tensão, temperatura e diesel em segmentos, piloto automático, placa de limite, bússola e duas faixas de luzes. Páginas: Central, Mapa, Bordo.",
+      "versao": "1.0",
+      "atualizado": "2026-11-30",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 4.3,
+      "miniatura": "miniaturas/nexus_cockpit_b2.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B2.simhubdash",
+      "novidades": "Versão 1.0 de teste (precisa do app 1.9.27)."
     }
   ],
   "abas": [
