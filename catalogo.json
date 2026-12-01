@@ -1322,15 +1322,15 @@
     }
   ],
   "app": {
-    "versao": "1.9.28",
-    "codigo": 38,
+    "versao": "1.9.29",
+    "codigo": 39,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Tema de cor: escolha a cor dos menus e botões em Configurações (9 cores). Séries nos painéis e Button Box (Série A, Série C, BTB A, BTB C) para achar mais rápido. Menus organizados: o atalho Mídia abre a Nexus Central em tela cheia. Diário do caminhoneiro com receita, custo por km e lucro de cada viagem. Downloads da Comunidade continuam mesmo saindo da tela e retomam se a internet cair."
+    "notas": "Versão do navegador (iPhone/iPad) igual ao app: transições de página, Série C, Motor B, mapa em todos os painéis e a Nexus Central (CarPlay) com música, rádio e mapa. Button Box que vêm com o app agora podem ser removidos da lista (segure o dedo no cartão). A central não fica mais com zoom nem corta botões no tablet."
   },
   "programa": {
-    "versao": "1.9.14",
-    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.14.exe",
-    "notas": "Tema de cor: escolha a cor do programa em Configurações (as mesmas 9 cores do app). Nova aba Avisos e viagem em Recursos: liga e desliga cada aviso (avisos na tela, checagem na ignição, pausa obrigatória, copiloto falando os avisos, resumo da entrega, multas e Diário). O custo por km do Diário usa o preço do diesel do Smart Fuel."
+    "versao": "1.9.15",
+    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.15.exe",
+    "notas": "Botão Reconectar no Painel: procura o jogo de novo e reconecta os celulares e tablets. Lista de dispositivos sem repetir o mesmo celular quando o IP muda. Versão do navegador atualizada (transições, mapas e Nexus Central) e sempre na versão mais nova no iPhone. Dica para o aviso \"Esta conexão não é privada\" do iPhone embaixo do QR code."
   },
   "mac": {
     "versao": "1.9.3",
@@ -1338,6 +1338,13 @@
     "notas": "Primeira versão para Mac: programa, plugin do ETS2/ATS e app de painel."
   },
   "noticias": [
+    {
+      "id": "2026-12-01-navegador",
+      "data": "2026-12-01",
+      "titulo": "Navegador completo e botão Reconectar",
+      "texto": "App 1.9.29 e programa do PC 1.9.15: a versão do navegador (iPhone/iPad) agora tem as transições, os mapas e a Nexus Central, igual ao app. No programa do PC, o botão Reconectar e a lista de dispositivos sem repetidos. Pode levar uns 5 minutos para o GitHub atualizar.",
+      "onde": "todos"
+    },
     {
       "id": "2026-11-30-pc-1914",
       "data": "2026-11-30",
