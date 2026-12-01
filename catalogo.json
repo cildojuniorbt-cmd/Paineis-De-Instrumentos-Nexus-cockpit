@@ -1322,10 +1322,10 @@
     }
   ],
   "app": {
-    "versao": "1.9.29",
-    "codigo": 39,
+    "versao": "1.9.30",
+    "codigo": 40,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Versão do navegador (iPhone/iPad) igual ao app: transições de página, Série C, Motor B, mapa em todos os painéis e a Nexus Central (CarPlay) com música, rádio e mapa. Button Box que vêm com o app agora podem ser removidos da lista (segure o dedo no cartão). A central não fica mais com zoom nem corta botões no tablet."
+    "notas": "Conexão com o PC mais firme: o app não esquece mais o PC, procura sozinho na rede quando o aviso do PC não chega, reconecta ao voltar para o app e ao trocar de Wi-Fi, e não cai mais com o Wi-Fi em economia de energia. Também traz tudo da 1.9.29: navegador completo, Button Box removíveis e a central certa no tablet."
   },
   "programa": {
     "versao": "1.9.15",
@@ -1338,6 +1338,13 @@
     "notas": "Primeira versão para Mac: programa, plugin do ETS2/ATS e app de painel."
   },
   "noticias": [
+    {
+      "id": "2026-12-01-app-1930",
+      "data": "2026-12-01",
+      "titulo": "App 1.9.30: conexão mais firme",
+      "texto": "O app agora reconecta sozinho ao PC: procura o PC na rede quando precisa, volta a conectar ao voltar para o app ou trocar de Wi-Fi e não cai mais à toa. Pode levar uns 5 minutos para o GitHub atualizar.",
+      "onde": "app"
+    },
     {
       "id": "2026-12-01-navegador",
       "data": "2026-12-01",
