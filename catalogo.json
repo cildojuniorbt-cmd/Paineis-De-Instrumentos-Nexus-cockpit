@@ -1220,10 +1220,10 @@
     }
   ],
   "app": {
-    "versao": "1.9.26",
-    "codigo": 36,
+    "versao": "1.9.27",
+    "codigo": 37,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Partida da Série C na ordem certa: o painel abre, aparece o Bem-vindo e só depois os ponteiros varrem junto com a checagem dos sistemas. Abertura em diagonal sem pedaço aceso com o caminhão desligado. Central de avisos do caminhão: checagem dos sistemas ao ligar a ignição, avisos em destaque com OK, sino com contador e resumo da entrega. Série C com Até logo ao desligar e jeitos diferentes de abrir na partida; raios, ondas e equalizador vivos nos painéis Metallica. Novas chaves em No caminhão: câmera de ré na multimídia do caminhão, sensor de ré com bipe e HUD no para-brisa. O mapa do app manda a rota para o HUD. Downloads mais seguros e ajustes nos painéis."
+    "notas": "Motor B: ponteiros com peso de verdade (passam um pouco do ponto e assentam, tremem de leve na marcha lenta, combustível e temperatura sobem devagar), partida em etapas (a tensão cai e a luz do painel tremula no arranque, o ar enche depois que o motor pega com a luz de ar baixo acesa) e setas com tic-tac de relé. Bússola que gira com o rumo nos painéis novos. Nova Série D (antigos A52 a A56). Painéis em teste aparecem com o modo de teste ligado."
   },
   "programa": {
     "versao": "1.9.13",
