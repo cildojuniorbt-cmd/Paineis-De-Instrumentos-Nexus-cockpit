@@ -1031,13 +1031,13 @@
       "nome": "Nexus Cockpit B4",
       "autor": "Cildo Jr",
       "descricao": "Painel azul no estilo Jeep Commander, adaptado para caminhão (giro até 2.800 rpm, velocidade até 120 km/h, consumo até 4 km/L). Páginas: Condução (dois mostradores com ponteiro e trilha amarela, velocidade, hora, temperatura e limite), Consumo (arco de média, autonomia e consumo atual), Áudio (música do PC com anterior, tocar e próximo), Minimalista (barra de giro e velocidade grande) e Mensagens. Luzes da própria arte acendendo (farol e lanternas à esquerda, farol alto e luz rotativa à direita), Motor B (ponteiros com peso, partida, setas com tic-tac, avisos rápidos, sons) e ignição da Série C. As setinhas de cima trocam de página.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 9.5,
       "miniatura": "miniaturas/nexus_cockpit_b4.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B4.simhubdash",
-      "novidades": "Versão 1.3 (app 1.9.40 e plugin do PC atualizado): as luzes acendem e apagam como lâmpada, só com a ignição, tremem na partida e ficam mais fracas à noite; a luz rotativa pulsa girando; as páginas trocam deslizando para cima e para baixo."
+      "novidades": "Versão 1.4 (app 1.9.40 e plugin do PC atualizado): teste de lâmpadas ao ligar, faixa de alertas (bateria, óleo, temperatura, ar, motor, retarder, freio motor, piloto automático, diferencial, freio de mão), motor frio com temperatura subindo devagar, respiro do giro na troca de marcha, reserva e alertas piscando mais rápido conforme a gravidade, fundo mais escuro à noite, luzes de lâmpada e luz rotativa girando."
     }
   ],
   "abas": [
