@@ -1030,14 +1030,14 @@
       "id": "nexus_cockpit_b4",
       "nome": "Nexus Cockpit B4",
       "autor": "Cildo Jr",
-      "descricao": "Painel azul no estilo Jeep Commander, adaptado para caminhão (giro até 2.800 rpm, velocidade até 120 km/h, consumo até 4 km/L). Páginas: Condução (dois mostradores com ponteiro e trilha amarela, velocidade, hora, temperatura e limite), Consumo (arco de média, autonomia e consumo atual), Áudio (música do PC com anterior, tocar e próximo), Minimalista (barra de giro e velocidade grande) e Mensagens. Luzes da própria arte acendendo, Motor B (ponteiros com peso, partida, setas com tic-tac, avisos rápidos, sons) e ignição da Série C. As setinhas de cima trocam de página.",
-      "versao": "1.0",
+      "descricao": "Painel azul no estilo Jeep Commander, adaptado para caminhão (giro até 2.800 rpm, velocidade até 120 km/h, consumo até 4 km/L). Páginas: Condução (dois mostradores com ponteiro e trilha amarela, velocidade, hora, temperatura e limite), Consumo (arco de média, autonomia e consumo atual), Áudio (música do PC com anterior, tocar e próximo), Minimalista (barra de giro e velocidade grande) e Mensagens. Luzes da própria arte acendendo (farol e lanternas à esquerda, farol alto e luz rotativa à direita), Motor B (ponteiros com peso, partida, setas com tic-tac, avisos rápidos, sons) e ignição da Série C. As setinhas de cima trocam de página.",
+      "versao": "1.1",
       "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 9.5,
       "miniatura": "miniaturas/nexus_cockpit_b4.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B4.simhubdash",
-      "novidades": "Versão 1.0 de teste (o arco de consumo precisa do app 1.9.39)."
+      "novidades": "Versão 1.1: farol alto (azul) e luz rotativa (âmbar) do lado direito, no mesmo lugar do farol do lado esquerdo. O arco de consumo precisa do app 1.9.39."
     }
   ],
   "abas": [
