@@ -1035,7 +1035,7 @@
       "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 9.5,
-      "miniatura": "miniaturas/nexus_cockpit_b4.jpg",
+      "miniatura": "miniaturas/nexus_cockpit_b4_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B4.simhubdash",
       "novidades": "Versão 1.6 (app 1.9.40 e plugin do PC atualizado): luz de pausa obrigatória na faixa de alertas, medidor de turbo, as luzes acendem e apagam como lâmpada (só com a ignição, tremem na partida, mais fracas à noite), teste de lâmpadas ao ligar, alertas piscando conforme a gravidade, motor frio e respiro do giro na troca de marcha."
     },
