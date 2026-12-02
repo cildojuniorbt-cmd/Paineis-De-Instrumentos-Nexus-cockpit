@@ -1038,6 +1038,19 @@
       "miniatura": "miniaturas/nexus_cockpit_b4.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B4.simhubdash",
       "novidades": "Versão 1.6 (app 1.9.40 e plugin do PC atualizado): luz de pausa obrigatória na faixa de alertas, medidor de turbo, as luzes acendem e apagam como lâmpada (só com a ignição, tremem na partida, mais fracas à noite), teste de lâmpadas ao ligar, alertas piscando conforme a gravidade, motor frio e respiro do giro na troca de marcha."
+    },
+    {
+      "id": "nexus_cockpit_b5",
+      "nome": "Nexus Cockpit B5",
+      "autor": "Cildo Jr",
+      "descricao": "Painel estilo BMW adaptado para caminhão, com cinco visuais que trocam sozinhos com o modo de condução: Simples (Eco, com o computador de bordo no meio), Navegação (mapa de verdade no meio, consumo em L/100 km), Conforto (Comfort, com o caminhão), Track (Sport, barras que enchem com giro e velocidade, carga e dados da viagem) e Technology (Heavy, faixas vermelhas que enchem). Toque nas abas de cima para passar para o próximo visual. Ponteiros estilo BMW, fileira de luzes que só aparecem acesas, Motor B completo e ignição da Série C.",
+      "versao": "1.0",
+      "atualizado": "2026-12-02",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 9.2,
+      "miniatura": "miniaturas/nexus_cockpit_b5.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B5.simhubdash",
+      "novidades": "Versão 1.0 de teste (precisa do app 1.9.40 e do plugin do PC atualizado)."
     }
   ],
   "abas": [
