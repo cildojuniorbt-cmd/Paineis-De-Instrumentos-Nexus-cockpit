@@ -301,13 +301,13 @@
       "nome": "Nexus Cockpit A28 IVECO S-Way",
       "autor": "Cildo Jr",
       "descricao": "Painel digital IVECO S-Way com barra de giros em blocos, velocidade grande dentro de um arco que enche com a velocidade, caminhão no centro que troca para um mapa ao vivo ou manutenção, barras de óleo, temperatura, ar 1 e 2, bateria e combustível, e faixa completa de luzes. 4 modos de condução mudam a cor (Eco verde, Comfort azul, Sport vermelho, Heavy amarelo). Toque no logo IVECO para trocar.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 24.8,
-      "miniatura": "miniaturas/nexus_cockpit_a28.jpg",
+      "miniatura": "miniaturas/nexus_cockpit_a28_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A28.simhubdash",
-      "novidades": "Versão 1.3: moldura, relógios e luzes parados; na troca de página só o meio muda, esmaecendo suave. Saiu o clima falso de Teresina; agora mostra a temperatura de fora de verdade."
+      "novidades": "Versão 1.4: saiu a barra lateral de menu; a fileira de luzes subiu para logo abaixo do S-WAY e o meio desceu; temperatura de fora de verdade no lugar do clima falso; moldura parada e só o meio troca, suave."
     },
     {
       "id": "nexus_cockpit_a30",
