@@ -759,19 +759,6 @@
       "novidades": "Versão 1.1: moldura, relógios e luzes parados; na troca de página só o meio muda, esmaecendo suave."
     },
     {
-      "id": "nexus_cockpit_a63",
-      "nome": "Nexus Cockpit A63 GTA VI Vice City",
-      "autor": "Cildo Jr",
-      "descricao": "Painel GTA VI Vice City com mapa ao vivo no lugar do conta-giros, velocímetro, marcadores de combustível, óleo e temperatura, estrelas de estado e abas de toque.",
-      "versao": "1.2",
-      "atualizado": "2026-12-02",
-      "jogos": "ETS2 / ATS",
-      "tamanhoMB": 33.0,
-      "miniatura": "miniaturas/nexus_cockpit_a63_v2.jpg",
-      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A63.simhubdash",
-      "novidades": "Versão 1.2: saíram as duas barras de baixo (Rádio, Mídia, Mapa, GTA Online / Missões, Estatísticas, Veículos, Config.) e o painel ficou mais largo (16:9); moldura parada e só o meio troca, suave."
-    },
-    {
       "id": "nexus_cockpit_a65",
       "nome": "Nexus Cockpit C1",
       "autor": "Cildo Jr",
@@ -2695,6 +2682,19 @@
       "miniatura": "miniaturas/nexus_cockpit_a13.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A13.simhubdash",
       "novidades": "Versão 1.5: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Versão 1.4: Varredura de todos os marcadores (barras e ponteiros) ao ligar a chave. A barra inferior do app não cobre mais as luzes. Nova animação de abertura ao ligar a chave (NEXUS / S-WAY / IVECO), com painel apagando ao desligar. Temperatura pisca em azul com motor frio; luzes de injeção e bateria acendem ao ligar a chave. Bloqueio de diferencial, reserva de combustível piscando e câmbio M/D/L/H."
+    },
+    {
+      "id": "nexus_cockpit_a63",
+      "nome": "Nexus Cockpit A63 GTA VI Vice City",
+      "autor": "Cildo Jr",
+      "descricao": "Painel GTA VI Vice City com mapa ao vivo no lugar do conta-giros, velocímetro, marcadores de combustível, óleo e temperatura, estrelas de estado e abas de toque.",
+      "versao": "1.2",
+      "atualizado": "2026-12-02",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 33.0,
+      "miniatura": "miniaturas/nexus_cockpit_a63_v2.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A63.simhubdash",
+      "novidades": "Versão 1.2: saíram as duas barras de baixo (Rádio, Mídia, Mapa, GTA Online / Missões, Estatísticas, Veículos, Config.) e o painel ficou mais largo (16:9); moldura parada e só o meio troca, suave."
     }
   ]
 }
