@@ -999,13 +999,13 @@
       "nome": "Nexus Cockpit B13",
       "autor": "Cildo Jr",
       "descricao": "Painel com um visual para cada modo de condução: Eco (faixa de giro que acende, velocidade grande e pressão do ar por eixo), Comfort (mostrador no meio com giro e marcha dos lados e a música do PC), Sport (conta-giros e velocímetro de ponteiro com a música no meio) e Heavy (conta-giros vermelho no meio, pressão por eixo e temperatura em blocos). Cada modo tem a página do painel e a de Mensagens. Placa de limite, hora, temperatura externa, autonomia, trip, piloto automático, luzes de lâmpada, Motor B completo e ignição da Série C.",
-      "versao": "1.0",
-      "atualizado": "2026-12-02",
+      "versao": "1.1",
+      "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 7.8,
       "miniatura": "miniaturas/nexus_cockpit_b13.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B13.simhubdash",
-      "novidades": "Painel novo. Funciona no app atual; o Motor B novo (luzes de lâmpada, pressão do ar por eixo, computador de bordo) chega com o app 1.9.40."
+      "novidades": "Versão 1.1: transição nova na troca de modo (o painel recua, uma faixa de luz na cor do modo abre no meio e o novo chega com zoom), com fade entre o painel e as mensagens. A transição nova e o Motor B novo chegam com o app 1.9.40; no app atual a troca é em fade."
     }
   ],
   "abas": [
