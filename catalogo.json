@@ -1478,15 +1478,15 @@
     }
   ],
   "app": {
-    "versao": "1.9.46",
-    "codigo": 56,
+    "versao": "1.9.47",
+    "codigo": 57,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "YouTube em tela cheia na multimídia do caminhão sem zoom e sem cortar (o botão de tela cheia do próprio YouTube também). Trocar de rádio na multimídia agora troca de verdade, e rádio, música e YouTube/Spotify do PC não tocam juntos."
+    "notas": "Copiloto com jeito de falar (profissional, bem-humorado ou rádio de estrada). Sistema pneumático: pressão do ar, ar caindo rápido e tempo para encher. Assistentes de condução: partida em subida, ângulo da carreta, curva no limite e risco de tombar, furo de pneu simulado (opcional). Acessibilidade: letra maior, alto contraste e avisos em voz. Widget na tela inicial do Android."
   },
   "programa": {
-    "versao": "1.9.22",
-    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.22.exe",
-    "notas": "YouTube em tela cheia na multimídia mostrando só o vídeo, sem zoom e sem cortar. A imagem do YouTube não some mais depois de um tempo parado. Rádio, música e YouTube/Spotify não tocam juntos."
+    "versao": "1.9.23",
+    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.23.exe",
+    "notas": "Copiloto com holograma no para-brisa: 5 modelos, 7 cores, posição, tamanho e opacidade (Insert > Copiloto). O jogo agora manda inclinação, força nas curvas e ângulo da carreta para os assistentes do app."
   },
   "mac": {
     "versao": "1.9.3",
@@ -1494,6 +1494,13 @@
     "notas": "Primeira versão para Mac: programa, plugin do ETS2/ATS e app de painel."
   },
   "noticias": [
+    {
+      "id": "2026-12-03-app-1947-pc-1923",
+      "data": "2026-12-03",
+      "titulo": "App 1.9.47 e programa do PC 1.9.23",
+      "texto": "Novidades: holograma do copiloto no para-brisa (5 modelos e 7 cores), copiloto com personalidade, sistema pneumático, assistentes de condução (partida em subida, ângulo da carreta, risco de tombar), acessibilidade e widget do Android. Feche o jogo antes de atualizar o programa do PC. Pode levar uns 5 minutos para o GitHub atualizar.",
+      "onde": "todos"
+    },
     {
       "id": "2026-12-03-app-1946-pc-1922",
       "data": "2026-12-03",
