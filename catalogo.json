@@ -763,13 +763,13 @@
       "nome": "Nexus Cockpit A63 GTA VI Vice City",
       "autor": "Cildo Jr",
       "descricao": "Painel GTA VI Vice City com mapa ao vivo no lugar do conta-giros, velocímetro, marcadores de combustível, óleo e temperatura, estrelas de estado e abas de toque.",
-      "versao": "1.1",
+      "versao": "1.2",
       "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 33.0,
-      "miniatura": "miniaturas/nexus_cockpit_a63.jpg",
+      "miniatura": "miniaturas/nexus_cockpit_a63_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A63.simhubdash",
-      "novidades": "Versão 1.1: moldura, relógios e luzes parados; na troca de página só o meio muda, esmaecendo suave."
+      "novidades": "Versão 1.2: saíram as duas barras de baixo (Rádio, Mídia, Mapa, GTA Online / Missões, Estatísticas, Veículos, Config.) e o painel ficou mais largo (16:9); moldura parada e só o meio troca, suave."
     },
     {
       "id": "nexus_cockpit_a65",
