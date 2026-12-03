@@ -84,26 +84,26 @@
       "nome": "Nexus Cockpit A10 Volvo FH Digital",
       "autor": "Cildo Jr",
       "descricao": "Volvo FH digital com moldura fixa: só o palco central troca de página (caminhão, mapa ao vivo, manutenção). 4 modos de condução com cores Eco verde, Comfort azul, Sport vermelho e Heavy amarelo. Toque no logo NEXUS ou use o app para trocar.",
-      "versao": "1.8",
-      "atualizado": "2026-11-26",
+      "versao": "1.9",
+      "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 28.6,
       "miniatura": "miniaturas/nexus_cockpit_a10.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A10.simhubdash",
-      "novidades": "Versão 1.8: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Versão 1.7: Varredura de todos os marcadores (barras e ponteiros) ao ligar a chave. Novo ícone de bloqueio de diferencial entre o cruise e o farol; setas só no topo; abertura NEXUS + Volvo FH com o caminhão; varredura dos ponteiros; injeção; temperatura azul piscando; reserva de combustível; câmbio M/D/L/H. Bloqueio de diferencial: ícone amarelo só aceso quando ativo (apagado fica escuro)."
+      "novidades": "Versão 1.9: a moldura, os relógios e as luzes agora ficam parados de verdade; na troca de página só a tela do meio muda, esmaecendo suave."
     },
     {
       "id": "nexus_cockpit_a11",
       "nome": "Nexus Cockpit A11 Volvo FH Cluster",
       "autor": "Cildo Jr",
       "descricao": "Volvo FH com tela central: só o palco do meio troca de página (caminhão, mapa ao vivo, manutenção). 4 modos de condução com cores Eco verde, Comfort azul, Sport vermelho e Heavy amarelo, ponteiros acompanhando o modo. Toque no logo Volvo ou use o app para trocar.",
-      "versao": "1.5",
-      "atualizado": "2026-11-16",
+      "versao": "1.6",
+      "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 30.9,
       "miniatura": "miniaturas/nexus_cockpit_a11.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A11.simhubdash",
-      "novidades": "Versão 1.5: Nova animação de abertura NEXUS VOLVO FH com o caminhão. Varredura de todos os marcadores (barras e ponteiros) ao ligar a chave. Temperatura pisca em azul com motor frio; luzes de injeção e bateria acendem ao ligar a chave. Bloqueio de diferencial, reserva de combustível piscando e câmbio M/D/L/H."
+      "novidades": "Versão 1.6: a moldura, os relógios e as luzes agora ficam parados de verdade; na troca de página só a tela do meio muda, esmaecendo suave."
     },
     {
       "id": "nexus_cockpit_a14",
@@ -138,13 +138,13 @@
       "nome": "Nexus Cockpit A16 Iveco Hi-Way",
       "autor": "Cildo Jr",
       "descricao": "Iveco Hi-Way com caminhão no centro: o palco do meio troca de página (caminhão, mapa ao vivo, manutenção). 4 modos de condução com cores Eco verde, Comfort azul, Sport vermelho e Heavy amarelo. Toque no logo IVECO ou use o app para trocar.",
-      "versao": "1.4",
-      "atualizado": "2026-11-26",
+      "versao": "1.5",
+      "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 29.8,
       "miniatura": "miniaturas/nexus_cockpit_a16.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A16.simhubdash",
-      "novidades": "Versão 1.4: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Versão 1.3: Varredura de todos os marcadores (barras e ponteiros) ao ligar a chave. A barra inferior do app não cobre mais as luzes. a faixa de luzes subiu e não fica mais escondida atrás da barra do app. o número da velocidade desceu para ficar entre o pino central e o km/h, sem cobrir o ponteiro. Painel novo. Animação de abertura NEXUS / IVECO HI-WAY com o caminhão ao ligar a chave, varredura dos ponteiros, temperatura piscando em azul com motor frio, luzes de injeção, bateria e bloqueio de diferencial, reserva de combustível piscando e câmbio M/D/L/H."
+      "novidades": "Versão 1.5: a moldura, os relógios e as luzes agora ficam parados de verdade; na troca de página só a tela do meio muda, esmaecendo suave."
     },
     {
       "id": "nexus_cockpit_a17",
