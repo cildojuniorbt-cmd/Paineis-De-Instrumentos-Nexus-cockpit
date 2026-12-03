@@ -992,65 +992,65 @@
       "nome": "Nexus Cockpit B1",
       "autor": "Cildo Jr",
       "descricao": "Painel novo da Série B com quatro layouts que trocam sozinhos com o modo de condução: Sport com dois mostradores de ponteiro, Comfort com o mostrador central, o caminhão na faixa e a Central, Eco com a barra de giro verde/amarela/vermelha e a música, e Heavy com as escadas de giro, a Central e o caminhão com ar, óleo, água e pneus. Motor B (ponteiros e barras com peso, partida em etapas, setas com tic-tac, avisos rápidos, sons, modo noturno), ignição da Série C e mensagens do veículo da Série B.",
-      "versao": "2.1",
+      "versao": "2.2",
       "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 8.0,
+      "tamanhoMB": 8.4,
       "miniatura": "miniaturas/nexus_cockpit_b1.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B1.simhubdash",
-      "novidades": "Versão 2.1 (app 1.9.40 e plugin do PC atualizado): Motor B novo: as luzes acendem e apagam como lâmpada (só com a ignição, tremem na partida, mais fracas à noite), teste de lâmpadas ao ligar, alertas piscando conforme a gravidade, motor frio e respiro do giro na troca de marcha."
+      "novidades": "Versão 2.2: as luzes e as setas voltam a funcionar no app atual (seguem o jogo direto); com o app 1.9.40 elas viram luzes de lâmpada do Motor B, com teste de lâmpadas e alertas pela gravidade."
     },
     {
       "id": "nexus_cockpit_b2",
       "nome": "Nexus Cockpit B2",
       "autor": "Cildo Jr",
       "descricao": "Painel premium da Série B com aros cromados e vidro, e o melhor dos dois motores. Motor B: ponteiros com peso, partida em etapas, setas com tic-tac, avisos rápidos no meio do painel, sons de painel, modo noturno e 4 estilos para escolher (Clássico, Esportivo, Discreto e Navegação com mapa na tela toda). Série C: abertura na ignição, Bem-vindo e Até logo, cor dos brilhos e ponteiros pelo modo de condução. Mensagens do veículo no estilo próprio da Série B. Páginas: Central, Mapa, Bordo e Mensagens.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-11-30",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 5.6,
+      "tamanhoMB": 5.9,
       "miniatura": "miniaturas/nexus_cockpit_b2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B2.simhubdash",
-      "novidades": "Versão 1.4 (app 1.9.40 e plugin do PC atualizado): Motor B novo: as luzes acendem e apagam como lâmpada (só com a ignição, tremem na partida, mais fracas à noite), teste de lâmpadas ao ligar, alertas piscando conforme a gravidade, motor frio e respiro do giro na troca de marcha."
+      "novidades": "Versão 1.5: as luzes e as setas voltam a funcionar no app atual (seguem o jogo direto); com o app 1.9.40 elas viram luzes de lâmpada do Motor B, com teste de lâmpadas e alertas pela gravidade."
     },
     {
       "id": "nexus_cockpit_b3",
       "nome": "Nexus Cockpit B3",
       "autor": "Cildo Jr",
       "descricao": "Painel laranja de três mostradores com páginas que mudam com o modo de condução, no mostrador da direita: Heavy com o caminhão, ar e óleo; Sport com o giro digital e a barra de troca; Comfort com a navegação e o mapa redondo; Eco com o computador de bordo e a nota. Matriz de LED com a marcha (Sport) ou o limite da via, telinhas com viagem, data, hora, temperatura, música e peso, luzes da própria arte acendendo e o Motor B (ponteiros com peso, partida, setas com tic-tac, avisos rápidos, sons). A engrenagem e o menu trocam de página; os botões redondos trocam a música.",
-      "versao": "1.6",
+      "versao": "1.7",
       "atualizado": "2026-12-01",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 8.7,
+      "tamanhoMB": 9.1,
       "miniatura": "miniaturas/nexus_cockpit_b3.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B3.simhubdash",
-      "novidades": "Versão 1.6 (app 1.9.40 e plugin do PC atualizado): Motor B novo: as luzes acendem e apagam como lâmpada (só com a ignição, tremem na partida, mais fracas à noite), teste de lâmpadas ao ligar, alertas piscando conforme a gravidade, motor frio e respiro do giro na troca de marcha."
+      "novidades": "Versão 1.7: as luzes e as setas voltam a funcionar no app atual (seguem o jogo direto); com o app 1.9.40 elas viram luzes de lâmpada do Motor B, com teste de lâmpadas e alertas pela gravidade."
     },
     {
       "id": "nexus_cockpit_b4",
       "nome": "Nexus Cockpit B4",
       "autor": "Cildo Jr",
       "descricao": "Painel azul no estilo Jeep Commander, adaptado para caminhão (giro até 2.800 rpm, velocidade até 120 km/h, consumo até 4 km/L). Páginas: Condução (dois mostradores com ponteiro e trilha amarela, velocidade, hora, temperatura e limite), Consumo (arco de média, autonomia e consumo atual), Áudio (música do PC com anterior, tocar e próximo), Minimalista (barra de giro e velocidade grande) e Mensagens. Luzes da própria arte acendendo (farol e lanternas à esquerda, farol alto e luz rotativa à direita), Motor B (ponteiros com peso, partida, setas com tic-tac, avisos rápidos, sons) e ignição da Série C. As setinhas de cima trocam de página.",
-      "versao": "1.6",
+      "versao": "1.7",
       "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 9.5,
       "miniatura": "miniaturas/nexus_cockpit_b4_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B4.simhubdash",
-      "novidades": "Versão 1.6 (app 1.9.40 e plugin do PC atualizado): luz de pausa obrigatória na faixa de alertas, medidor de turbo, as luzes acendem e apagam como lâmpada (só com a ignição, tremem na partida, mais fracas à noite), teste de lâmpadas ao ligar, alertas piscando conforme a gravidade, motor frio e respiro do giro na troca de marcha."
+      "novidades": "Versão 1.7: as luzes e as setas voltam a funcionar no app atual (seguem o jogo direto); com o app 1.9.40 elas viram luzes de lâmpada do Motor B, com teste de lâmpadas e alertas pela gravidade."
     },
     {
       "id": "nexus_cockpit_b5",
       "nome": "Nexus Cockpit B5",
       "autor": "Cildo Jr",
-      "descricao": "Painel estilo BMW adaptado para caminhão, com cinco visuais que trocam sozinhos com o modo de condução: Simples (Eco, com o computador de bordo no meio), Navegação (mapa de verdade no meio, consumo em L/100 km), Conforto (Comfort, com o caminhão), Track (Sport, barras que enchem com giro e velocidade, carga e dados da viagem) e Technology (Heavy, faixas vermelhas que enchem). Toque nas abas de cima para passar para o próximo visual. Ponteiros estilo BMW, fileira de luzes que só aparecem acesas, Motor B completo e ignição da Série C.",
-      "versao": "1.0",
+      "descricao": "Painel estilo BMW adaptado para caminhão, um visual para cada modo de condução: Eco (Simples, com o computador de bordo no meio), Comfort (Conforto, com o caminhão), Sport (Track, barras que enchem com giro e velocidade) e Heavy (Technology, faixas vermelhas que enchem). Cada modo tem 3 páginas: o visual, a Navegação (o mesmo visual com o mapa de verdade no meio) e as Mensagens. Ponteiros estilo BMW, fileira de luzes que só aparecem acesas, Motor B completo e ignição da Série C.",
+      "versao": "1.1",
       "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 9.2,
+      "tamanhoMB": 12.4,
       "miniatura": "miniaturas/nexus_cockpit_b5.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.B5.simhubdash",
-      "novidades": "Versão 1.0 de teste (precisa do app 1.9.40 e do plugin do PC atualizado)."
+      "novidades": "Versão 1.1: cada modo de condução ganhou a sua página de Navegação com o mapa no meio. Funciona no app atual; o Motor B novo (luzes de lâmpada, computador de bordo, pausa) chega com o app 1.9.40."
     }
   ],
   "abas": [
