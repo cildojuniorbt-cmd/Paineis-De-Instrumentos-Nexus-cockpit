@@ -1373,15 +1373,15 @@
     }
   ],
   "app": {
-    "versao": "1.9.30",
-    "codigo": 40,
+    "versao": "1.9.42",
+    "codigo": 52,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Conexão com o PC mais firme: o app não esquece mais o PC, procura sozinho na rede quando o aviso do PC não chega, reconecta ao voltar para o app e ao trocar de Wi-Fi, e não cai mais com o Wi-Fi em economia de energia. Também traz tudo da 1.9.29: navegador completo, Button Box removíveis e a central certa no tablet."
+    "notas": "Copiloto com inteligência: pergunte qualquer coisa sobre o jogo, o caminhão e a viagem (já vem funcionando, sem configurar). Aba Mídia em tela cheia como controle remoto da multimídia do caminhão, com YouTube e Spotify tocando no PC. Painéis sempre em ordem (A1, A2, A3...), mapa mais perto (400 m), Diário do caminhoneiro na tela inicial, foto do caminhão e mapa integrado nos painéis, e opção de esconder os botões de cima do painel."
   },
   "programa": {
-    "versao": "1.9.15",
-    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.15.exe",
-    "notas": "Botão Reconectar no Painel: procura o jogo de novo e reconecta os celulares e tablets. Lista de dispositivos sem repetir o mesmo celular quando o IP muda. Versão do navegador atualizada (transições, mapas e Nexus Central) e sempre na versão mais nova no iPhone. Dica para o aviso \"Esta conexão não é privada\" do iPhone embaixo do QR code."
+    "versao": "1.9.17",
+    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.17.exe",
+    "notas": "Painel Nexus dentro do jogo (tecla Insert): recursos, HUD com prévia, perfil com carteira de motorista, modos de condução e força no volante, tudo no jogo. YouTube e Spotify na multimídia do caminhão, com som no PC (tecla End para usar o mouse na multimídia). Painel do app atrás do volante, tela virtual para caminhões de ponteiro, câmera de ré em tela cheia e HUD que apaga quando o motorista pisca de cansaço. O programa agora fica na bandeja do Windows ao minimizar."
   },
   "mac": {
     "versao": "1.9.3",
@@ -1389,6 +1389,13 @@
     "notas": "Primeira versão para Mac: programa, plugin do ETS2/ATS e app de painel."
   },
   "noticias": [
+    {
+      "id": "2026-12-03-app-1942-pc-1917",
+      "data": "2026-12-03",
+      "titulo": "Copiloto com IA e YouTube na cabine",
+      "texto": "App 1.9.42 e programa do PC 1.9.17: copiloto com inteligência que responde sobre o jogo, YouTube e Spotify na multimídia do caminhão com som no PC, aba Mídia como controle remoto, Painel Nexus dentro do jogo (Insert) e painel do app atrás do volante. Pode levar uns 5 minutos para o GitHub atualizar.",
+      "onde": "todos"
+    },
     {
       "id": "2026-12-01-app-1930",
       "data": "2026-12-01",
