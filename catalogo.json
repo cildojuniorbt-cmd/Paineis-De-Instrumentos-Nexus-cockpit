@@ -19,13 +19,13 @@
       "nome": "Nexus Cockpit A2",
       "autor": "Cildo Jr",
       "descricao": "Painel digital Nexus Truck OS: velocímetro e conta-giros com arcos de luz, marcha (D/M e N/R), cruise control, 9 luzes (setas, pisca-alerta, faróis, neblina, freio de mão, injeção, bateria, temperatura), barra com combustível, água, óleo, bateria, ar dos freios, AdBlue, carga e consumo. 4 modos de condução com cores próprias e varredura ao ligar a chave.",
-      "versao": "3.4",
+      "versao": "3.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 21.3,
+      "tamanhoMB": 21.5,
       "miniatura": "miniaturas/nexus_cockpit_a2_v3.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A2.simhubdash",
-      "novidades": "Versão 3.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 3.5: o painel agora tem uma cor só (Turquesa), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "scania_113h",
@@ -84,26 +84,26 @@
       "nome": "Nexus Cockpit A10 Volvo FH Digital",
       "autor": "Cildo Jr",
       "descricao": "Volvo FH digital com moldura fixa: só o palco central troca de página (caminhão, mapa ao vivo, manutenção). 4 modos de condução com cores Eco verde, Comfort azul, Sport vermelho e Heavy amarelo. Toque no logo NEXUS ou use o app para trocar.",
-      "versao": "1.10",
+      "versao": "1.11",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 28.5,
+      "tamanhoMB": 28.6,
       "miniatura": "miniaturas/nexus_cockpit_a10.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A10.simhubdash",
-      "novidades": "Versão 1.10: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.11: o painel agora tem uma cor só (Prata), em todos os modos de condução. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a11",
       "nome": "Nexus Cockpit A11 Volvo FH Cluster",
       "autor": "Cildo Jr",
       "descricao": "Volvo FH com tela central: só o palco do meio troca de página (caminhão, mapa ao vivo, manutenção). 4 modos de condução com cores Eco verde, Comfort azul, Sport vermelho e Heavy amarelo, ponteiros acompanhando o modo. Toque no logo Volvo ou use o app para trocar.",
-      "versao": "1.7",
+      "versao": "1.8",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 30.9,
+      "tamanhoMB": 32.7,
       "miniatura": "miniaturas/nexus_cockpit_a11.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A11.simhubdash",
-      "novidades": "Versão 1.7: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.8: o painel agora tem uma cor só (Âmbar), em todos os modos de condução. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a14",
@@ -138,13 +138,13 @@
       "nome": "Nexus Cockpit A16 Iveco Hi-Way",
       "autor": "Cildo Jr",
       "descricao": "Iveco Hi-Way com caminhão no centro: o palco do meio troca de página (caminhão, mapa ao vivo, manutenção). 4 modos de condução com cores Eco verde, Comfort azul, Sport vermelho e Heavy amarelo. Toque no logo IVECO ou use o app para trocar.",
-      "versao": "1.6",
+      "versao": "1.7",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 29.7,
+      "tamanhoMB": 31.2,
       "miniatura": "miniaturas/nexus_cockpit_a16.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A16.simhubdash",
-      "novidades": "Versão 1.6: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.7: o painel agora tem uma cor só (Laranja), em todos os modos de condução. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a17",
@@ -235,52 +235,52 @@
       "nome": "Nexus Cockpit A23 L200 Triton",
       "autor": "Cildo Jr",
       "descricao": "Painel digital da L200 Triton com arcos de velocidade e rotação, caminhonete no centro que troca de página (veículo, mapa ao vivo, manutenção) e seletor de modos. 4 modos de condução trocam a cor e destacam a aba (Eco, Normal, Gravel e Mud). Toque no logo Mitsubishi ou use o app para trocar.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 19.7,
+      "tamanhoMB": 20.8,
       "miniatura": "miniaturas/nexus_cockpit_a23.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A23.simhubdash",
-      "novidades": "Versão 1.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.5: o painel agora tem uma cor só (Prata), em todos os modos de condução. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a24",
       "nome": "Nexus Cockpit A24 Corolla Altis",
       "autor": "Cildo Jr",
       "descricao": "Painel digital do Corolla Altis com conta-giros e velocímetro em arco, velocidade digital no topo, carro no centro que troca de página (veículo, mapa ao vivo, manutenção) e fileira de luzes. 4 modos de condução trocam a cor do painel (Eco verde, Comfort azul, Sport vermelho, Heavy amarelo). Toque no logo Toyota ou use o app para trocar.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 19.8,
+      "tamanhoMB": 21.0,
       "miniatura": "miniaturas/nexus_cockpit_a24.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A24.simhubdash",
-      "novidades": "Versão 1.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.5: o painel agora tem uma cor só (Índigo), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a25",
       "nome": "Nexus Cockpit A25 MAN Marcador",
       "autor": "Cildo Jr",
       "descricao": "Painel digital MAN com marcador de giros no arco, velocidade grande no centro, barras de óleo, temperatura, ar 1 e 2, bateria e combustível, faixa de viagem/consumo/autonomia e fileira de luzes. O centro troca de página (estrada, mapa ao vivo, manutenção). 4 modos de condução mudam a cor (Eco verde, Comfort azul, Sport vermelho, Heavy amarelo).",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 17.6,
+      "tamanhoMB": 18.5,
       "miniatura": "miniaturas/nexus_cockpit_a25_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A25.simhubdash",
-      "novidades": "Versão 1.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.5: o painel agora tem uma cor só (Rosa), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a26",
       "nome": "Nexus Cockpit A26 MAN Duplo Mostrador",
       "autor": "Cildo Jr",
       "descricao": "Painel digital MAN com conta-giros e velocímetro de ponteiro, termômetro lateral segmentado, caminhão no centro que troca de página (veículo, mapa ao vivo, manutenção), pressões de óleo e ar, bateria e faixa de consumo, viagem, velocidade média e autonomia. 4 modos de condução mudam a cor (Eco verde, Comfort azul, Sport vermelho, Heavy amarelo).",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 24.2,
+      "tamanhoMB": 24.5,
       "miniatura": "miniaturas/nexus_cockpit_a26_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A26.simhubdash",
-      "novidades": "Versão 1.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.5: o painel agora tem uma cor só (Menta), em todos os modos de condução. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a27",
@@ -301,13 +301,13 @@
       "nome": "Nexus Cockpit A28 IVECO S-Way",
       "autor": "Cildo Jr",
       "descricao": "Painel digital IVECO S-Way com barra de giros em blocos, velocidade grande dentro de um arco que enche com a velocidade, caminhão no centro que troca para um mapa ao vivo ou manutenção, barras de óleo, temperatura, ar 1 e 2, bateria e combustível, e faixa completa de luzes. 4 modos de condução mudam a cor (Eco verde, Comfort azul, Sport vermelho, Heavy amarelo). Toque no logo IVECO para trocar.",
-      "versao": "1.5",
+      "versao": "1.6",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 24.3,
+      "tamanhoMB": 25.8,
       "miniatura": "miniaturas/nexus_cockpit_a28_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A28.simhubdash",
-      "novidades": "Versão 1.5: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.6: o painel agora tem uma cor só (Âmbar), em todos os modos de condução. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a30",
@@ -353,52 +353,52 @@
       "nome": "Nexus Cockpit A32 Ford Cargo",
       "autor": "Cildo Jr",
       "descricao": "Painel azul com Ford Cargo: velocímetro e RPM analógicos, quatro medidores (temperatura, combustível e dois de ar), luzes, mapa esmaecido e manutenção.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 27.7,
+      "tamanhoMB": 29.3,
       "miniatura": "miniaturas/nexus_cockpit_a32.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A32.simhubdash",
-      "novidades": "Versão 1.3: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.4: o painel agora tem uma cor só (Ouro), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a33",
       "nome": "Nexus Cockpit A33 DAF Azul",
       "autor": "Cildo Jr",
       "descricao": "Painel DAF azul com velocímetro e RPM analógicos, barras de combustível e ar, luzes, mapa esmaecido e manutenção.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 25.3,
+      "tamanhoMB": 26.8,
       "miniatura": "miniaturas/nexus_cockpit_a33.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A33.simhubdash",
-      "novidades": "Versão 1.3: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.4: o painel agora tem uma cor só (Azul), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a34",
       "nome": "Nexus Cockpit A34 DAF Escuro",
       "autor": "Cildo Jr",
       "descricao": "Painel DAF escuro com velocímetro e RPM analógicos, barras de combustível e ar, luzes, mapa esmaecido e manutenção.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 23.0,
+      "tamanhoMB": 24.3,
       "miniatura": "miniaturas/nexus_cockpit_a34.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A34.simhubdash",
-      "novidades": "Versão 1.3: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.4: o painel agora tem uma cor só (Roxo), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a35",
       "nome": "Nexus Cockpit A35 Scania Analógico",
       "autor": "Cildo Jr",
       "descricao": "Painel Scania com velocímetro e RPM analógicos, arcos de combustível e temperatura, display central com combustível e distância, luzes, mapa esmaecido e manutenção.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 21.3,
+      "tamanhoMB": 22.5,
       "miniatura": "miniaturas/nexus_cockpit_a35.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A35.simhubdash",
-      "novidades": "Versão 1.3: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.4: o painel agora tem uma cor só (Âmbar), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a36",
@@ -433,13 +433,13 @@
       "nome": "Nexus Cockpit A38 MAN TGX",
       "autor": "Cildo Jr",
       "descricao": "Painel MAN TGX híbrido: velocímetro e conta-giros analógicos, barras de combustível e AdBlue, display central com marcha, hora, consumo e autonomia.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 26.9,
+      "tamanhoMB": 28.5,
       "miniatura": "miniaturas/nexus_cockpit_a38.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A38.simhubdash",
-      "novidades": "Versão 1.3: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.4: o painel agora tem uma cor só (Turquesa), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a39",
@@ -474,13 +474,13 @@
       "nome": "Nexus Cockpit A41 Scania Ciano",
       "autor": "Cildo Jr",
       "descricao": "Painel Scania ciano: velocímetro e conta-giros analógicos, velocidade digital, barras de pressão, combustível e temperatura, marcha, hora e autonomia.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 24.9,
+      "tamanhoMB": 26.3,
       "miniatura": "miniaturas/nexus_cockpit_a41.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A41.simhubdash",
-      "novidades": "Versão 1.3: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.4: o painel agora tem uma cor só (Ciano), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a42",
@@ -501,65 +501,65 @@
       "nome": "Nexus Cockpit A43 DAF Digital Azul",
       "autor": "Cildo Jr",
       "descricao": "Painel DAF digital azul: velocidade e rotação em números grandes, barras de combustível e AdBlue, marcha, hora, autonomia, odômetro, temperatura e luzes de freio/ABS.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 22.4,
+      "tamanhoMB": 23.7,
       "miniatura": "miniaturas/nexus_cockpit_a43.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A43.simhubdash",
-      "novidades": "Versão 1.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.5: o painel agora tem uma cor só (Azul), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a44",
       "nome": "Nexus Cockpit A44 DAF Digital Barras",
       "autor": "Cildo Jr",
       "descricao": "Painel DAF digital: velocidade e rotação em números grandes, marcha, hora, autonomia, consumo médio, odômetro, temperatura, combustível e AdBlue.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 22.3,
+      "tamanhoMB": 23.5,
       "miniatura": "miniaturas/nexus_cockpit_a44.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A44.simhubdash",
-      "novidades": "Versão 1.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.5: o painel agora tem uma cor só (Cobre), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a45",
       "nome": "Nexus Cockpit A45 Scania Minimalista",
       "autor": "Cildo Jr",
       "descricao": "Painel Scania digital minimalista: velocidade e rotação com medidores verticais ao vivo, barras de óleo, temperatura e pressão, marcha, consumo, hora e odômetro.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 15.5,
+      "tamanhoMB": 16.2,
       "miniatura": "miniaturas/nexus_cockpit_a45.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A45.simhubdash",
-      "novidades": "Versão 1.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.5: o painel agora tem uma cor só (Prata), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a46",
       "nome": "Nexus Cockpit A46 Volvo Ciano",
       "autor": "Cildo Jr",
       "descricao": "Painel Volvo ciano: velocímetro analógico, barra de rotação, barras de combustível e temperatura, marcha, consumo, autonomia, hora e odômetro.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 16.9,
+      "tamanhoMB": 18.0,
       "miniatura": "miniaturas/nexus_cockpit_a46.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A46.simhubdash",
-      "novidades": "Versão 1.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.5: o painel agora tem uma cor só (Magenta), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a47",
       "nome": "Nexus Cockpit A47 Volvo Verde (mph)",
       "autor": "Cildo Jr",
       "descricao": "Painel Volvo com velocímetro analógico em mph, barras de rotação, combustível, AdBlue, temperatura, óleo e pressão, marcha, consumo em mpg e distâncias em milhas.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 25.6,
+      "tamanhoMB": 27.1,
       "miniatura": "miniaturas/nexus_cockpit_a47.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A47.simhubdash",
-      "novidades": "Versão 1.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.5: o painel agora tem uma cor só (Ouro), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a48",
@@ -580,39 +580,39 @@
       "nome": "Nexus Cockpit A49 Scania 113H Ciano",
       "autor": "Cildo Jr",
       "descricao": "Painel Scania 113H ciano: conta-giros e velocímetro analógicos com leitura digital, barras de combustível e AdBlue, óleo, bateria, temperatura, ar 1 e 2, marcha, hora, autonomia, odômetro e consumo.",
-      "versao": "1.5",
+      "versao": "1.6",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 21.5,
+      "tamanhoMB": 22.7,
       "miniatura": "miniaturas/nexus_cockpit_a49_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A49.simhubdash",
-      "novidades": "Versão 1.5: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.6: o painel agora tem uma cor só (Âmbar), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a50",
       "nome": "Nexus Cockpit A50 Scania 113H Laranja",
       "autor": "Cildo Jr",
       "descricao": "Painel Scania 113H laranja: conta-giros e velocímetro analógicos com leitura digital, barras de combustível e AdBlue, óleo, bateria, temperatura, ar 1 e 2, marcha, hora, autonomia, odômetro e consumo.",
-      "versao": "1.5",
+      "versao": "1.6",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 22.3,
+      "tamanhoMB": 23.6,
       "miniatura": "miniaturas/nexus_cockpit_a50_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A50.simhubdash",
-      "novidades": "Versão 1.5: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.6: o painel agora tem uma cor só (Âmbar), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a51",
       "nome": "Nexus Cockpit A51 HUD Azul Mapa",
       "autor": "Cildo Jr",
       "descricao": "HUD azul com mapa: velocidade e giros digitais, setas laterais, barras de combustível e temperatura, distância da navegação, autonomia, hora, carga, consumo e modo de câmbio.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 21.6,
+      "tamanhoMB": 22.9,
       "miniatura": "miniaturas/nexus_cockpit_a51.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A51.simhubdash",
-      "novidades": "Versão 1.4: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.5: o painel agora tem uma cor só (Azul), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a52",
@@ -698,39 +698,39 @@
       "nome": "Nexus Cockpit A58 Jesus Ouro",
       "autor": "Cildo Jr",
       "descricao": "Cluster preto e dourado com Jesus e cruz: velocímetro, conta-giros, mostradores de combustível, temperatura, óleo e bateria ao vivo, faixa com viagem, distância, autonomia, consumo, hora e temperatura, e luzes de aviso.",
-      "versao": "1.2",
+      "versao": "1.3",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 27.7,
+      "tamanhoMB": 29.1,
       "miniatura": "miniaturas/nexus_cockpit_a58.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A58.simhubdash",
-      "novidades": "Versão 1.2: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.3: o painel agora tem uma cor só (Prata), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a59",
       "nome": "Nexus Cockpit A59 Jesus Cruz",
       "autor": "Cildo Jr",
       "descricao": "Cluster dourado com Jesus e a cruz: velocímetro, conta-giros com faixa ECO, mostradores de combustível e temperatura ao vivo, central com consumo, viagem, piloto automático, marcha, modo de condução e odômetro, e faixa de luzes com setas.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 34.0,
+      "tamanhoMB": 36.0,
       "miniatura": "miniaturas/nexus_cockpit_a59.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A59.simhubdash",
-      "novidades": "Versão 1.3: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.4: o painel agora tem uma cor só (Ouro), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a60",
       "nome": "Nexus Cockpit A60 Iveco Jesus",
       "autor": "Cildo Jr",
       "descricao": "Cluster Iveco com cruz e Jesus: velocímetro, conta-giros com faixa ECO, mostradores de combustível e temperatura ao vivo, central com consumo, viagem, piloto automático, marcha, modo de condução e odômetro, e faixa de luzes com setas.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 32.5,
+      "tamanhoMB": 34.5,
       "miniatura": "miniaturas/nexus_cockpit_a60.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A60.simhubdash",
-      "novidades": "Versão 1.3: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 1.4: o painel agora tem uma cor só (Turquesa), em todos os modos de condução. Um ícone pequeno mostra o modo de condução em uso. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a61",
