@@ -1376,12 +1376,12 @@
     "versao": "1.9.43",
     "codigo": 53,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Motores novos por série: Série A com o Motor A (ponteiros suaves, números que rolam, aviso fino no topo, modo foco e escolha de cor do painel segurando o dedo), Série B só com o que é dela e Série C com o Motor C (\"Bom dia\" na ignição, \"Até logo\" com o resumo da viagem, brilho vermelho na freada forte e marcha sugerida no painel). Painéis A com uma cor só e ícone do modo de condução, transição portal na troca de modo da Série C e o nome do modo aparece no aviso ao trocar."
+    "notas": "Motores novos por série: Série A com o Motor A (ponteiros suaves, números que rolam, aviso fino no topo, modo foco e escolha de cor do painel segurando o dedo), Série B só com o que é dela e Série C com o Motor C (\"Bom dia\" na ignição, \"Até logo\" com o resumo da viagem, brilho vermelho na freada forte e marcha sugerida no painel). Painéis A com uma cor só e ícone do modo de condução, transição portal na troca de modo da Série C e o nome do modo aparece no aviso ao trocar. Também: copiloto com vozes para escolher e perguntas de explicação respondidas pela inteligência, botão para limpar os painéis baixados (fica só o A1), botões de cima do painel com liga/desliga, e a versão de navegador (iPhone/iPad) igual ao app: Série A e C completas, player de música, Mostrar no caminhão e tela cheia pela Tela de Início."
   },
   "programa": {
     "versao": "1.9.17",
     "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.17.exe",
-    "notas": "Painel Nexus dentro do jogo (tecla Insert): recursos, HUD com prévia, perfil com carteira de motorista, modos de condução e força no volante, tudo no jogo. YouTube e Spotify na multimídia do caminhão, com som no PC (tecla End para usar o mouse na multimídia). Painel do app atrás do volante, tela virtual para caminhões de ponteiro, câmera de ré em tela cheia e HUD que apaga quando o motorista pisca de cansaço. O programa agora fica na bandeja do Windows ao minimizar."
+    "notas": "Painel Nexus dentro do jogo (tecla Insert): recursos, HUD com prévia, perfil com carteira de motorista, modos de condução e força no volante, tudo no jogo. YouTube e Spotify na multimídia do caminhão, com som no PC (tecla End para usar o mouse na multimídia). Painel do app atrás do volante, tela virtual para caminhões de ponteiro, câmera de ré em tela cheia e HUD que apaga quando o motorista pisca de cansaço. O programa agora fica na bandeja do Windows ao minimizar. Saindo da oficina do jogo, a troca de óleo é registrada sozinha e aparece \"Oficina OK\" no jogo e no celular."
   },
   "mac": {
     "versao": "1.9.3",
@@ -1389,6 +1389,13 @@
     "notas": "Primeira versão para Mac: programa, plugin do ETS2/ATS e app de painel."
   },
   "noticias": [
+    {
+      "id": "2026-12-03-app-1943",
+      "data": "2026-12-03",
+      "titulo": "App 1.9.43: iPhone igual ao Android e oficina automática",
+      "texto": "Painéis no navegador (iPhone/iPad) agora iguais ao app, vozes do copiloto para escolher, limpar painéis baixados e, no PC, a oficina do jogo já registra a troca de óleo e mostra \"Oficina OK\". Pode levar uns 5 minutos para o GitHub atualizar.",
+      "onde": "todos"
+    },
     {
       "id": "2026-12-03-app-1942-pc-1917",
       "data": "2026-12-03",
