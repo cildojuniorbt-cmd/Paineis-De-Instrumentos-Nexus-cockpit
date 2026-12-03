@@ -778,13 +778,13 @@
       "nome": "Nexus Cockpit C2",
       "autor": "Cildo Jr",
       "descricao": "Painel imersivo: o mapa ao vivo ocupa a tela toda atrás de uma moldura de vidro com dois mostradores (marcha, RPM e temperatura; velocidade e combustível), 14 luzes reais, hora, data, cruise e distância/tempo até o destino. A barra de apps da Nexus Central fica embaixo: Música, Rádio e Spotify abrem um card no meio com o mapa desfocado atrás, o YouTube abre em janela ou em tela cheia, e o Mapa volta para o mapa em tela cheia. 4 modos de condução.",
-      "versao": "1.6",
-      "atualizado": "2026-11-30",
+      "versao": "1.7",
+      "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 15.6,
       "miniatura": "miniaturas/nexus_cockpit_a66.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A66.simhubdash",
-      "novidades": "Versão 1.5: setas piscando em verde, como no C6 (a seta apagada fica parada, cinza). Versão 1.4 (precisa do app 1.9.26): partida refeita, sem a tela de abertura antiga. Primeiro o painel abre, depois aparece o Bem-vindo e só então os ponteiros varrem e as luzes acendem, junto com a checagem dos sistemas. Luzes-espia novas, iguais às de caminhão de verdade. Versão 1.3 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: círculo abrindo do centro. Versão 1.2 (precisa do app 1.9.23): partida e despedida da série C. O painel fica apagado sem ignição; ao ligar, a linha de luz abre o painel e aparece o Bem-vindo; ao desligar, aparece o Até logo, o painel escurece e fecha. O nome do modo aparece ao trocar. Novo estilo imersivo com a barra da Nexus Central"
+      "novidades": "Versão 1.7: Motor C — saudação pelo horário na ignição (\"Bom dia\"), \"Até logo\" com o resumo da viagem (km, tempo, média e nota de economia), brilho vermelho na freada forte e a marcha sugerida no painel. Funciona no app atual; o Motor C chega com a próxima versão do app."
     },
     {
       "id": "nexus_cockpit_a67",
@@ -851,39 +851,39 @@
       "nome": "Nexus Cockpit C7",
       "autor": "Cildo Jr",
       "descricao": "Painel preto e vermelho com quatro vistas: Clássica (relógios grandes, mapa e viagem no meio), Mapa em tela cheia (relógios encolhem para os cantos), Central (Nexus Central no meio) e Esportiva (conta-giros no centro, velocidade grande, barras e uma onda de luz que se mexe conforme o caminhão acelera). Os relógios deslizam e mudam de tamanho entre as vistas.",
-      "versao": "1.5",
-      "atualizado": "2026-11-29",
+      "versao": "1.6",
+      "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 10.5,
       "miniatura": "miniaturas/nexus_cockpit_c7.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C7.simhubdash",
-      "novidades": "Versão 1.5 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: abrindo na diagonal. Com o app 1.9.23: ao desligar a ignição aparece o Até logo, o painel escurece e fecha. Versão 1.4: tela de \"Bem-vindo\" (com o motorista e o caminhão) no mapa ou na Central junto com a varredura da partida. Versão 1.3 (Série C, precisa do app 1.9.22): painel apagado sem ignição; ao ligar, linha de luz, abertura do painel, teste de luzes e varredura dos ponteiros e barras. Cor por modo de condução (Eco verde, Comfort azul, Sport vermelho, Heavy âmbar) nos brilhos, ponteiros e na onda, com faixa de luz e nome do modo na troca. Versão 1.2: vista Esportiva sem o botão Manutenção, com os quatro botões de vista centralizados. Com o app novo, a Nexus Central não fica mais com os botões de cima do player sobre a fileira de apps. Versão 1.1: visual novo a partir dos modelos, onda viva na vista Esportiva e botão de tela cheia no mapa. As vistas, as animações e a onda aparecem no app novo (branch scania-paginas)."
+      "novidades": "Versão 1.6: Motor C — saudação pelo horário na ignição (\"Bom dia\"), \"Até logo\" com o resumo da viagem (km, tempo, média e nota de economia), brilho vermelho na freada forte e a marcha sugerida no painel. Funciona no app atual; o Motor C chega com a próxima versão do app."
     },
     {
       "id": "nexus_cockpit_c8",
       "nome": "Nexus Cockpit C8",
       "autor": "Cildo Jr",
       "descricao": "Painel dourado (série C) com o mapa 3D ao vivo no fundo e uma estrada no meio com assistente de faixa. Quatro páginas: Estrada (velocidade grande, faixas e seta do caminhão), Central (Nexus Central), Desempenho (arco de rotação, marcha, temperaturas e pressões) e Viagem (carga, destino, jornada e caminhão). Barra de luz de cima acende com a rotação e os ícones ficam apagados até a função ligar.",
-      "versao": "1.2",
-      "atualizado": "2026-11-29",
+      "versao": "1.3",
+      "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 5.3,
       "miniatura": "miniaturas/nexus_cockpit_c8.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C8.simhubdash",
-      "novidades": "Versão 1.2 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: abrindo do meio para os lados. Com o app 1.9.23: ao desligar a ignição aparece o Até logo, o painel escurece e fecha. Versão 1.1: Nexus Central maior, encaixada entre a barra de cima e o seletor de modo, com moldura dourada; com o app 1.9.22 a Central usa a cor do modo. Versão 1.0 (precisa do app 1.9.22): mapa 3D ao vivo, assistente de faixa, farol baixo branco e alto azul, injeção, temperatura azul piscando com motor frio, alerta, freio de mão, ACC verde, setas, próxima conversão da rota, música da Central, seletor de modo (dourado no Comfort; Eco verde, Sport vermelho, Heavy azul), partida com varredura e Bem-vindo."
+      "novidades": "Versão 1.3: Motor C — saudação pelo horário na ignição (\"Bom dia\"), \"Até logo\" com o resumo da viagem (km, tempo, média e nota de economia), brilho vermelho na freada forte e a marcha sugerida no painel. Funciona no app atual; o Motor C chega com a próxima versão do app."
     },
     {
       "id": "nexus_cockpit_c9",
       "nome": "Nexus Cockpit C9",
       "autor": "Cildo Jr",
       "descricao": "Painel ciano (série C) com o caminhão NEXUS na estrada no meio e cartões laterais: rotação, próxima conversão, diesel, marcha, rota e temperatura da água. Quatro páginas: Estrada (as linhas de luz da estrada são o assistente de faixa), Central (Nexus Central), Desempenho (arco de rotação, marcha, temperaturas e pressões) e Viagem (carga, destino, jornada e caminhão).",
-      "versao": "1.1",
-      "atualizado": "2026-11-29",
+      "versao": "1.2",
+      "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 6.7,
       "miniatura": "miniaturas/nexus_cockpit_c9.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C9.simhubdash",
-      "novidades": "Versão 1.1 (precisa do app 1.9.25): sino de notificações no topo (branco, amarelo no aviso, vermelho piscando no alerta, com contador) e página Notificações com a checagem dos sistemas ao ligar, o aviso em destaque com OK, o resumo da entrega e a lista de avisos. Partida própria deste painel: tela descendo como monitor. Com o app 1.9.23: ao desligar a ignição aparece o Até logo, o painel escurece e fecha. Versão 1.0 (precisa do app 1.9.22): ícones apagados até a função ligar (farol baixo branco, alto azul, injeção, temperatura azul piscando com motor frio, freio de mão, ACC verde), assistente de faixa nas linhas de luz da estrada, setas, próxima conversão, música da Central, seletor de modo (Comfort com as cores do modelo; Eco verde, Sport vermelho, Heavy âmbar), partida com varredura e Bem-vindo."
+      "novidades": "Versão 1.2: Motor C — saudação pelo horário na ignição (\"Bom dia\"), \"Até logo\" com o resumo da viagem (km, tempo, média e nota de economia), brilho vermelho na freada forte e a marcha sugerida no painel. Funciona no app atual; o Motor C chega com a próxima versão do app."
     },
     {
       "id": "nexus_cockpit_c10",
