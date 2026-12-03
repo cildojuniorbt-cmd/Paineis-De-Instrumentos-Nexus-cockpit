@@ -1370,6 +1370,25 @@
         "pagina1_icones.png"
       ],
       "novidades": ""
+    },
+    {
+      "id": "btb021",
+      "nome": "BTB C8",
+      "autor": "Cildo Jr",
+      "descricao": "Série C, em pé: interruptores de alavanca que sobem e descem, interruptores de ignição e partida, chave que gira (0 / I / II), freio de estacionamento grande, modos de condução e volume no botão giratório. Tudo apaga com a chave desligada.",
+      "versao": "1.0",
+      "atualizado": "2026-12-03",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 0.9,
+      "miniatura": "miniaturas/btb_021.jpg",
+      "pasta": "buttonbox/btb021/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": ""
     }
   ],
   "app": {
