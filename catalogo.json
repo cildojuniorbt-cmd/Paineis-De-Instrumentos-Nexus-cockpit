@@ -5,14 +5,14 @@
       "id": "nexus_cockpit",
       "nome": "Nexus Cockpit A1",
       "autor": "Cildo Jr",
-      "descricao": "Painel digital com 5 páginas: computador de bordo, cruise control, navegação, multimídia e visão geral, mais a página de Manutenção.",
-      "versao": "2.8",
-      "atualizado": "2026-11-30",
+      "descricao": "Painel Nexus Cockpit com velocímetro e conta-giros de ponteiro, barras de ar, temperatura, óleo e bateria, diesel e AdBlue. A moldura fica parada e só a tela do meio troca, pelas abas em cima dela: Mapa (abre primeiro, com a próxima manobra e o limite da via), Computador de bordo, Cruise control, Multimídia e Veículo. Luzes organizadas em fileiras e ignição da Série C.",
+      "versao": "3.0",
+      "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 27.9,
-      "miniatura": "miniaturas/nexus_cockpit.jpg",
+      "tamanhoMB": 18.2,
+      "miniatura": "miniaturas/nexus_cockpit_a1_v3.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A1.simhubdash",
-      "novidades": "Versão 2.7: setas piscando em verde, como no C6 (a seta apagada fica parada, cinza). Versão 2.6 (precisa do app 1.9.26): luzes-espia novas, iguais às de caminhão de verdade (apagadas por baixo e acesas por cima). Partida pelo motor do app: o painel acende pela linha de luz e os ponteiros varrem junto com a checagem dos sistemas. Troca de página com esmaecimento. Versão 2.5: a página do mapa mostra o mapa ao vivo (com a próxima conversão e a placa de limite), e a página Multimídia abre a Nexus Central no quadro. Versão 2.4: Varredura de todos os marcadores (barras e ponteiros) ao ligar a chave. Velocímetro digital refeito (número único, centralizado). Animação de abertura ao ligar a chave e painel apagando ao desligar, varredura dos ponteiros, temperatura piscando em azul com motor frio, luzes de injeção e bateria no teste de ignição. Reserva de combustível piscando e câmbio M/D/L/H."
+      "novidades": "Versão 3.0: refeito em uma página só; só o meio troca, com transição suave; o mapa abre primeiro; luzes reorganizadas sem nada encostando."
     },
     {
       "id": "nexus_cockpit_a2",
