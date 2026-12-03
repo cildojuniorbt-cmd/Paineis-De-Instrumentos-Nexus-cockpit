@@ -1373,10 +1373,10 @@
     }
   ],
   "app": {
-    "versao": "1.9.42",
-    "codigo": 52,
+    "versao": "1.9.43",
+    "codigo": 53,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Copiloto com inteligência: pergunte qualquer coisa sobre o jogo, o caminhão e a viagem (já vem funcionando, sem configurar). Aba Mídia em tela cheia como controle remoto da multimídia do caminhão, com YouTube e Spotify tocando no PC. Painéis sempre em ordem (A1, A2, A3...), mapa mais perto (400 m), Diário do caminhoneiro na tela inicial, foto do caminhão e mapa integrado nos painéis, e opção de esconder os botões de cima do painel."
+    "notas": "Motores novos por série: Série A com o Motor A (ponteiros suaves, números que rolam, aviso fino no topo, modo foco e escolha de cor do painel segurando o dedo), Série B só com o que é dela e Série C com o Motor C (\"Bom dia\" na ignição, \"Até logo\" com o resumo da viagem, brilho vermelho na freada forte e marcha sugerida no painel). Painéis A com uma cor só e ícone do modo de condução, transição portal na troca de modo da Série C e o nome do modo aparece no aviso ao trocar."
   },
   "programa": {
     "versao": "1.9.17",
