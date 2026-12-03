@@ -1478,15 +1478,15 @@
     }
   ],
   "app": {
-    "versao": "1.9.44",
-    "codigo": 54,
+    "versao": "1.9.45",
+    "codigo": 55,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Painel no caminhão com a opção Música (no lugar da central). Painel importado só vai para o caminhão depois de aprovado no catálogo (Comunidade). Ajustes internos e preparação da verificação de segurança do copiloto com IA."
+    "notas": "Ícone novo do Nexus Cockpit. O player de Música mostra também o YouTube/Spotify da multimídia do caminhão. Rádio da multimídia não toca mais duas ao mesmo tempo (celular e PC)."
   },
   "programa": {
-    "versao": "1.9.20",
-    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.20.exe",
-    "notas": "Multimídia no caminhão: escolha se ela fica na tela grande ou no GPS do para-brisa (o outro fica com o mapa), ajuste automático ao tamanho do GPS, YouTube pausado não derruba mais a multimídia e a multimídia sem celular não fecha sozinha. Versão aparece no topo do Painel Nexus (tecla Insert). Oficina registra a troca de óleo sozinha."
+    "versao": "1.9.21",
+    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.21.exe",
+    "notas": "YouTube em tela cheia na multimídia sem zoom e sem cortar. O jogo entra mais rápido: as páginas escondidas do Nexus só abrem depois de carregar. Ícone novo."
   },
   "mac": {
     "versao": "1.9.3",
@@ -1494,6 +1494,13 @@
     "notas": "Primeira versão para Mac: programa, plugin do ETS2/ATS e app de painel."
   },
   "noticias": [
+    {
+      "id": "2026-12-03-app-1945-pc-1921",
+      "data": "2026-12-03",
+      "titulo": "App 1.9.45 e programa do PC 1.9.21",
+      "texto": "Ícone novo, YouTube em tela cheia sem cortar na multimídia, o jogo carregando mais rápido e a Música mostrando o que toca no YouTube/Spotify do caminhão. Feche o jogo antes de atualizar o programa do PC. Pode levar uns 5 minutos para o GitHub atualizar.",
+      "onde": "todos"
+    },
     {
       "id": "2026-12-03-app-1944-pc-1920",
       "data": "2026-12-03",
