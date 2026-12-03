@@ -690,7 +690,8 @@
       "tamanhoMB": 11.9,
       "miniatura": "miniaturas/nexus_cockpit_a57.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A57.simhubdash",
-      "novidades": "Versão 1.1: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Painel novo. Abertura NEXUS e Scania, ponteiros ao vivo, luzes, limite de velocidade, 4 modos de condução e páginas de mapa e manutenção."
+      "novidades": "Versão 1.1: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Painel novo. Abertura NEXUS e Scania, ponteiros ao vivo, luzes, limite de velocidade, 4 modos de condução e páginas de mapa e manutenção.",
+      "categoria": "Analógicos"
     },
     {
       "id": "nexus_cockpit_a58",
