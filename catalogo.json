@@ -1478,15 +1478,15 @@
     }
   ],
   "app": {
-    "versao": "1.9.45",
-    "codigo": 55,
+    "versao": "1.9.46",
+    "codigo": 56,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Ícone novo do Nexus Cockpit. O player de Música mostra também o YouTube/Spotify da multimídia do caminhão. Rádio da multimídia não toca mais duas ao mesmo tempo (celular e PC)."
+    "notas": "YouTube em tela cheia na multimídia do caminhão sem zoom e sem cortar (o botão de tela cheia do próprio YouTube também). Trocar de rádio na multimídia agora troca de verdade, e rádio, música e YouTube/Spotify do PC não tocam juntos."
   },
   "programa": {
-    "versao": "1.9.21",
-    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.21.exe",
-    "notas": "YouTube em tela cheia na multimídia sem zoom e sem cortar. O jogo entra mais rápido: as páginas escondidas do Nexus só abrem depois de carregar. Ícone novo."
+    "versao": "1.9.22",
+    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.22.exe",
+    "notas": "YouTube em tela cheia na multimídia mostrando só o vídeo, sem zoom e sem cortar. A imagem do YouTube não some mais depois de um tempo parado. Rádio, música e YouTube/Spotify não tocam juntos."
   },
   "mac": {
     "versao": "1.9.3",
@@ -1494,6 +1494,13 @@
     "notas": "Primeira versão para Mac: programa, plugin do ETS2/ATS e app de painel."
   },
   "noticias": [
+    {
+      "id": "2026-12-03-app-1946-pc-1922",
+      "data": "2026-12-03",
+      "titulo": "App 1.9.46 e programa do PC 1.9.22",
+      "texto": "YouTube em tela cheia na multimídia agora mostra só o vídeo, sem cortar, e a imagem não some mais. Trocar de rádio na multimídia troca de verdade. Feche o jogo antes de atualizar o programa do PC. Pode levar uns 5 minutos para o GitHub atualizar.",
+      "onde": "todos"
+    },
     {
       "id": "2026-12-03-app-1945-pc-1921",
       "data": "2026-12-03",
