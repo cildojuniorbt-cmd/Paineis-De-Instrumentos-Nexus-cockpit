@@ -19,13 +19,13 @@
       "nome": "Nexus Cockpit A2",
       "autor": "Cildo Jr",
       "descricao": "Painel digital Nexus Truck OS: velocímetro e conta-giros com arcos de luz, marcha (D/M e N/R), cruise control, 9 luzes (setas, pisca-alerta, faróis, neblina, freio de mão, injeção, bateria, temperatura), barra com combustível, água, óleo, bateria, ar dos freios, AdBlue, carga e consumo. 4 modos de condução com cores próprias e varredura ao ligar a chave.",
-      "versao": "3.2",
-      "atualizado": "2026-11-24",
+      "versao": "3.3",
+      "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 21.3,
       "miniatura": "miniaturas/nexus_cockpit_a2_v3.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A2.simhubdash",
-      "novidades": "Versão 3.2: pisca-alerta pisca as duas setas juntas e a abertura mostra o logo inteiro. Versão 3.1: números 0 a 80 de volta no velocímetro, marcações limpas nos dois mostradores e miniatura nova. Versão 3.0: painel totalmente novo (Nexus Truck OS) no lugar do A2 antigo."
+      "novidades": "Versão 3.3: pente fino; o relógio repetido no canto virou a temperatura de fora e a troca entre os modos ficou suave."
     },
     {
       "id": "scania_113h",
@@ -57,13 +57,13 @@
       "nome": "Nexus Cockpit A6",
       "autor": "Cildo Jr",
       "descricao": "Painel com mapa ao vivo no centro (no app Nexus Cockpit), velocímetro e conta-giros em arco, luzes do painel, combustível, água, óleo, bateria, ar e AdBlue, e a faixa de viagem com destino, distância, chegada e tempo.",
-      "versao": "3.0",
-      "atualizado": "2026-11-26",
+      "versao": "3.1",
+      "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 12.0,
-      "miniatura": "miniaturas/nexus_cockpit_a6.jpg",
+      "miniatura": "miniaturas/nexus_cockpit_a6_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A6.simhubdash",
-      "novidades": "Versão 3.0: arquivo do painel refeito (corrige \"painel incompleto\" ao abrir). Versão 2.9: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Ícone da bomba de combustível pisca em amarelo quando o tanque está na reserva. Câmbio mostra M (manual), D (automático) e L/H (caixa baixa/alta)."
+      "novidades": "Versão 3.1: visual mais de painel de verdade: saíram o controle de videogame, o ONLINE, o wi-fi e o bluetooth; velocidade sem zeros na frente; temperatura de fora no alto."
     },
     {
       "id": "nexus_cockpit_a9",
