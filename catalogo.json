@@ -1384,19 +1384,20 @@
       "nome": "BTB C5",
       "autor": "Cildo Jr",
       "descricao": "Série C, ETS2 Control Box: interruptores de alavanca que sobem e descem, giratórios do limpador, do retarder e da ignição, relógios ao vivo (turbo, velocidade e RPM) e botões que acendem com a chave. Precisa do app novo.",
-      "versao": "1.0",
-      "atualizado": "2026-12-01",
+      "versao": "1.1",
+      "atualizado": "2026-12-03",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 0.9,
+      "tamanhoMB": 1.0,
       "miniatura": "miniaturas/btb_018.jpg",
       "pasta": "buttonbox/btb018/",
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
         "pagina1_apagada.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_alavancas.png"
       ],
-      "novidades": ""
+      "novidades": "Alavancas mais realistas (a haste gira em volta da porca) no app novo."
     },
     {
       "id": "btb019",
@@ -1454,6 +1455,26 @@
         "pagina1_icones.png"
       ],
       "novidades": "Agora no formato de tela de celular (mais alto), ocupando a tela toda em pé."
+    },
+    {
+      "id": "btb022",
+      "nome": "BTB C9",
+      "autor": "Cildo Jr",
+      "descricao": "Série C, em pé, no formato do celular: a chave vem e se encaixa na ignição ao abrir, interruptores de alavanca que sobem e descem, alerta piscando no ritmo do relé, ícones e LEDs que acendem só com a função ativa e volume no botão giratório. Tudo apaga com a chave desligada.",
+      "versao": "1.0",
+      "atualizado": "2026-12-03",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.0,
+      "miniatura": "miniaturas/btb_022.jpg",
+      "pasta": "buttonbox/btb022/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png",
+        "pagina1_alavancas.png"
+      ],
+      "novidades": ""
     }
   ],
   "app": {
