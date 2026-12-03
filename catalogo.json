@@ -5,14 +5,14 @@
       "id": "nexus_cockpit",
       "nome": "Nexus Cockpit A1",
       "autor": "Cildo Jr",
-      "descricao": "Painel Nexus Cockpit com velocímetro e conta-giros de ponteiro, barras de ar, temperatura, óleo e bateria, diesel e AdBlue. A moldura fica parada e só a tela do meio troca, pelas abas em cima dela: Mapa (abre primeiro, com a próxima manobra e o limite da via), Computador de bordo, Cruise control, Multimídia e Veículo. Luzes organizadas em fileiras e ignição da Série C.",
-      "versao": "3.0",
+      "descricao": "Painel Nexus Cockpit azul: velocímetro e conta-giros com ponteiros vermelhos, mapa ao vivo no meio integrado à arte, próxima manobra e placa de limite, distância, destino e tempo restante, diesel e AdBlue, ar, temperatura, óleo, bateria, hodômetro e viagem. Ignição com varredura dos ponteiros e boas-vindas no mapa, ponteiros com peso, setas com tic-tac e luzes que acendem como lâmpada.",
+      "versao": "4.0",
       "atualizado": "2026-12-02",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 18.2,
-      "miniatura": "miniaturas/nexus_cockpit_a1_v3.jpg",
+      "tamanhoMB": 6.7,
+      "miniatura": "miniaturas/nexus_cockpit_a1_v4.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A1.simhubdash",
-      "novidades": "Versão 3.0: refeito em uma página só; só o meio troca, com transição suave; o mapa abre primeiro; luzes reorganizadas sem nada encostando."
+      "novidades": "Versão 4.0: A1 novo, com a arte nova. O mapa ao vivo integrado precisa do app 1.9.40; antes disso aparece o mapa desenhado da arte."
     },
     {
       "id": "nexus_cockpit_a2",
