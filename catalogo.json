@@ -1566,10 +1566,10 @@
     }
   ],
   "app": {
-    "versao": "1.9.47",
-    "codigo": 57,
+    "versao": "1.9.48",
+    "codigo": 58,
     "apk": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit.apk",
-    "notas": "Copiloto com jeito de falar (profissional, bem-humorado ou rádio de estrada). Sistema pneumático: pressão do ar, ar caindo rápido e tempo para encher. Assistentes de condução: partida em subida, ângulo da carreta, curva no limite e risco de tombar, furo de pneu simulado (opcional). Acessibilidade: letra maior, alto contraste e avisos em voz. Widget na tela inicial do Android."
+    "notas": "Novo mapa ROAD 3D: navegação 3D de caminhão com estrada, rota, próxima manobra, chegada e altitude (em Mapa, escolha entre ROAD 3D e Mapa clássico). Auto Hold: liga e desliga pela Central Nexus, pelo Button Box e pelo navegador (com o programa do PC atualizado). Pressão dos pneus no painel, com aviso quando o pneu é trocado. Painel e multimídia apagam com o caminhão desligado."
   },
   "programa": {
     "versao": "1.9.23",
