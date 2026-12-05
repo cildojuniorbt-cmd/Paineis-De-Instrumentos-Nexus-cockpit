@@ -1511,13 +1511,13 @@
     },
     {
       "id": "btb024",
-      "nome": "BTB C11",
+      "nome": "BTB D1",
       "autor": "Cildo Jr",
-      "descricao": "Série C, deitado: 16 botões com ícones e LEDs que acendem só com a função ativa, alerta piscando no ritmo do relé, interruptor de PARTIDA com tampa, chave OFF / ACC / ON / START que gira, 4 interruptores AUX que sobem e descem com LED, volume no botão giratório e freio de estacionamento com LED.",
-      "versao": "1.0",
+      "descricao": "Série D (a mais completa): fita de LED que dá uma volta no painel ao ligar e muda de cor no botão LED, 16 botões com ícones e LEDs que acendem só com a função ativa, alerta piscando no ritmo do relé, interruptor de PARTIDA com tampa, chave OFF / ACC / ON / START que gira, 4 interruptores AUX que sobem e descem com LED, volume no botão giratório e freio de estacionamento com LED.",
+      "versao": "1.1",
       "atualizado": "2026-12-05",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 0.8,
+      "tamanhoMB": 1.5,
       "miniatura": "miniaturas/btb_024.jpg",
       "pasta": "buttonbox/btb024/",
       "arquivos": [
@@ -1525,9 +1525,11 @@
         "pagina1.jpg",
         "pagina1_apagada.jpg",
         "pagina1_icones.png",
-        "pagina1_alavancas.png"
+        "pagina1_alavancas.png",
+        "pagina1_neon_fundo.png",
+        "pagina1_neon_luz.png"
       ],
-      "novidades": ""
+      "novidades": "Agora é a Série D: fita de LED que dá uma volta no painel ao ligar e botão LED para trocar a cor."
     }
   ],
   "app": {
