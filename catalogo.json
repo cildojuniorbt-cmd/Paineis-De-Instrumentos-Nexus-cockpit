@@ -1508,6 +1508,26 @@
         "pagina1_alavancas.png"
       ],
       "novidades": ""
+    },
+    {
+      "id": "btb024",
+      "nome": "BTB C11",
+      "autor": "Cildo Jr",
+      "descricao": "Série C, deitado: 16 botões com ícones e LEDs que acendem só com a função ativa, alerta piscando no ritmo do relé, interruptor de PARTIDA com tampa, chave OFF / ACC / ON / START que gira, 4 interruptores AUX que sobem e descem com LED, volume no botão giratório e freio de estacionamento com LED.",
+      "versao": "1.0",
+      "atualizado": "2026-12-05",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 0.8,
+      "miniatura": "miniaturas/btb_024.jpg",
+      "pasta": "buttonbox/btb024/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png",
+        "pagina1_alavancas.png"
+      ],
+      "novidades": ""
     }
   ],
   "app": {
