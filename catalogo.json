@@ -951,6 +951,58 @@
       "novidades": "Versão 1.1: proporção certa na tela (o painel não sai mais cortado na direita e embaixo) e a caixinha do câmbio sem marcas."
     },
     {
+      "id": "nexus_cockpit_c18",
+      "nome": "Nexus Cockpit C18",
+      "autor": "Cildo Jr",
+      "descricao": "Painel neon ciano (série C) com a música do PC e a capa de verdade da faixa que está tocando, barra de tempo e botões; velocímetro redondo com ponteiro de luz, P R N D e ODO; à direita o resumo \"Desde a partida\" (distância, tempo, média e consumo), placa do limite, AdBlue e diesel em segmentos, trip e hora. Motor C completo.",
+      "versao": "1.0",
+      "atualizado": "2026-12-05",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 2.3,
+      "miniatura": "miniaturas/nexus_cockpit_c18.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C18.simhubdash",
+      "novidades": "Novo: a capa da música do PC aparece no quadro (app 1.9.48)."
+    },
+    {
+      "id": "nexus_cockpit_c19",
+      "nome": "Nexus Cockpit C19",
+      "autor": "Cildo Jr",
+      "descricao": "Painel azul (série C) com a estrada viva no meio: as faixas correm na velocidade do caminhão, a pista curva junto com ele e o farol ilumina o asfalto. O seu caminhão visto por trás inclina na curva. Velocidade com READY e placa do limite à esquerda, medidor de turbo com anel de luz e o ar dos freios à direita, diesel e AdBlue embaixo. Motor C completo.",
+      "versao": "1.0",
+      "atualizado": "2026-12-05",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 2.4,
+      "miniatura": "miniaturas/nexus_cockpit_c19.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C19.simhubdash",
+      "novidades": "Novo: estrada viva e medidor de turbo (precisa do app 1.9.48 para a estrada andar)."
+    },
+    {
+      "id": "nexus_cockpit_c20",
+      "nome": "Nexus Cockpit C20",
+      "autor": "Cildo Jr",
+      "descricao": "Painel roxo-azulado (série C) com o caminhão no meio sobre a estrada viva e as luzes de alerta em arco em volta do velocímetro (freio de mão, motor, óleo, água, bateria, ar, reserva, faróis, setas, retarder, diferencial). À direita a temperatura do motor em segmentos e o odômetro; diesel embaixo. Motor C completo.",
+      "versao": "1.0",
+      "atualizado": "2026-12-05",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 3.0,
+      "miniatura": "miniaturas/nexus_cockpit_c20.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C20.simhubdash",
+      "novidades": "Novo: estrada viva e luzes em arco (app 1.9.48 para a estrada andar)."
+    },
+    {
+      "id": "nexus_cockpit_c21",
+      "nome": "Nexus Cockpit C21",
+      "autor": "Cildo Jr",
+      "descricao": "Painel de navegação (série C): o mapa ao vivo ocupa a tela com as cores dele, a rota, a seta da manobra pintada na estrada e os logos das empresas; cartão da próxima conversão no alto, velocidade e medidor de potência (acelerador e freio motor) à esquerda, música do PC com a capa à direita, autonomia, trip, modo e temperatura embaixo. Motor C completo.",
+      "versao": "1.0",
+      "atualizado": "2026-12-05",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 2.1,
+      "miniatura": "miniaturas/nexus_cockpit_c21.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C21.simhubdash",
+      "novidades": "Novo: mapa em tela cheia com as cores reais (app 1.9.48)."
+    },
+    {
       "id": "nexus_cockpit_c10",
       "nome": "Nexus Cockpit B11",
       "autor": "Cildo Jr",
