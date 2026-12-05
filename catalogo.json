@@ -1546,11 +1546,11 @@
       "id": "btb024",
       "nome": "BTB D1",
       "autor": "Cildo Jr",
-      "descricao": "Série D (a mais completa): fita de LED que dá uma volta no painel ao ligar, com cor e animação escolhidas (fixa, respirando, correndo, piscando, arco-íris), 17 botões com ícones e LEDs que acendem só com a função ativa, lavador do plugin Nexus, MILHA abrindo o modo toque da multimídia (End), Auto Hold, alerta no ritmo do relé, interruptor de PARTIDA com tampa, chave OFF / ACC / ON / START que gira, 4 interruptores AUX de verdade, volume no giratório e freio de estacionamento.",
-      "versao": "1.2",
+      "descricao": "Série D (a mais completa): fita de LED que dá uma volta no painel ao ligar, com cor e animação escolhidas (fixa, respirando, correndo, piscando, arco-íris), 17 botões com ícones e LEDs que acendem só com a função ativa, lavador do plugin Nexus, MILHA abrindo o modo toque da multimídia (End), Auto Hold, alerta no ritmo do relé, interruptor de PARTIDA com tampa, chave de verdade que gira (OFF / ON / START na partida) com o chaveiro balançando, 4 interruptores AUX de verdade, volume no giratório e freio de estacionamento.",
+      "versao": "1.3",
       "atualizado": "2026-12-05",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 1.7,
+      "tamanhoMB": 1.8,
       "miniatura": "miniaturas/btb_024.jpg",
       "pasta": "buttonbox/btb024/",
       "arquivos": [
@@ -1560,9 +1560,10 @@
         "pagina1_icones.png",
         "pagina1_alavancas.png",
         "pagina1_neon_fundo.png",
-        "pagina1_neon_luz.png"
+        "pagina1_neon_luz.png",
+        "pagina1_chave.png"
       ],
-      "novidades": "Arte mais nítida e alavancas sem \"fantasma\"; ícones apagados de verdade; fita de LED com animação na troca de cor e botãozinho novo em cima do OFF para escolher a animação; lavador (plugin), MILHA = modo toque da multimídia, Auto Hold ativo."
+      "novidades": "A chave agora gira de verdade com a ignição (vai até START na partida e volta para ON) e o chaveiro fica pendurado balançando, tremendo de leve com o motor ligado. Alavancas sem \"fantasma\" depois de atualizar. Precisa do app novo."
     }
   ],
   "app": {
