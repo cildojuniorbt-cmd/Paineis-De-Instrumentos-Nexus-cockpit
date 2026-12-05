@@ -957,16 +957,16 @@
     },
     {
       "id": "nexus_cockpit_c18",
-      "nome": "Nexus Cockpit C18",
+      "nome": "Nexus Cockpit D2",
       "autor": "Cildo Jr",
-      "descricao": "Painel da série C com uma tela para cada modo de condução, trocando sozinho quando o modo muda. COMFORT: estrada viva (as faixas correm com a velocidade e curvam com o caminhão), o seu caminhão por trás, velocidade e turbo; arrastando, o círculo da direita mostra Viagem e Carga e rota. ECO (toque verde): luzes de alerta em arco, temperatura e odômetro; arrastando, Condução econômica e Tempo de direção. HEAVY: navegação com o mapa ao vivo em tela cheia e um cartão de vidro com Música, Rota e Carga. SPORT (neon vermelho): música do PC com a capa, velocímetro redondo e Desde a partida, Motor e Rota. Motor C completo.",
-      "versao": "1.1",
+      "descricao": "Painel da Série D (Motor D) com uma tela para cada modo de condução, trocando sozinho quando o modo muda. COMFORT: estrada viva (as faixas correm com a velocidade e curvam com o caminhão), o seu caminhão por trás, velocidade e turbo; arrastando, o círculo da direita mostra Viagem e Carga e rota. ECO (toque verde): luzes de alerta em arco, temperatura e odômetro; arrastando, Condução econômica e Tempo de direção. HEAVY: navegação com o ROAD 3D em tela cheia e um cartão de vidro com Música, Rota e Carga. SPORT (neon vermelho): música do PC com a capa, velocímetro redondo e Desde a partida, Motor e Rota. Motor D completo: cada modo arma de um jeito na troca (Comfort vira como carta, Eco em espiral, Sport se monta peça por peça e Heavy cai com peso), as peças se mexem com a aceleração e as curvas, o vidro reflete a luz da hora do jogo e as bordas pulsam em vermelho no limite de giro.",
+      "versao": "2.0",
       "atualizado": "2026-12-05",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 6.5,
-      "miniatura": "miniaturas/nexus_cockpit_c18.jpg",
-      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C18.simhubdash",
-      "novidades": "Versão 1.1: uma tela por modo de condução (Comfort, Eco, Heavy e Sport) e as informações trocam ao arrastar. A estrada viva e a capa da música precisam do app 1.9.48."
+      "miniatura": "miniaturas/nexus_cockpit_d2.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.D2.simhubdash",
+      "novidades": "Versão 2.0: o C18 virou o D2, com o Motor D (troca de modo armando, painel vivo, vidro e ROAD 3D no Heavy). Precisa do app novo. Versão 1.1: uma tela por modo de condução (Comfort, Eco, Heavy e Sport) e as informações trocam ao arrastar. A estrada viva e a capa da música precisam do app 1.9.48."
     },
     {
       "id": "nexus_cockpit_d1",
