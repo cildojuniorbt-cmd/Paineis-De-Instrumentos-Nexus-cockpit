@@ -1488,6 +1488,26 @@
         "pagina1_alavancas.png"
       ],
       "novidades": ""
+    },
+    {
+      "id": "btb023",
+      "nome": "BTB C10",
+      "autor": "Cildo Jr",
+      "descricao": "Série C, em pé: freio de estacionamento e do reboque grandes, interruptores de alavanca, chave de ignição que gira, 16 botões com ícones que acendem só com a função ativa, volume do rádio e volume dos sons do caminhão (seta, alertas, cliques) nos botões giratórios.",
+      "versao": "1.0",
+      "atualizado": "2026-12-05",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.0,
+      "miniatura": "miniaturas/btb_023.jpg",
+      "pasta": "buttonbox/btb023/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png",
+        "pagina1_alavancas.png"
+      ],
+      "novidades": ""
     }
   ],
   "app": {
