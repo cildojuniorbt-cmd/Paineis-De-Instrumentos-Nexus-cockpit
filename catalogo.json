@@ -1572,9 +1572,9 @@
     "notas": "Novo mapa ROAD 3D: navegação 3D de caminhão com estrada, rota, próxima manobra, chegada e altitude (em Mapa, escolha entre ROAD 3D e Mapa clássico). Auto Hold: liga e desliga pela Central Nexus, pelo Button Box e pelo navegador (com o programa do PC atualizado). Pressão dos pneus no painel, com aviso quando o pneu é trocado. Painel e multimídia apagam com o caminhão desligado."
   },
   "programa": {
-    "versao": "1.9.23",
-    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.23.exe",
-    "notas": "Copiloto com holograma no para-brisa: 5 modelos, 7 cores, posição, tamanho e opacidade (Insert > Copiloto). O jogo agora manda inclinação, força nas curvas e ângulo da carreta para os assistentes do app."
+    "versao": "1.9.24",
+    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.24.exe",
+    "notas": "Auto Hold: parou no freio, o caminhão fica segurado até acelerar (liga em Insert > Recursos > Condução, Ctrl+Shift+H, app ou Button Box). Lavador de para-brisa com água no vidro e limpador secando. Holograma pode seguir a cor do modo de condução ou do painel. Multimídia se ajusta sozinha à tela de cada caminhão e YouTube em tela cheia. Painel do caminhão em alta qualidade. Painel Insert reorganizado. QR code abre a página de entrada para iPhone."
   },
   "mac": {
     "versao": "1.9.3",
