@@ -1001,13 +1001,13 @@
       "nome": "Nexus Cockpit D4",
       "autor": "Cildo Jr",
       "descricao": "Painel da Série D (Motor D completo) com quatro estilos: Heavy em aço e laranja, Comfort azul com a estrada, Sport vermelho com o velocímetro grande e o Eco em neon cyberpunk. Cada modo tem o Painel (ponteiros de luz), o Mapa (ROAD 3D no meio da arte, com a manobra e a entrega) e a Central (entrega e mensagens); no Eco o mapa já fica no Painel. A luz de cima de cada lado pisca verde com a seta e fica vermelha no limite de giro. Cada modo arma de um jeito na troca.",
-      "versao": "1.2",
+      "versao": "1.3",
       "atualizado": "2026-12-05",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 12.7,
       "miniatura": "miniaturas/nexus_cockpit_d4.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.D4.simhubdash",
-      "novidades": "Versão 1.2: anel do cruise no velocímetro, chuva no meio do painel (com o limpador ligado) e a contagem dos últimos 5 km com o logo do cliente (precisa do app novo). Versão 1.1: setas do retarder (puxam para trás, uma por nível). Com o app novo: festa na chegada ao destino e o painel apagando parado à noite. Versão 1.0 (teste). Precisa do app novo para o Motor D.",
+      "novidades": "Versão 1.3: tocar no conta-giros mostra a temperatura do óleo e no velocímetro a média de consumo (tocar de novo volta). Versão 1.2: anel do cruise no velocímetro, chuva no meio do painel (com o limpador ligado) e a contagem dos últimos 5 km com o logo do cliente (precisa do app novo). Versão 1.1: setas do retarder (puxam para trás, uma por nível). Com o app novo: festa na chegada ao destino e o painel apagando parado à noite. Versão 1.0 (teste). Precisa do app novo para o Motor D.",
       "categoria": "Série D"
     },
     {
