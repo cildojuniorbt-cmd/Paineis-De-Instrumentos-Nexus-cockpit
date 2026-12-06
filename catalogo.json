@@ -1699,6 +1699,88 @@
         "pagina1_icones.png"
       ],
       "novidades": "Novo! Todos os botões com função real no jogo ou no plugin Nexus. Precisa do app novo para a chave girar e as alavancas mexerem."
+    },
+    {
+      "id": "btb031",
+      "nome": "BTB E1",
+      "autor": "Cildo Jr",
+      "descricao": "Série E: botão de ignição, mostradores de combustível e ar ao vivo, luzes-espia (reserva, motor, freio, sono, dano), 16 funções com LED, vidros e câmeras, 4 macros de um toque (partida completa, estacionar, chuva, parada rápida) e a viagem no display.",
+      "versao": "1.0",
+      "atualizado": "2026-12-06",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.2,
+      "miniatura": "miniaturas/btb_031.jpg",
+      "pasta": "buttonbox/btb031/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Novo! Série E com funções novas: macros, vidros, câmeras 1 a 8, cruise +/−, mídia e volume do PC, TruckersMP, Discord, OBS e luzes-espia ao vivo. Precisa do app novo."
+    },
+    {
+      "id": "btb032",
+      "nome": "BTB E2",
+      "autor": "Cildo Jr",
+      "descricao": "Série E: luzes-espia ao vivo (reserva, freio, dano, temperatura, AdBlue), 9 funções grandes (vidros e eixos divididos em esquerda/direita), ENGINE START que faz a partida completa, Discord e rádio do TruckersMP, e giratórios de volume, zoom do mapa e retarder.",
+      "versao": "1.0",
+      "atualizado": "2026-12-06",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.1,
+      "miniatura": "miniaturas/btb_032.jpg",
+      "pasta": "buttonbox/btb032/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Novo! Série E com funções novas: macros, vidros, câmeras 1 a 8, cruise +/−, mídia e volume do PC, TruckersMP, Discord, OBS e luzes-espia ao vivo. Precisa do app novo."
+    },
+    {
+      "id": "btb033",
+      "nome": "BTB E3",
+      "autor": "Cildo Jr",
+      "descricao": "Série E, a completona: 7 luzes-espia ao vivo, vidros, cruise (+, −, RES), freio motor em níveis, alavancas dos eixos, câmbio completo, câmeras 1 a 8, espelhos, banco, salvar e carregar, Route Advisor com zoom, rádio do jogo, mídia e volume do PC, TruckersMP, Discord, OBS, funções do plugin Nexus, 5 relógios (óleo, água, ar, AdBlue, combustível), tacógrafo, consumo, entrega, velocidade e carga.",
+      "versao": "1.0",
+      "atualizado": "2026-12-06",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.6,
+      "miniatura": "miniaturas/btb_033.jpg",
+      "pasta": "buttonbox/btb033/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Novo! Série E com funções novas: macros, vidros, câmeras 1 a 8, cruise +/−, mídia e volume do PC, TruckersMP, Discord, OBS e luzes-espia ao vivo. Precisa do app novo."
+    },
+    {
+      "id": "btb034",
+      "nome": "BTB E4",
+      "autor": "Cildo Jr",
+      "descricao": "Série E, paisagem com mapa: o mapa do jogo ao vivo na tela grande, 7 luzes-espia, vidros, cruise, freio motor em níveis, alavancas dos eixos, câmbio completo, câmeras 1 a 8, Route Advisor com zoom, rádio do jogo, mídia e volume do PC, TruckersMP, Discord, OBS, plugin Nexus, 5 relógios e 5 displays (descanso, autonomia, entrega, velocidade e carga).",
+      "versao": "1.0",
+      "atualizado": "2026-12-06",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.4,
+      "miniatura": "miniaturas/btb_034.jpg",
+      "pasta": "buttonbox/btb034/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Novo! Série E com funções novas: macros, vidros, câmeras 1 a 8, cruise +/−, mídia e volume do PC, TruckersMP, Discord, OBS e luzes-espia ao vivo. Precisa do app novo."
     }
   ],
   "app": {
