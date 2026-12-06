@@ -960,26 +960,26 @@
       "nome": "Nexus Cockpit D2",
       "autor": "Cildo Jr",
       "descricao": "Painel da Série D (Motor D) com uma tela para cada modo de condução, trocando sozinho quando o modo muda. COMFORT: estrada viva (as faixas correm com a velocidade e curvam com o caminhão), o seu caminhão por trás, velocidade e turbo; arrastando, o círculo da direita mostra Viagem e Carga e rota. ECO (toque verde): luzes de alerta em arco, temperatura e odômetro; arrastando, Condução econômica e Tempo de direção. HEAVY: navegação com o ROAD 3D em tela cheia e um cartão de vidro com Música, Rota e Carga. SPORT (neon vermelho): música do PC com a capa, velocímetro redondo e Desde a partida, Motor e Rota. Motor D completo: cada modo arma de um jeito na troca (Comfort vira como carta, Eco em espiral, Sport se monta peça por peça e Heavy cai com peso), as peças se mexem com a aceleração e as curvas, o vidro reflete a luz da hora do jogo e as bordas pulsam em vermelho no limite de giro.",
-      "versao": "2.2",
+      "versao": "2.3",
       "atualizado": "2026-12-05",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 6.5,
       "miniatura": "miniaturas/nexus_cockpit_d2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.D2.simhubdash",
-      "novidades": "Versão 2.2: tirada a linha de luz das beiradas. Versão 2.1: luz nas beiradas da esquerda e da direita: vermelha pulsando no limite de giro e verde piscando com a seta do lado. Versão 2.0: o C18 virou o D2, com o Motor D (troca de modo armando, painel vivo, vidro e ROAD 3D no Heavy). Precisa do app novo. Versão 1.1: uma tela por modo de condução (Comfort, Eco, Heavy e Sport) e as informações trocam ao arrastar. A estrada viva e a capa da música precisam do app 1.9.48."
+      "novidades": "Versão 2.3: poeira no desenho do caminhão andando na terra ou no cascalho (precisa do app e do plugin novos). Versão 2.2: tirada a linha de luz das beiradas. Versão 2.1: luz nas beiradas da esquerda e da direita: vermelha pulsando no limite de giro e verde piscando com a seta do lado. Versão 2.0: o C18 virou o D2, com o Motor D (troca de modo armando, painel vivo, vidro e ROAD 3D no Heavy). Precisa do app novo. Versão 1.1: uma tela por modo de condução (Comfort, Eco, Heavy e Sport) e as informações trocam ao arrastar. A estrada viva e a capa da música precisam do app 1.9.48."
     },
     {
       "id": "nexus_cockpit_d1",
       "nome": "Nexus Cockpit D1",
       "autor": "Cildo Jr",
       "descricao": "Primeiro painel da Série D (Motor D). Uma tela por modo de condução: Comfort azul, Eco verde, Sport vermelho e Heavy laranja. O meio muda sozinho: o mapa aparece chegando na conversão, a vista de cima mostra a carreta articulando na ré e, parado, aparece o relógio com o resumo do dia. A barra da entrega mostra o prazo real e o logo da empresa de destino. No limite de giro o painel fica vermelho e treme, a onda do motor sobe com o acelerador e as peças se mexem com a aceleração e as curvas. Cada modo arma de um jeito na troca.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-05",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 5.8,
       "miniatura": "miniaturas/nexus_cockpit_d1.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.D1.simhubdash",
-      "novidades": "Versão 1.4: setas do retarder (puxam para trás, uma por nível). Com o app novo: festa na chegada ao destino e o painel apagando parado à noite. Versão 1.3: tirada a linha de luz das beiradas. Versão 1.2: luz nas beiradas da esquerda e da direita: vermelha pulsando no limite de giro e verde piscando com a seta do lado. Versão 1.1: consumo com uma casa decimal e a troca de modo animada (precisa do app novo). Versão 1.0 (teste): primeiro painel da Série D. O Motor D completo precisa do app 1.9.48.",
+      "novidades": "Versão 1.5: poeira no desenho do caminhão andando na terra ou no cascalho (precisa do app e do plugin novos). Versão 1.4: setas do retarder (puxam para trás, uma por nível). Com o app novo: festa na chegada ao destino e o painel apagando parado à noite. Versão 1.3: tirada a linha de luz das beiradas. Versão 1.2: luz nas beiradas da esquerda e da direita: vermelha pulsando no limite de giro e verde piscando com a seta do lado. Versão 1.1: consumo com uma casa decimal e a troca de modo animada (precisa do app novo). Versão 1.0 (teste): primeiro painel da Série D. O Motor D completo precisa do app 1.9.48.",
       "categoria": "Série D"
     },
     {
@@ -1001,13 +1001,13 @@
       "nome": "Nexus Cockpit D4",
       "autor": "Cildo Jr",
       "descricao": "Painel da Série D (Motor D completo) com quatro estilos: Heavy em aço e laranja, Comfort azul com a estrada, Sport vermelho com o velocímetro grande e o Eco em neon cyberpunk. Cada modo tem o Painel (ponteiros de luz), o Mapa (ROAD 3D no meio da arte, com a manobra e a entrega) e a Central (entrega e mensagens); no Eco o mapa já fica no Painel. A luz de cima de cada lado pisca verde com a seta e fica vermelha no limite de giro. Cada modo arma de um jeito na troca.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-05",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 12.7,
       "miniatura": "miniaturas/nexus_cockpit_d4.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.D4.simhubdash",
-      "novidades": "Versão 1.3: tocar no conta-giros mostra a temperatura do óleo e no velocímetro a média de consumo (tocar de novo volta). Versão 1.2: anel do cruise no velocímetro, chuva no meio do painel (com o limpador ligado) e a contagem dos últimos 5 km com o logo do cliente (precisa do app novo). Versão 1.1: setas do retarder (puxam para trás, uma por nível). Com o app novo: festa na chegada ao destino e o painel apagando parado à noite. Versão 1.0 (teste). Precisa do app novo para o Motor D.",
+      "novidades": "Versão 1.4: poeira no desenho do caminhão andando na terra ou no cascalho (precisa do app e do plugin novos). Versão 1.3: tocar no conta-giros mostra a temperatura do óleo e no velocímetro a média de consumo (tocar de novo volta). Versão 1.2: anel do cruise no velocímetro, chuva no meio do painel (com o limpador ligado) e a contagem dos últimos 5 km com o logo do cliente (precisa do app novo). Versão 1.1: setas do retarder (puxam para trás, uma por nível). Com o app novo: festa na chegada ao destino e o painel apagando parado à noite. Versão 1.0 (teste). Precisa do app novo para o Motor D.",
       "categoria": "Série D"
     },
     {
