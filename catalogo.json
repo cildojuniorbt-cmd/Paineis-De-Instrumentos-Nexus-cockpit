@@ -997,6 +997,20 @@
       "categoria": "Série D"
     },
     {
+      "id": "nexus_cockpit_d4",
+      "nome": "Nexus Cockpit D4",
+      "autor": "Cildo Jr",
+      "descricao": "Painel da Série D (Motor D completo) com quatro estilos: Heavy em aço e laranja, Comfort azul com a estrada, Sport vermelho com o velocímetro grande e o Eco em neon cyberpunk. Cada modo tem o Painel (ponteiros de luz), o Mapa (ROAD 3D no meio da arte, com a manobra e a entrega) e a Central (entrega e mensagens); no Eco o mapa já fica no Painel. A luz de cima de cada lado pisca verde com a seta e fica vermelha no limite de giro. Cada modo arma de um jeito na troca.",
+      "versao": "1.0",
+      "atualizado": "2026-12-05",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 12.7,
+      "miniatura": "miniaturas/nexus_cockpit_d4.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.D4.simhubdash",
+      "novidades": "Versão 1.0 (teste). Precisa do app novo para o Motor D.",
+      "categoria": "Série D"
+    },
+    {
       "id": "nexus_cockpit_c10",
       "nome": "Nexus Cockpit B11",
       "autor": "Cildo Jr",
