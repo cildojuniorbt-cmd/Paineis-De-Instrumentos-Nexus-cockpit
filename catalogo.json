@@ -1151,8 +1151,8 @@
       "nome": "BTB A2",
       "autor": "Cildo Jr",
       "descricao": "Painel de botões completo com velocímetro e computador de bordo ao vivo, iluminação, sinalização, condução e câmeras. Com o mapa ao vivo do app.",
-      "versao": "1.3",
-      "atualizado": "2026-12-06",
+      "versao": "1.4",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.5,
       "miniatura": "miniaturas/btb_002.jpg",
@@ -1162,7 +1162,7 @@
         "pagina1.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Revisão: nenhum botão apagado. Os botões que o jogo não tem viraram funções reais (Auto Hold, luz do teto, lampejo, câmera e sensor de ré, HUD, salvar, mapa, Route Advisor), com ícone e nome novos na arte."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb003",
@@ -1295,8 +1295,8 @@
       "nome": "BTB A10",
       "autor": "Cildo Jr",
       "descricao": "Button Box laranja com viagem ao vivo, modos ECO/POWER, iluminação, eixos e carreta.",
-      "versao": "1.2",
-      "atualizado": "2026-12-06",
+      "versao": "1.3",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.5,
       "miniatura": "miniaturas/btb_010.jpg",
@@ -1306,15 +1306,15 @@
         "pagina1.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Revisão: nenhum botão apagado. Os botões que o jogo não tem viraram funções reais (Auto Hold, luz do teto, lampejo, câmera e sensor de ré, HUD, salvar, mapa, Route Advisor), com ícone e nome novos na arte."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb011",
       "nome": "BTB A11",
       "autor": "Cildo Jr",
       "descricao": "Button Box roxo/azul com viagem ao vivo, vidros separados por lado e botões grandes de motor e freio.",
-      "versao": "1.2",
-      "atualizado": "2026-12-06",
+      "versao": "1.3",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.5,
       "miniatura": "miniaturas/btb_011.jpg",
@@ -1324,7 +1324,7 @@
         "pagina1.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Revisão: nenhum botão apagado. Os botões que o jogo não tem viraram funções reais (Auto Hold, luz do teto, lampejo, câmera e sensor de ré, HUD, salvar, mapa, Route Advisor), com ícone e nome novos na arte."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb012",
@@ -1368,8 +1368,8 @@
       "nome": "BTB C2",
       "autor": "Cildo Jr",
       "descricao": "Série C: displays que ligam com a ignição (tela de boas-vindas), botões que acendem com a chave e a Central Nexus no lugar do mapa. Precisa do app novo (efeitos da Série B/C).",
-      "versao": "1.1",
-      "atualizado": "2026-12-06",
+      "versao": "1.2",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 0.8,
       "miniatura": "miniaturas/btb_014.jpg",
@@ -1380,15 +1380,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Revisão: nenhum botão apagado. Os botões que o jogo não tem viraram funções reais (Auto Hold, luz do teto, lampejo, câmera e sensor de ré, HUD, salvar, mapa, Route Advisor), com ícone e nome novos na arte."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb015",
       "nome": "BTB C3",
       "autor": "Cildo Jr",
       "descricao": "Série C: relógios analógicos ao vivo, dois displays que ligam com a ignição (tela de boas-vindas) e botões que acendem com a chave. Precisa do app novo (efeitos da Série B/C).",
-      "versao": "1.1",
-      "atualizado": "2026-12-06",
+      "versao": "1.2",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.3,
       "miniatura": "miniaturas/btb_015.jpg",
@@ -1399,15 +1399,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Revisão: nenhum botão apagado. Os botões que o jogo não tem viraram funções reais (Auto Hold, luz do teto, lampejo, câmera e sensor de ré, HUD, salvar, mapa, Route Advisor), com ícone e nome novos na arte."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb016",
       "nome": "BTB C4",
       "autor": "Cildo Jr",
       "descricao": "Série C, em pé (retrato): mídia, navegação, ações rápidas, relógios real e do jogo e botões que acendem com a chave. Precisa do app novo (efeitos da Série B/C).",
-      "versao": "1.1",
-      "atualizado": "2026-12-06",
+      "versao": "1.2",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 0.8,
       "miniatura": "miniaturas/btb_016.jpg",
@@ -1418,15 +1418,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Revisão: nenhum botão apagado. Os botões que o jogo não tem viraram funções reais (Auto Hold, luz do teto, lampejo, câmera e sensor de ré, HUD, salvar, mapa, Route Advisor), com ícone e nome novos na arte."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb017",
       "nome": "BTB B1",
       "autor": "Cildo Jr",
       "descricao": "Série B, desenhado do zero: botão giratório dos faróis, alerta grande, piloto automático redondo como no volante, seletor do retarder de 0 a 5, freio de estacionamento cogumelo, chave de ignição e START/STOP. Display grande com velocidade, marcha, RPM, combustível, AdBlue, ar e temperatura. Acende com a chave, teste de lâmpadas, cliques e luz de fundo à noite. Precisa do app novo (efeitos da Série B/C).",
-      "versao": "1.1",
-      "atualizado": "2026-12-01",
+      "versao": "1.2",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 0.5,
       "miniatura": "miniaturas/btb_017.jpg",
@@ -1437,15 +1437,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Botão giratório dos faróis e chave de ignição que giram para a posição certa; LEDs só acendem com a função ativa."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb018",
       "nome": "BTB C5",
       "autor": "Cildo Jr",
       "descricao": "Série C, ETS2 Control Box: interruptores de alavanca que sobem e descem, giratórios do limpador, do retarder e da ignição, relógios ao vivo (turbo, velocidade e RPM) e botões que acendem com a chave. Precisa do app novo.",
-      "versao": "1.2",
-      "atualizado": "2026-12-06",
+      "versao": "1.3",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.1,
       "miniatura": "miniaturas/btb_018.jpg",
@@ -1457,15 +1457,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Revisão: nenhum botão apagado. Os botões que o jogo não tem viraram funções reais (Auto Hold, luz do teto, lampejo, câmera e sensor de ré, HUD, salvar, mapa, Route Advisor), com ícone e nome novos na arte."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb019",
       "nome": "BTB C6",
       "autor": "Cildo Jr",
       "descricao": "Série C com o mapa nativo do app, relógios de turbo, combustível e RPM que varrem a escala na partida, chave de ignição que gira (0 / I / II), botões AUX que afundam, display de viagem com páginas e LEDs que acendem só com a função ativa. Precisa do app novo.",
-      "versao": "1.1",
-      "atualizado": "2026-12-06",
+      "versao": "1.2",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 0.9,
       "miniatura": "miniaturas/btb_019.jpg",
@@ -1476,15 +1476,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Revisão: nenhum botão apagado. Os botões que o jogo não tem viraram funções reais (Auto Hold, luz do teto, lampejo, câmera e sensor de ré, HUD, salvar, mapa, Route Advisor), com ícone e nome novos na arte."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb020",
       "nome": "BTB C7",
       "autor": "Cildo Jr",
       "descricao": "Série C Essencial, em azul: mapa nativo do app, velocidade com arco ao vivo, giratórios do limpador e do retarder que mudam de posição a cada nível, retarder por nível (suave, médio, forte) e LEDs que acendem só com a função ativa. Precisa do app novo.",
-      "versao": "1.0",
-      "atualizado": "2026-12-01",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 0.8,
       "miniatura": "miniaturas/btb_020.jpg",
@@ -1495,15 +1495,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": ""
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb021",
       "nome": "BTB C8",
       "autor": "Cildo Jr",
       "descricao": "Série C, em pé: interruptores de alavanca que sobem e descem, interruptores de ignição e partida, chave que gira (0 / I / II), freio de estacionamento grande, modos de condução e volume no botão giratório. Tudo apaga com a chave desligada.",
-      "versao": "1.2",
-      "atualizado": "2026-12-06",
+      "versao": "1.3",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.4,
       "miniatura": "miniaturas/btb_021.jpg",
@@ -1515,17 +1515,17 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Revisão: nenhum botão apagado. Os botões que o jogo não tem viraram funções reais (Auto Hold, luz do teto, lampejo, câmera e sensor de ré, HUD, salvar, mapa, Route Advisor), com ícone e nome novos na arte. Botões giratórios novos: retarder, sons do caminhão e limpador."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb022",
       "nome": "BTB C9",
       "autor": "Cildo Jr",
       "descricao": "Série C, em pé, no formato do celular: a chave vem e se encaixa na ignição ao abrir, interruptores de alavanca que sobem e descem, alerta piscando no ritmo do relé, ícones e LEDs que acendem só com a função ativa e volume no botão giratório. Tudo apaga com a chave desligada.",
-      "versao": "1.0",
-      "atualizado": "2026-12-03",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 1.0,
+      "tamanhoMB": 1.1,
       "miniatura": "miniaturas/btb_022.jpg",
       "pasta": "buttonbox/btb022/",
       "arquivos": [
@@ -1535,15 +1535,15 @@
         "pagina1_icones.png",
         "pagina1_alavancas.png"
       ],
-      "novidades": ""
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb023",
       "nome": "BTB C10",
       "autor": "Cildo Jr",
       "descricao": "Série C, em pé: freio de estacionamento e do reboque grandes, interruptores de alavanca, chave de ignição que gira, 16 botões com ícones que acendem só com a função ativa, volume do rádio e volume dos sons do caminhão (seta, alertas, cliques) nos botões giratórios.",
-      "versao": "1.1",
-      "atualizado": "2026-12-06",
+      "versao": "1.2",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.2,
       "miniatura": "miniaturas/btb_023.jpg",
@@ -1555,15 +1555,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Revisão: nenhum botão apagado. Os botões que o jogo não tem viraram funções reais (Auto Hold, luz do teto, lampejo, câmera e sensor de ré, HUD, salvar, mapa, Route Advisor), com ícone e nome novos na arte. Botão giratório do retarder."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb024",
       "nome": "BTB D1",
       "autor": "Cildo Jr",
       "descricao": "Série D (a mais completa): fita de LED que dá uma volta no painel ao ligar, com cor e animação escolhidas (fixa, respirando, correndo, piscando, arco-íris), 17 botões com ícones e LEDs que acendem só com a função ativa, lavador do plugin Nexus, MILHA abrindo o modo toque da multimídia (End), Auto Hold, alerta no ritmo do relé, interruptor de PARTIDA com tampa, chave de verdade que gira (OFF / ON / START na partida) com o chaveiro balançando, 4 interruptores AUX de verdade, volume no giratório e freio de estacionamento.",
-      "versao": "1.3",
-      "atualizado": "2026-12-05",
+      "versao": "1.4",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.8,
       "miniatura": "miniaturas/btb_024.jpg",
@@ -1578,15 +1578,15 @@
         "pagina1_neon_luz.png",
         "pagina1_chave.png"
       ],
-      "novidades": "A chave agora gira de verdade com a ignição (vai até START na partida e volta para ON) e o chaveiro fica pendurado balançando, tremendo de leve com o motor ligado. Alavancas sem \"fantasma\" depois de atualizar. Precisa do app novo."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb025",
       "nome": "BTB B2",
       "autor": "Cildo Jr",
       "descricao": "Série B, compacta com neon: 8 teclas grandes com LED que acende só com a função ativa, botão START ENGINE, volume e retarder nos botões giratórios.",
-      "versao": "1.0",
-      "atualizado": "2026-12-06",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 0.8,
       "miniatura": "miniaturas/btb_025.jpg",
@@ -1597,15 +1597,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo! Todos os botões com função real no jogo ou no plugin Nexus. Precisa do app novo para a chave girar e as alavancas mexerem."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb026",
       "nome": "BTB D2",
       "autor": "Cildo Jr",
       "descricao": "Série D, neon: 18 funções em grade com moldura acesa, chave de ignição que gira (OFF / ON / START), botão MOTOR, freios de ar (estacionamento e reboque), modos de condução, funções do caminhão e luzes extras. Tudo apaga com a chave desligada.",
-      "versao": "1.0",
-      "atualizado": "2026-12-06",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 0.9,
       "miniatura": "miniaturas/btb_026.jpg",
@@ -1616,15 +1616,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo! Todos os botões com função real no jogo ou no plugin Nexus. Precisa do app novo para a chave girar e as alavancas mexerem."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb027",
       "nome": "BTB D3",
       "autor": "Cildo Jr",
       "descricao": "Série D, industrial: 18 funções em grade, interruptores de alavanca que sobem e descem nas funções do caminhão e nas luzes extras, chave de ignição que gira, botão MOTOR, freios de ar e modos de condução. Tudo apaga com a chave desligada.",
-      "versao": "1.0",
-      "atualizado": "2026-12-06",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.6,
       "miniatura": "miniaturas/btb_027.jpg",
@@ -1636,15 +1636,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo! Todos os botões com função real no jogo ou no plugin Nexus. Precisa do app novo para a chave girar e as alavancas mexerem."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb028",
       "nome": "BTB D4",
       "autor": "Cildo Jr",
       "descricao": "Série D, retrô em madeira: 18 interruptores de alavanca de verdade (sobem e descem) com LED, chave no contato que gira com o chaveiro balançando, freios de ar, modos de condução, funções do caminhão e 4 botões giratórios (volume, sons, retarder e limpador). Tudo apaga com a chave desligada.",
-      "versao": "1.0",
-      "atualizado": "2026-12-06",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.6,
       "miniatura": "miniaturas/btb_028.jpg",
@@ -1657,15 +1657,15 @@
         "pagina1_chave.png",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo! Todos os botões com função real no jogo ou no plugin Nexus. Precisa do app novo para a chave girar e as alavancas mexerem."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb029",
       "nome": "BTB D5",
       "autor": "Cildo Jr",
       "descricao": "Série D, Euro Truck: 17 teclas com LED laranja que acende só com a função ativa, START ENGINE, interruptor de ignição com tampa e a chave que gira (OFF / ACC / ON / START) com o chaveiro balançando. Tudo apaga com a chave desligada.",
-      "versao": "1.0",
-      "atualizado": "2026-12-06",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.0,
       "miniatura": "miniaturas/btb_029.jpg",
@@ -1677,15 +1677,15 @@
         "pagina1_chave.png",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo! Todos os botões com função real no jogo ou no plugin Nexus. Precisa do app novo para a chave girar e as alavancas mexerem."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb030",
       "nome": "BTB B3",
       "autor": "Cildo Jr",
       "descricao": "Série B, vintage: 6 interruptores com símbolo que acende, 6 botões com lâmpada vermelha que acende com a função ativa, 4 interruptores AUX com lâmpada, chave no contato que gira com o chaveiro balançando, volume e retarder nos botões giratórios.",
-      "versao": "1.0",
-      "atualizado": "2026-12-06",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.6,
       "miniatura": "miniaturas/btb_030.jpg",
@@ -1698,15 +1698,15 @@
         "pagina1_chave.png",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo! Todos os botões com função real no jogo ou no plugin Nexus. Precisa do app novo para a chave girar e as alavancas mexerem."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb031",
       "nome": "BTB E1",
       "autor": "Cildo Jr",
       "descricao": "Série E: botão de ignição, mostradores de combustível e ar ao vivo, luzes-espia (reserva, motor, freio, sono, dano), 16 funções com LED, vidros e câmeras, 4 macros de um toque (partida completa, estacionar, chuva, parada rápida) e a viagem no display.",
-      "versao": "1.0",
-      "atualizado": "2026-12-06",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.2,
       "miniatura": "miniaturas/btb_031.jpg",
@@ -1718,17 +1718,17 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo! Série E com funções novas: macros, vidros, câmeras 1 a 8, cruise +/−, mídia e volume do PC, TruckersMP, Discord, OBS e luzes-espia ao vivo. Precisa do app novo."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb032",
       "nome": "BTB E2",
       "autor": "Cildo Jr",
       "descricao": "Série E: luzes-espia ao vivo (reserva, freio, dano, temperatura, AdBlue), 9 funções grandes (vidros e eixos divididos em esquerda/direita), ENGINE START que faz a partida completa, Discord e rádio do TruckersMP, e giratórios de volume, zoom do mapa e retarder.",
-      "versao": "1.0",
-      "atualizado": "2026-12-06",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 1.1,
+      "tamanhoMB": 1.2,
       "miniatura": "miniaturas/btb_032.jpg",
       "pasta": "buttonbox/btb032/",
       "arquivos": [
@@ -1738,15 +1738,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo! Série E com funções novas: macros, vidros, câmeras 1 a 8, cruise +/−, mídia e volume do PC, TruckersMP, Discord, OBS e luzes-espia ao vivo. Precisa do app novo."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb033",
       "nome": "BTB E3",
       "autor": "Cildo Jr",
       "descricao": "Série E, a completona: 7 luzes-espia ao vivo, vidros, cruise (+, −, RES), freio motor em níveis, alavancas dos eixos, câmbio completo, câmeras 1 a 8, espelhos, banco, salvar e carregar, Route Advisor com zoom, rádio do jogo, mídia e volume do PC, TruckersMP, Discord, OBS, funções do plugin Nexus, 5 relógios (óleo, água, ar, AdBlue, combustível), tacógrafo, consumo, entrega, velocidade e carga.",
-      "versao": "1.0",
-      "atualizado": "2026-12-06",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.6,
       "miniatura": "miniaturas/btb_033.jpg",
@@ -1759,15 +1759,15 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo! Série E com funções novas: macros, vidros, câmeras 1 a 8, cruise +/−, mídia e volume do PC, TruckersMP, Discord, OBS e luzes-espia ao vivo. Precisa do app novo."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     },
     {
       "id": "btb034",
       "nome": "BTB E4",
       "autor": "Cildo Jr",
       "descricao": "Série E, paisagem com mapa: o mapa do jogo ao vivo na tela grande, 7 luzes-espia, vidros, cruise, freio motor em níveis, alavancas dos eixos, câmbio completo, câmeras 1 a 8, Route Advisor com zoom, rádio do jogo, mídia e volume do PC, TruckersMP, Discord, OBS, plugin Nexus, 5 relógios e 5 displays (descanso, autonomia, entrega, velocidade e carga).",
-      "versao": "1.0",
-      "atualizado": "2026-12-06",
+      "versao": "1.1",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.4,
       "miniatura": "miniaturas/btb_034.jpg",
@@ -1780,7 +1780,7 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Novo! Série E com funções novas: macros, vidros, câmeras 1 a 8, cruise +/−, mídia e volume do PC, TruckersMP, Discord, OBS e luzes-espia ao vivo. Precisa do app novo."
+      "novidades": "Iluminação revisada: luzes acendem só quando a função está ativa, botões grandes e lâmpadas apagam com a chave desligada, sem LED falso e com o logo sempre aceso."
     }
   ],
   "app": {
