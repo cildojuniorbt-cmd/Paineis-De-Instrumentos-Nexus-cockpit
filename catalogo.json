@@ -1067,6 +1067,20 @@
       "categoria": "Série D"
     },
     {
+      "id": "nexus_cockpit_d9",
+      "nome": "Nexus Cockpit D9",
+      "autor": "Cildo Jr",
+      "descricao": "Painel da Série D com uma arte para cada modo: Comfort azul com as asas de vidro, Eco verde com o arco e a barra de eficiência, Sport vermelho com o arco do giro e Heavy âmbar com os hexágonos e o torque. Números grandes desenhados em metal com brilho na cor do modo. O caminhão e a estrada no meio são o ROAD 3D ao vivo embutido na arte. Marcha D no automático e só o número no manual.",
+      "versao": "1.0",
+      "atualizado": "2026-12-07",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 8.4,
+      "miniatura": "miniaturas/nexus_cockpit_d9.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.D9.simhubdash",
+      "novidades": "Versão 1.0: painel novo. Precisa do app e do plugin novos.",
+      "categoria": "Série D"
+    },
+    {
       "id": "nexus_cockpit_c10",
       "nome": "Nexus Cockpit B11",
       "autor": "Cildo Jr",
