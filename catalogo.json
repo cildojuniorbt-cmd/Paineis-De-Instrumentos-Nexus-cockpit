@@ -1151,7 +1151,7 @@
       "nome": "BTB A2",
       "autor": "Cildo Jr",
       "descricao": "Painel de botões completo com velocímetro e computador de bordo ao vivo, iluminação, sinalização, condução e câmeras. Com o mapa ao vivo do app.",
-      "versao": "1.5",
+      "versao": "1.6",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.5,
@@ -1160,16 +1160,17 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb003",
       "nome": "BTB A3",
       "autor": "Cildo Jr",
       "descricao": "Button Box com cluster analógico, viagem ao vivo (odômetro, consumo, combustível) e todos os botões do caminhão.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.5,
@@ -1178,16 +1179,17 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb004",
       "nome": "BTB A4",
       "autor": "Cildo Jr",
       "descricao": "Button Box com mostradores e dados da viagem ao vivo, iluminação, cruise control, retarder e eixos. Com o mapa ao vivo do app.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.6,
@@ -1196,16 +1198,17 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb005",
       "nome": "BTB A5",
       "autor": "Cildo Jr",
       "descricao": "Layout compacto com velocímetro e conta-giros ao vivo, botões grandes e cruise control. Com o mapa ao vivo do app.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.5,
@@ -1214,16 +1217,17 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb006",
       "nome": "BTB A6",
       "autor": "Cildo Jr",
       "descricao": "Button Box laranja clássico: iluminação, sinalização, para-brisa, buzina, cruise, caminhão, câmeras, volume e rádio.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.5,
@@ -1232,16 +1236,17 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb007",
       "nome": "BTB A7",
       "autor": "Cildo Jr",
       "descricao": "Cockpit com velocímetro, conta-giros e viagem ao vivo, seletor R/N/D e botão Engine Start/Stop.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.6,
@@ -1250,16 +1255,17 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb008",
       "nome": "BTB A8",
       "autor": "Cildo Jr",
       "descricao": "Button Box azul com viagem atual ao vivo, iluminação, condução, cabine, carreta e rádio do jogo.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.6,
@@ -1268,16 +1274,17 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb009",
       "nome": "BTB A9",
       "autor": "Cildo Jr",
       "descricao": "Layout em colunas com viagem ao vivo, marcha e rpm, Engine Start/Stop e controles da carreta.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.6,
@@ -1286,16 +1293,17 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb010",
       "nome": "BTB A10",
       "autor": "Cildo Jr",
       "descricao": "Button Box laranja com viagem ao vivo, modos ECO/POWER, iluminação, eixos e carreta.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.5,
@@ -1304,16 +1312,17 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb011",
       "nome": "BTB A11",
       "autor": "Cildo Jr",
       "descricao": "Button Box roxo/azul com viagem ao vivo, vidros separados por lado e botões grandes de motor e freio.",
-      "versao": "1.4",
+      "versao": "1.5",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.5,
@@ -1322,16 +1331,17 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb012",
       "nome": "BTB A12",
       "autor": "Cildo Jr",
       "descricao": "Truck OS: velocímetro, conta-giros, manutenção, Smart Fuel, viagem, modos de condução e estado do conjunto, tudo ao vivo.",
-      "versao": "1.1",
+      "versao": "1.2",
       "atualizado": "2026-11-29",
       "jogos": "ETS2",
       "tamanhoMB": 0.6,
@@ -1341,16 +1351,17 @@
         "layout.json",
         "pagina1.jpg",
         "pagina1_aceso.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Novo nome. Botão com efeito de apertado e só o ícone acende; botões da arte sem função ficam apagados; toques corrigidos (não sai mais da tela sem querer). Precisa da versão nova do app."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Novo nome. Botão com efeito de apertado e só o ícone acende; botões da arte sem função ficam apagados; toques corrigidos (não sai mais da tela sem querer). Precisa da versão nova do app."
     },
     {
       "id": "btb013",
       "nome": "BTB C1",
       "autor": "Cildo Jr",
       "descricao": "Button Box + Mapa: 16 botões do jogo com LEDs, mapa ao vivo e abas Caminhão, Carreta e Checklist. Precisa do app 1.9.18 ou mais novo.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-07",
       "jogos": "ETS2",
       "tamanhoMB": 0.3,
@@ -1359,9 +1370,10 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_apagada.jpg"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com a chave: ignição desligada o painel fica apagado; ao ligar, as luzes acendem. Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
     },
     {
       "id": "btb014",
