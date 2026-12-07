@@ -1,5 +1,5 @@
 ﻿{
-  "versaoCatalogo": 6,
+  "versaoCatalogo": 7,
   "paineis": [
     {
       "id": "nexus_cockpit",
@@ -1077,6 +1077,20 @@
       "tamanhoMB": 8.4,
       "miniatura": "miniaturas/nexus_cockpit_d9.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.D9.simhubdash",
+      "novidades": "Versão 1.0: painel novo. Precisa do app e do plugin novos.",
+      "categoria": "Série D"
+    },
+    {
+      "id": "nexus_cockpit_d10",
+      "nome": "Nexus Cockpit D10",
+      "autor": "Cildo Jr",
+      "descricao": "Painel da Série D em que cada modo é um painel diferente: Comfort azul no horizonte, Eco verde com os cartões de vidro, Sport vermelho assimétrico e Heavy âmbar com o mapa tomando a tela toda. Na troca de modo, o painel novo já vai se montando peça por peça enquanto o velho se desmonta, sem tela preta no meio, e cada modo se monta do seu jeito. O caminhão e a estrada são o ROAD 3D ao vivo embutido na arte. Marcha D no automático e só o número no manual.",
+      "versao": "1.0",
+      "atualizado": "2026-12-07",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 16.3,
+      "miniatura": "miniaturas/nexus_cockpit_d10.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.D10.simhubdash",
       "novidades": "Versão 1.0: painel novo. Precisa do app e do plugin novos.",
       "categoria": "Série D"
     },
