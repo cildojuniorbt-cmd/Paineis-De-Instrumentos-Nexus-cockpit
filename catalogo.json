@@ -280,7 +280,7 @@
       "tamanhoMB": 24.4,
       "miniatura": "miniaturas/nexus_cockpit_a26_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A26.simhubdash",
-      "novidades": "Versão 1.6: O mapa fica encaixado na tela, com cantos arredondados; saiu uma camada preta que podia tapar o mapa (precisa do app novo). Versão 1.5: o painel agora tem uma cor só (Menta), em todos os modos de condução. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
+      "novidades": "Versão 1.6: O mapa fica encaixado na tela, com cantos arredondados; saiu a camada escura que deixava o mapa apagado (precisa do app novo). Versão 1.5: o painel agora tem uma cor só (Menta), em todos os modos de condução. Inclui o Motor A (ponteiros suaves, números que rolam, aviso fino, modo foco)."
     },
     {
       "id": "nexus_cockpit_a27",
@@ -425,7 +425,7 @@
       "tamanhoMB": 24.2,
       "miniatura": "miniaturas/nexus_cockpit_a37.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A37.simhubdash",
-      "novidades": "Versão 1.2: O mapa fica encaixado na tela, com borda na cor do modo, e a hora e a temperatura saíram de cima do mapa; saiu uma camada preta que podia tapar o mapa (precisa do app novo). Versão 1.1: A tela Manutenção foi refeita: título no lugar e as 5 linhas (motor, transmissão, cabine, chassi e pneus); saiu a faixa preta vazia embaixo do painel. Painel novo. Abertura NEXUS e Constellation, varredura dos 6 ponteiros, luzes, câmbio M/D, 4 modos de condução e 3 páginas.",
+      "novidades": "Versão 1.2: O mapa fica encaixado na tela, com borda na cor do modo, e a hora e a temperatura saíram de cima do mapa; saiu a camada escura que deixava o mapa apagado (precisa do app novo). Versão 1.1: A tela Manutenção foi refeita: título no lugar e as 5 linhas (motor, transmissão, cabine, chassi e pneus); saiu a faixa preta vazia embaixo do painel. Painel novo. Abertura NEXUS e Constellation, varredura dos 6 ponteiros, luzes, câmbio M/D, 4 modos de condução e 3 páginas.",
       "categoria": "Analógicos"
     },
     {
