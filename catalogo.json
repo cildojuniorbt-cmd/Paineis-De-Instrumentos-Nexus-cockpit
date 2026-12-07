@@ -1,5 +1,5 @@
 ﻿{
-  "versaoCatalogo": 5,
+  "versaoCatalogo": 6,
   "paineis": [
     {
       "id": "nexus_cockpit",
@@ -1799,6 +1799,102 @@
         "pagina1_icones.png"
       ],
       "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+    },
+    {
+      "id": "btb035",
+      "nome": "BTB D5",
+      "autor": "Cildo Jr",
+      "descricao": "Série D: fita de LED na moldura com COR, EFEITO e TEMA à mão e giratório de BRILHO da fita, 18 teclas com LED que acende só com a função ativa, chave que gira (OFF / ACC / ON / START) com o chaveiro balançando, ENGINE START, freios do reboque e de estacionamento, 5 interruptores AUX de verdade e volume no giratório.",
+      "versao": "1.0",
+      "atualizado": "2026-12-07",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.8,
+      "miniatura": "miniaturas/btb_035.jpg",
+      "pasta": "buttonbox/btb035/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_chave.png",
+        "pagina1_icones.png",
+        "pagina1_neon_fundo.png",
+        "pagina1_neon_luz.png",
+        "pagina1_neon_orig.png"
+      ],
+      "novidades": "Novo na série D. Precisa do app novo (brilho, liga/desliga e velocidade da fita)."
+    },
+    {
+      "id": "btb036",
+      "nome": "BTB D6",
+      "autor": "Cildo Jr",
+      "descricao": "Série D, moldura arco-íris: fita de LED com COR, EFEITO e TEMA à mão (as setas « » também trocam o tema) e giratório de BRILHO, 18 teclas com LED que acende só com a função ativa, chave que gira (OFF / ACC / ON / START) com o chaveiro balançando, ENGINE START, freios do reboque e de estacionamento, 5 interruptores AUX com LED e volume no giratório.",
+      "versao": "1.0",
+      "atualizado": "2026-12-07",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.9,
+      "miniatura": "miniaturas/btb_036.jpg",
+      "pasta": "buttonbox/btb036/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_chave.png",
+        "pagina1_icones.png",
+        "pagina1_neon_fundo.png",
+        "pagina1_neon_luz.png",
+        "pagina1_neon_orig.png"
+      ],
+      "novidades": "Novo na série D. Precisa do app novo (brilho, liga/desliga e velocidade da fita)."
+    },
+    {
+      "id": "btb037",
+      "nome": "BTB D7",
+      "autor": "Cildo Jr",
+      "descricao": "Série D, Nexus: barra da fita de LED de verdade (TEMA, liga/desliga, MODO com o nome da animação, VELOCIDADE e COR) e giratório de BRILHO, 12 teclas com LED que acende só com a função ativa, chave que gira (OFF / ACC / ON / START) com o chaveiro balançando, ENGINE START, freios do reboque e de estacionamento, 5 interruptores AUX com LED e volume no giratório.",
+      "versao": "1.0",
+      "atualizado": "2026-12-07",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 2.4,
+      "miniatura": "miniaturas/btb_037.jpg",
+      "pasta": "buttonbox/btb037/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_chave.png",
+        "pagina1_icones.png",
+        "pagina1_neon_fundo.png",
+        "pagina1_neon_luz.png",
+        "pagina1_neon_orig.png"
+      ],
+      "novidades": "Novo na série D. Precisa do app novo (brilho, liga/desliga e velocidade da fita)."
+    },
+    {
+      "id": "btb038",
+      "nome": "BTB D8",
+      "autor": "Cildo Jr",
+      "descricao": "Série D, madeira com moldura arco-íris: fita de LED com COR, EFEITO e TEMA à mão e giratório de BRILHO, 18 teclas com LED que acende só com a função ativa, chave que gira (OFF / ACC / ON / START) com o chaveiro balançando, ENGINE START, freios do reboque e de estacionamento, 5 interruptores AUX com LED e volume no giratório.",
+      "versao": "1.0",
+      "atualizado": "2026-12-07",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 2.0,
+      "miniatura": "miniaturas/btb_038.jpg",
+      "pasta": "buttonbox/btb038/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_chave.png",
+        "pagina1_icones.png",
+        "pagina1_neon_fundo.png",
+        "pagina1_neon_luz.png",
+        "pagina1_neon_orig.png"
+      ],
+      "novidades": "Novo na série D. Precisa do app novo (brilho, liga/desliga e velocidade da fita)."
     }
   ],
   "app": {
