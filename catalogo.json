@@ -1,5 +1,5 @@
 ﻿{
-  "versaoCatalogo": 3,
+  "versaoCatalogo": 4,
   "paineis": [
     {
       "id": "nexus_cockpit",
@@ -1148,7 +1148,7 @@
   "buttonbox": [
     {
       "id": "btb002",
-      "nome": "BTB A2",
+      "nome": "BTB B1",
       "autor": "Cildo Jr",
       "descricao": "Painel de botões completo com velocímetro e computador de bordo ao vivo, iluminação, sinalização, condução e câmeras. Com o mapa ao vivo do app.",
       "versao": "1.6",
@@ -1167,7 +1167,7 @@
     },
     {
       "id": "btb003",
-      "nome": "BTB A3",
+      "nome": "BTB C1",
       "autor": "Cildo Jr",
       "descricao": "Button Box com cluster analógico, viagem ao vivo (odômetro, consumo, combustível) e todos os botões do caminhão.",
       "versao": "1.4",
@@ -1186,7 +1186,7 @@
     },
     {
       "id": "btb004",
-      "nome": "BTB A4",
+      "nome": "BTB B2",
       "autor": "Cildo Jr",
       "descricao": "Button Box com mostradores e dados da viagem ao vivo, iluminação, cruise control, retarder e eixos. Com o mapa ao vivo do app.",
       "versao": "1.5",
@@ -1205,7 +1205,7 @@
     },
     {
       "id": "btb005",
-      "nome": "BTB A5",
+      "nome": "BTB B3",
       "autor": "Cildo Jr",
       "descricao": "Layout compacto com velocímetro e conta-giros ao vivo, botões grandes e cruise control. Com o mapa ao vivo do app.",
       "versao": "1.5",
@@ -1224,7 +1224,7 @@
     },
     {
       "id": "btb006",
-      "nome": "BTB A6",
+      "nome": "BTB A2",
       "autor": "Cildo Jr",
       "descricao": "Button Box laranja clássico: iluminação, sinalização, para-brisa, buzina, cruise, caminhão, câmeras, volume e rádio.",
       "versao": "1.4",
@@ -1243,7 +1243,7 @@
     },
     {
       "id": "btb007",
-      "nome": "BTB A7",
+      "nome": "BTB C2",
       "autor": "Cildo Jr",
       "descricao": "Cockpit com velocímetro, conta-giros e viagem ao vivo, seletor R/N/D e botão Engine Start/Stop.",
       "versao": "1.4",
@@ -1262,7 +1262,7 @@
     },
     {
       "id": "btb008",
-      "nome": "BTB A8",
+      "nome": "BTB C3",
       "autor": "Cildo Jr",
       "descricao": "Button Box azul com viagem atual ao vivo, iluminação, condução, cabine, carreta e rádio do jogo.",
       "versao": "1.4",
@@ -1281,7 +1281,7 @@
     },
     {
       "id": "btb009",
-      "nome": "BTB A9",
+      "nome": "BTB C4",
       "autor": "Cildo Jr",
       "descricao": "Layout em colunas com viagem ao vivo, marcha e rpm, Engine Start/Stop e controles da carreta.",
       "versao": "1.4",
@@ -1300,7 +1300,7 @@
     },
     {
       "id": "btb010",
-      "nome": "BTB A10",
+      "nome": "BTB C5",
       "autor": "Cildo Jr",
       "descricao": "Button Box laranja com viagem ao vivo, modos ECO/POWER, iluminação, eixos e carreta.",
       "versao": "1.5",
@@ -1319,7 +1319,7 @@
     },
     {
       "id": "btb011",
-      "nome": "BTB A11",
+      "nome": "BTB C6",
       "autor": "Cildo Jr",
       "descricao": "Button Box roxo/azul com viagem ao vivo, vidros separados por lado e botões grandes de motor e freio.",
       "versao": "1.5",
@@ -1338,7 +1338,7 @@
     },
     {
       "id": "btb012",
-      "nome": "BTB A12",
+      "nome": "BTB C7",
       "autor": "Cildo Jr",
       "descricao": "Truck OS: velocímetro, conta-giros, manutenção, Smart Fuel, viagem, modos de condução e estado do conjunto, tudo ao vivo.",
       "versao": "1.2",
@@ -1358,7 +1358,7 @@
     },
     {
       "id": "btb013",
-      "nome": "BTB C1",
+      "nome": "BTB B4",
       "autor": "Cildo Jr",
       "descricao": "Button Box + Mapa: 16 botões do jogo com LEDs, mapa ao vivo e abas Caminhão, Carreta e Checklist. Precisa do app 1.9.18 ou mais novo.",
       "versao": "1.4",
@@ -1377,9 +1377,9 @@
     },
     {
       "id": "btb014",
-      "nome": "BTB C2",
+      "nome": "BTB C8",
       "autor": "Cildo Jr",
-      "descricao": "Série C: displays que ligam com a ignição (tela de boas-vindas), botões que acendem com a chave e a Central Nexus no lugar do mapa. Precisa do app novo (efeitos da Série B/C).",
+      "descricao": "Série C: displays que ligam com a ignição (tela de boas-vindas), botões que acendem com a chave e a Central Nexus no lugar do mapa. Precisa do app novo (efeitos novos).",
       "versao": "1.3",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1396,9 +1396,9 @@
     },
     {
       "id": "btb015",
-      "nome": "BTB C3",
+      "nome": "BTB C9",
       "autor": "Cildo Jr",
-      "descricao": "Série C: relógios analógicos ao vivo, dois displays que ligam com a ignição (tela de boas-vindas) e botões que acendem com a chave. Precisa do app novo (efeitos da Série B/C).",
+      "descricao": "Série C: relógios analógicos ao vivo, dois displays que ligam com a ignição (tela de boas-vindas) e botões que acendem com a chave. Precisa do app novo (efeitos novos).",
       "versao": "1.3",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1415,9 +1415,9 @@
     },
     {
       "id": "btb016",
-      "nome": "BTB C4",
+      "nome": "BTB C10",
       "autor": "Cildo Jr",
-      "descricao": "Série C, em pé (retrato): mídia, navegação, ações rápidas, relógios real e do jogo e botões que acendem com a chave. Precisa do app novo (efeitos da Série B/C).",
+      "descricao": "Série C, em pé (retrato): mídia, navegação, ações rápidas, relógios real e do jogo e botões que acendem com a chave. Precisa do app novo (efeitos novos).",
       "versao": "1.3",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1434,10 +1434,10 @@
     },
     {
       "id": "btb017",
-      "nome": "BTB B1",
+      "nome": "BTB C11",
       "autor": "Cildo Jr",
-      "descricao": "Série B, desenhado do zero: botão giratório dos faróis, alerta grande, piloto automático redondo como no volante, seletor do retarder de 0 a 5, freio de estacionamento cogumelo, chave de ignição e START/STOP. Display grande com velocidade, marcha, RPM, combustível, AdBlue, ar e temperatura. Acende com a chave, teste de lâmpadas, cliques e luz de fundo à noite. Precisa do app novo (efeitos da Série B/C).",
-      "versao": "1.3",
+      "descricao": "Série C, desenhado do zero: botão giratório dos faróis, alerta grande, piloto automático redondo como no volante, seletor do retarder de 0 a 5, freio de estacionamento cogumelo, chave de ignição e START/STOP. Display grande com velocidade, marcha, RPM, combustível, AdBlue, ar e temperatura. Acende com a chave, teste de lâmpadas, cliques e luz de fundo à noite. Precisa do app novo (efeitos novos).",
+      "versao": "1.4",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 0.5,
@@ -1449,11 +1449,11 @@
         "pagina1_apagada.jpg",
         "pagina1_icones.png"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora é o BTB C11 (série C: com mostradores). Nome atualizado na arte."
     },
     {
       "id": "btb018",
-      "nome": "BTB C5",
+      "nome": "BTB C12",
       "autor": "Cildo Jr",
       "descricao": "Série C, ETS2 Control Box: interruptores de alavanca que sobem e descem, giratórios do limpador, do retarder e da ignição, relógios ao vivo (turbo, velocidade e RPM) e botões que acendem com a chave. Precisa do app novo.",
       "versao": "1.4",
@@ -1473,9 +1473,9 @@
     },
     {
       "id": "btb019",
-      "nome": "BTB C6",
+      "nome": "BTB B5",
       "autor": "Cildo Jr",
-      "descricao": "Série C com o mapa nativo do app, relógios de turbo, combustível e RPM que varrem a escala na partida, chave de ignição que gira (0 / I / II), botões AUX que afundam, display de viagem com páginas e LEDs que acendem só com a função ativa. Precisa do app novo.",
+      "descricao": "Série B, com o mapa nativo do app, relógios de turbo, combustível e RPM que varrem a escala na partida, chave de ignição que gira (0 / I / II), botões AUX que afundam, display de viagem com páginas e LEDs que acendem só com a função ativa. Precisa do app novo.",
       "versao": "1.3",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1492,9 +1492,9 @@
     },
     {
       "id": "btb020",
-      "nome": "BTB C7",
+      "nome": "BTB B6",
       "autor": "Cildo Jr",
-      "descricao": "Série C Essencial, em azul: mapa nativo do app, velocidade com arco ao vivo, giratórios do limpador e do retarder que mudam de posição a cada nível, retarder por nível (suave, médio, forte) e LEDs que acendem só com a função ativa. Precisa do app novo.",
+      "descricao": "Série B Essencial, em azul: mapa nativo do app, velocidade com arco ao vivo, giratórios do limpador e do retarder que mudam de posição a cada nível, retarder por nível (suave, médio, forte) e LEDs que acendem só com a função ativa. Precisa do app novo.",
       "versao": "1.2",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1511,9 +1511,9 @@
     },
     {
       "id": "btb021",
-      "nome": "BTB C8",
+      "nome": "BTB A3",
       "autor": "Cildo Jr",
-      "descricao": "Série C, em pé: interruptores de alavanca que sobem e descem, interruptores de ignição e partida, chave que gira (0 / I / II), freio de estacionamento grande, modos de condução e volume no botão giratório. Tudo apaga com a chave desligada.",
+      "descricao": "Série A, em pé: interruptores de alavanca que sobem e descem, interruptores de ignição e partida, chave que gira (0 / I / II), freio de estacionamento grande, modos de condução e volume no botão giratório. Tudo apaga com a chave desligada.",
       "versao": "1.4",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1531,9 +1531,9 @@
     },
     {
       "id": "btb022",
-      "nome": "BTB C9",
+      "nome": "BTB A4",
       "autor": "Cildo Jr",
-      "descricao": "Série C, em pé, no formato do celular: a chave vem e se encaixa na ignição ao abrir, interruptores de alavanca que sobem e descem, alerta piscando no ritmo do relé, ícones e LEDs que acendem só com a função ativa e volume no botão giratório. Tudo apaga com a chave desligada.",
+      "descricao": "Série A, em pé, no formato do celular: a chave vem e se encaixa na ignição ao abrir, interruptores de alavanca que sobem e descem, alerta piscando no ritmo do relé, ícones e LEDs que acendem só com a função ativa e volume no botão giratório. Tudo apaga com a chave desligada.",
       "versao": "1.2",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1551,9 +1551,9 @@
     },
     {
       "id": "btb023",
-      "nome": "BTB C10",
+      "nome": "BTB A5",
       "autor": "Cildo Jr",
-      "descricao": "Série C, em pé: freio de estacionamento e do reboque grandes, interruptores de alavanca, chave de ignição que gira, 16 botões com ícones que acendem só com a função ativa, volume do rádio e volume dos sons do caminhão (seta, alertas, cliques) nos botões giratórios.",
+      "descricao": "Série A, em pé: freio de estacionamento e do reboque grandes, interruptores de alavanca, chave de ignição que gira, 16 botões com ícones que acendem só com a função ativa, volume do rádio e volume dos sons do caminhão (seta, alertas, cliques) nos botões giratórios.",
       "versao": "1.3",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1594,9 +1594,9 @@
     },
     {
       "id": "btb025",
-      "nome": "BTB B2",
+      "nome": "BTB A6",
       "autor": "Cildo Jr",
-      "descricao": "Série B, compacta com neon: 8 teclas grandes com LED que acende só com a função ativa, botão START ENGINE, volume e retarder nos botões giratórios.",
+      "descricao": "Série A, compacta com neon: 8 teclas grandes com LED que acende só com a função ativa, botão START ENGINE, volume e retarder nos botões giratórios.",
       "versao": "1.2",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1656,9 +1656,9 @@
     },
     {
       "id": "btb028",
-      "nome": "BTB B4",
+      "nome": "BTB A7",
       "autor": "Cildo Jr",
-      "descricao": "Série B, retrô em madeira: 18 interruptores de alavanca de verdade (sobem e descem) com LED, chave no contato que gira com o chaveiro balançando, freios de ar, modos de condução, funções do caminhão e 4 botões giratórios (volume, sons, retarder e limpador). Tudo apaga com a chave desligada.",
+      "descricao": "Série A, retrô em madeira: 18 interruptores de alavanca de verdade (sobem e descem) com LED, chave no contato que gira com o chaveiro balançando, freios de ar, modos de condução, funções do caminhão e 4 botões giratórios (volume, sons, retarder e limpador). Tudo apaga com a chave desligada.",
       "versao": "1.2",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1699,9 +1699,9 @@
     },
     {
       "id": "btb030",
-      "nome": "BTB B3",
+      "nome": "BTB A8",
       "autor": "Cildo Jr",
-      "descricao": "Série B, vintage: 6 interruptores com símbolo que acende, 6 botões com lâmpada vermelha que acende com a função ativa, 4 interruptores AUX com lâmpada, chave no contato que gira com o chaveiro balançando, volume e retarder nos botões giratórios.",
+      "descricao": "Série A, vintage: 6 interruptores com símbolo que acende, 6 botões com lâmpada vermelha que acende com a função ativa, 4 interruptores AUX com lâmpada, chave no contato que gira com o chaveiro balançando, volume e retarder nos botões giratórios.",
       "versao": "1.2",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1720,7 +1720,7 @@
     },
     {
       "id": "btb031",
-      "nome": "BTB C11",
+      "nome": "BTB C13",
       "autor": "Cildo Jr",
       "descricao": "Série C: botão de ignição, mostradores de combustível e ar ao vivo, luzes-espia (reserva, motor, freio, sono, dano), 16 funções com LED, vidros e câmeras, 4 macros de um toque (partida completa, estacionar, chuva, parada rápida) e a viagem no display.",
       "versao": "1.2",
@@ -1740,9 +1740,9 @@
     },
     {
       "id": "btb032",
-      "nome": "BTB B5",
+      "nome": "BTB A9",
       "autor": "Cildo Jr",
-      "descricao": "Série B: luzes-espia ao vivo (reserva, freio, dano, temperatura, AdBlue), 9 funções grandes (vidros e eixos divididos em esquerda/direita), ENGINE START que faz a partida completa, Discord e rádio do TruckersMP, e giratórios de volume, zoom do mapa e retarder.",
+      "descricao": "Série A: luzes-espia ao vivo (reserva, freio, dano, temperatura, AdBlue), 9 funções grandes (vidros e eixos divididos em esquerda/direita), ENGINE START que faz a partida completa, Discord e rádio do TruckersMP, e giratórios de volume, zoom do mapa e retarder.",
       "versao": "1.2",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
@@ -1760,7 +1760,7 @@
     },
     {
       "id": "btb033",
-      "nome": "BTB C12",
+      "nome": "BTB C14",
       "autor": "Cildo Jr",
       "descricao": "Série C, a completona: 7 luzes-espia ao vivo, vidros, cruise (+, −, RES), freio motor em níveis, alavancas dos eixos, câmbio completo, câmeras 1 a 8, espelhos, banco, salvar e carregar, Route Advisor com zoom, rádio do jogo, mídia e volume do PC, TruckersMP, Discord, OBS, funções do plugin Nexus, 5 relógios (óleo, água, ar, AdBlue, combustível), tacógrafo, consumo, entrega, velocidade e carga.",
       "versao": "1.2",
@@ -1781,9 +1781,9 @@
     },
     {
       "id": "btb034",
-      "nome": "BTB C13",
+      "nome": "BTB B7",
       "autor": "Cildo Jr",
-      "descricao": "Série C, paisagem com mapa: o mapa do jogo ao vivo na tela grande, 7 luzes-espia, vidros, cruise, freio motor em níveis, alavancas dos eixos, câmbio completo, câmeras 1 a 8, Route Advisor com zoom, rádio do jogo, mídia e volume do PC, TruckersMP, Discord, OBS, plugin Nexus, 5 relógios e 5 displays (descanso, autonomia, entrega, velocidade e carga).",
+      "descricao": "Série B, paisagem com mapa: o mapa do jogo ao vivo na tela grande, 7 luzes-espia, vidros, cruise, freio motor em níveis, alavancas dos eixos, câmbio completo, câmeras 1 a 8, Route Advisor com zoom, rádio do jogo, mídia e volume do PC, TruckersMP, Discord, OBS, plugin Nexus, 5 relógios e 5 displays (descanso, autonomia, entrega, velocidade e carga).",
       "versao": "1.2",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
