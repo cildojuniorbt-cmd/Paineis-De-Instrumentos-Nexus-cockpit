@@ -57,13 +57,13 @@
       "nome": "Nexus Cockpit A6",
       "autor": "Cildo Jr",
       "descricao": "Painel com mapa ao vivo no centro (no app Nexus Cockpit), velocímetro e conta-giros em arco, luzes do painel, combustível, água, óleo, bateria, ar e AdBlue, e a faixa de viagem com destino, distância, chegada e tempo.",
-      "versao": "3.2",
-      "atualizado": "2026-12-03",
+      "versao": "3.3",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 12.0,
       "miniatura": "miniaturas/nexus_cockpit_a6_v2.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A6.simhubdash",
-      "novidades": "Versão 3.2: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Segure o dedo no painel para escolher a cor dele. Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 3.3: O mapa agora é integrado ao painel entre os relógios, sem caixa e na cor do painel; a central multimídia saiu deste painel (precisa do app novo). Versão 3.2: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Segure o dedo no painel para escolher a cor dele. Funciona no app atual; o Motor A chega com a próxima versão do app."
     },
     {
       "id": "nexus_cockpit_a9",
@@ -179,13 +179,13 @@
       "nome": "Nexus Cockpit A19 Scania Navegação",
       "autor": "Cildo Jr",
       "descricao": "Cluster com conta-giros e velocímetro grandes, quatro mini relógios e visor vertical central com mapa ao vivo na primeira página, manutenção e dados nas outras. 4 modos de condução trocam a cor do painel (Eco verde, Comfort azul, Sport vermelho, Heavy amarelo). Toque no logo NEXUS do visor ou use o app para trocar.",
-      "versao": "1.3",
+      "versao": "1.4",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 26.5,
       "miniatura": "miniaturas/nexus_cockpit_a19.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A19.simhubdash",
-      "novidades": "Versão 1.3: o mostrador da temperatura da água ganhou a escala certa (40 a 110 °C) e saiu o ícone de combustível do mostrador da temperatura do óleo. Versão 1.2: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Versão 1.1: removi as manchas e falhas visuais deixadas pelos ponteiros antigos. Painel novo. Animação de abertura NEXUS só no visor central, com o resto do painel apagado e acendendo junto, varredura dos seis ponteiros, setas, farol alto, temperatura piscando em azul com motor frio, luzes de injeção, bateria e bloqueio de diferencial, reserva de combustível piscando e câmbio M/D/L/H.",
+      "novidades": "Versão 1.4: O mapa agora é integrado dentro da tela azul, sem caixa e na cor do painel; a central multimídia saiu deste painel (precisa do app novo). Versão 1.3: o mostrador da temperatura da água ganhou a escala certa (40 a 110 °C) e saiu o ícone de combustível do mostrador da temperatura do óleo. Versão 1.2: o mapa deu lugar à Nexus Central, a multimídia do painel (mapa com rota, música, rádio, YouTube, Spotify e temas). Versão 1.1: removi as manchas e falhas visuais deixadas pelos ponteiros antigos. Painel novo. Animação de abertura NEXUS só no visor central, com o resto do painel apagado e acendendo junto, varredura dos seis ponteiros, setas, farol alto, temperatura piscando em azul com motor frio, luzes de injeção, bateria e bloqueio de diferencial, reserva de combustível piscando e câmbio M/D/L/H.",
       "categoria": "Analógicos"
     },
     {
@@ -314,13 +314,13 @@
       "nome": "Nexus Cockpit A30 Metallica IVECO S-Way",
       "autor": "Cildo Jr",
       "descricao": "Edição limitada Metallica com IVECO S-Way em formato largo: dois mostradores com ponteiro (velocidade e RPM), Nexus Central na tela do meio, raios elétricos vivos no friso de cima, logo Metallica, combustível e AdBlue em segmentos, ar, óleo, água, bateria, cruise e luzes que acendem só quando ligadas. Páginas: Central, Viagem e Motor.",
-      "versao": "2.1",
-      "atualizado": "2026-12-03",
+      "versao": "2.2",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 5.0,
       "miniatura": "miniaturas/nexus_cockpit_a30.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.A30.simhubdash",
-      "novidades": "Versão 2.1: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
+      "novidades": "Versão 2.2: O mapa da página Central agora é integrado à tela, sem caixa e sumindo suave nas bordas; a central multimídia saiu deste painel (precisa do app novo). Versão 2.1: Motor A — ponteiros suaves com varredura ao ligar a ignição, números que rolam, luzes com fade curto, aviso fino no topo, modo noturno e modo foco (andando rápido, as informações secundárias apagam um pouco). Funciona no app atual; o Motor A chega com a próxima versão do app."
     },
     {
       "id": "nexus_cockpit_a31",
@@ -856,13 +856,13 @@
       "nome": "Nexus Cockpit C7",
       "autor": "Cildo Jr",
       "descricao": "Painel preto e vermelho com quatro vistas: Clássica (relógios grandes, mapa e viagem no meio), Mapa em tela cheia (relógios encolhem para os cantos), Central (Nexus Central no meio) e Esportiva (conta-giros no centro, velocidade grande, barras e uma onda de luz que se mexe conforme o caminhão acelera). Os relógios deslizam e mudam de tamanho entre as vistas.",
-      "versao": "1.6",
-      "atualizado": "2026-12-03",
+      "versao": "1.7",
+      "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 10.5,
       "miniatura": "miniaturas/nexus_cockpit_c7.jpg",
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.C7.simhubdash",
-      "novidades": "Versão 1.6: Motor C — saudação pelo horário na ignição (\"Bom dia\"), \"Até logo\" com o resumo da viagem (km, tempo, média e nota de economia), brilho vermelho na freada forte e a marcha sugerida no painel. Funciona no app atual; o Motor C chega com a próxima versão do app."
+      "novidades": "Versão 1.7: Na página Mapa o mapa fica integrado entre os relógios dos cantos, sem caixa e sem nada por cima; na tela principal o mapa da tela do meio também ficou integrado (precisa do app novo). Versão 1.6: Motor C — saudação pelo horário na ignição (\"Bom dia\"), \"Até logo\" com o resumo da viagem (km, tempo, média e nota de economia), brilho vermelho na freada forte e a marcha sugerida no painel. Funciona no app atual; o Motor C chega com a próxima versão do app."
     },
     {
       "id": "nexus_cockpit_c8",
