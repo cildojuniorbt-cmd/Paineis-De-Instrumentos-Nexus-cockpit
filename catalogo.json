@@ -1,5 +1,5 @@
 ﻿{
-  "versaoCatalogo": 2,
+  "versaoCatalogo": 3,
   "paineis": [
     {
       "id": "nexus_cockpit",
@@ -1574,7 +1574,7 @@
       "nome": "BTB D1",
       "autor": "Cildo Jr",
       "descricao": "Série D (a mais completa): fita de LED que dá uma volta no painel ao ligar, com cor e animação escolhidas (fixa, respirando, correndo, piscando, arco-íris), 17 botões com ícones e LEDs que acendem só com a função ativa, lavador do plugin Nexus, MILHA abrindo o modo toque da multimídia (End), Auto Hold, alerta no ritmo do relé, interruptor de PARTIDA com tampa, chave de verdade que gira (OFF / ON / START na partida) com o chaveiro balançando, 4 interruptores AUX de verdade, volume no giratório e freio de estacionamento.",
-      "versao": "1.5",
+      "versao": "1.6",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
       "tamanhoMB": 1.8,
@@ -1583,14 +1583,14 @@
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
-        "pagina1_apagada.jpg",
-        "pagina1_icones.png",
         "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_chave.png",
+        "pagina1_icones.png",
         "pagina1_neon_fundo.png",
-        "pagina1_neon_luz.png",
-        "pagina1_chave.png"
+        "pagina1_neon_luz.png"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Fita RGB com 3 botões à mão: COR (a última opção, AUTO, segue o modo de condução), EFEITO (fixa, respirando, correndo, piscando, arco-íris, reativa) e TEMA (Original, Clássico, Neon, Noite, Stealth, Rally, Reativo)."
     },
     {
       "id": "btb025",
@@ -1616,29 +1616,31 @@
       "nome": "BTB D2",
       "autor": "Cildo Jr",
       "descricao": "Série D, neon: 18 funções em grade com moldura acesa, chave de ignição que gira (OFF / ON / START), botão MOTOR, freios de ar (estacionamento e reboque), modos de condução, funções do caminhão e luzes extras. Tudo apaga com a chave desligada.",
-      "versao": "1.2",
+      "versao": "1.3",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 0.9,
+      "tamanhoMB": 1.4,
       "miniatura": "miniaturas/btb_026.jpg",
       "pasta": "buttonbox/btb026/",
       "arquivos": [
         "layout.json",
         "pagina1.jpg",
         "pagina1_apagada.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_neon_fundo.png",
+        "pagina1_neon_luz.png"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com fita RGB nas molduras: as abas do topo viraram COR (a última, AUTO, segue o modo de condução), EFEITO (fixa, respirando, correndo, piscando, arco-íris, reativa) e TEMA (presets prontos)."
     },
     {
       "id": "btb027",
       "nome": "BTB D3",
       "autor": "Cildo Jr",
       "descricao": "Série D, industrial: 18 funções em grade, interruptores de alavanca que sobem e descem nas funções do caminhão e nas luzes extras, chave de ignição que gira, botão MOTOR, freios de ar e modos de condução. Tudo apaga com a chave desligada.",
-      "versao": "1.2",
+      "versao": "1.3",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 1.6,
+      "tamanhoMB": 2.4,
       "miniatura": "miniaturas/btb_027.jpg",
       "pasta": "buttonbox/btb027/",
       "arquivos": [
@@ -1646,9 +1648,11 @@
         "pagina1.jpg",
         "pagina1_alavancas.png",
         "pagina1_apagada.jpg",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_neon_fundo.png",
+        "pagina1_neon_luz.png"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com fita RGB nos frisos: os botões do topo viraram COR (a última, AUTO, segue o modo de condução), EFEITO (fixa, respirando, correndo, piscando, arco-íris, reativa) e TEMA (presets prontos)."
     },
     {
       "id": "btb028",
@@ -1676,10 +1680,10 @@
       "nome": "BTB D4",
       "autor": "Cildo Jr",
       "descricao": "Série D, Euro Truck: 17 teclas com LED laranja que acende só com a função ativa, START ENGINE, interruptor de ignição com tampa e a chave que gira (OFF / ACC / ON / START) com o chaveiro balançando. Tudo apaga com a chave desligada.",
-      "versao": "1.2",
+      "versao": "1.3",
       "atualizado": "2026-12-07",
       "jogos": "ETS2 / ATS",
-      "tamanhoMB": 1.0,
+      "tamanhoMB": 1.2,
       "miniatura": "miniaturas/btb_029.jpg",
       "pasta": "buttonbox/btb029/",
       "arquivos": [
@@ -1687,9 +1691,11 @@
         "pagina1.jpg",
         "pagina1_apagada.jpg",
         "pagina1_chave.png",
-        "pagina1_icones.png"
+        "pagina1_icones.png",
+        "pagina1_neon_fundo.png",
+        "pagina1_neon_luz.png"
       ],
-      "novidades": "Iluminação revisada: os LEDs pintados acesos na arte foram apagados e só acendem com a função ativa; alerta, freios e botão do motor acendem na própria cor; logo sempre aceso com a chave desligada."
+      "novidades": "Agora com fita RGB na faixa laranja e 3 botões no topo: COR (a última, AUTO, segue o modo de condução), EFEITO (fixa, respirando, correndo, piscando, arco-íris, reativa) e TEMA (presets prontos)."
     },
     {
       "id": "btb030",
