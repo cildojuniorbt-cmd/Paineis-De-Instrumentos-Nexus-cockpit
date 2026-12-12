@@ -2016,8 +2016,8 @@
     "notas": "Novo mapa ROAD 3D: navegação 3D de caminhão com estrada, rota, próxima manobra, chegada e altitude (em Mapa, escolha entre ROAD 3D e Mapa clássico). Auto Hold: liga e desliga pela Central Nexus, pelo Button Box e pelo navegador (com o programa do PC atualizado). Pressão dos pneus no painel, com aviso quando o pneu é trocado. Painel e multimídia apagam com o caminhão desligado."
   },
   "programa": {
-    "versao": "1.9.25",
-    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.25.exe",
+    "versao": "1.9.27",
+    "instalador": "https://github.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/releases/download/Pain%C3%A9is/NexusCockpit_Setup_1.9.27.exe",
     "notas": "Multimídia e painel do caminhão agora aparecem sozinhos numa instalação nova, em caminhões originais e de mod (antes era preciso ensinar as telas em Avançado). Multimídia nova na cabine: tela inicial com mapa ROAD 3D, cartões, Controles com volume geral, do caminhão e da música, equalizador e brilho. Copiloto sem celular: aperte o botão e fale pelo microfone do PC. Comandos de voz: vidros, faróis, limpador, pisca-alerta, HUD, Auto Hold, câmera de ré e 'toca tal música no YouTube'. Câmera de ré mais estável. Sem o Edge, usa o Chrome ou o Brave. Correção do Auto Hold que não ligava em alguns PCs."
   },
   "mac": {
