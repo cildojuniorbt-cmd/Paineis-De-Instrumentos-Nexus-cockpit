@@ -1,5 +1,5 @@
 ﻿{
-  "versaoCatalogo": 7,
+  "versaoCatalogo": 8,
   "paineis": [
     {
       "id": "nexus_cockpit",
@@ -1093,6 +1093,34 @@
       "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.D10.simhubdash",
       "novidades": "Versão 1.0: painel novo. Precisa do app e do plugin novos.",
       "categoria": "Série D"
+    },
+    {
+      "id": "nexus_cockpit_e1",
+      "nome": "Nexus Cockpit E1",
+      "autor": "Cildo Jr",
+      "descricao": "Série E desenhada em vetor: moldura de metal, neon de dois tons, vidro com reflexo e placas em relevo desenhados pelo próprio app, nítidos em qualquer tela e com o arquivo leve. Comfort, Eco, Sport e Heavy, cada um com a página do painel e a do mapa ROAD 3D. O caminhão acende com o jogo (lanterna, farol, alto e auxiliares), as montanhas do Heavy andam, a luz corre pelas ondas do Eco e o neon do Sport acende com o acelerador. Marcha D no automático e só o número no manual.",
+      "versao": "1.0",
+      "atualizado": "2026-12-12",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 3.4,
+      "miniatura": "miniaturas/nexus_cockpit_e1.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.E1.simhubdash",
+      "novidades": "Versão 1.0: painel novo da Série E. Precisa do app novo.",
+      "categoria": "Série E"
+    },
+    {
+      "id": "nexus_cockpit_e2",
+      "nome": "Nexus Cockpit E2",
+      "autor": "Cildo Jr",
+      "descricao": "Série E no estilo montadora: preto de verdade, números finos e a cor do modo só no que está aceso. O caminhão vem de frente pela estrada, com as luzes acendendo com o jogo e os feixes dos faróis iluminando a neblina. Dois mostradores redondos (velocidade e giro com a marcha). Toque no meio: o mapa ROAD 3D ocupa a tela toda e os mostradores vão para os cantos. Toque no nome do modo para trocar entre Comfort, Eco, Sport e Heavy.",
+      "versao": "1.0",
+      "atualizado": "2026-12-12",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.1,
+      "miniatura": "miniaturas/nexus_cockpit_e2.jpg",
+      "arquivo": "https://raw.githubusercontent.com/cildojuniorbt-cmd/Paineis-De-Instrumentos-Nexus-cockpit/main/paineis/nexus_cockpit.E2.simhubdash",
+      "novidades": "Versão 1.0: painel novo da Série E. Precisa do app novo.",
+      "categoria": "Série E"
     },
     {
       "id": "nexus_cockpit_c10",
