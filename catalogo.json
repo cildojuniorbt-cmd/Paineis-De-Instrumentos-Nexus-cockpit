@@ -1,5 +1,5 @@
 ﻿{
-  "versaoCatalogo": 8,
+  "versaoCatalogo": 9,
   "paineis": [
     {
       "id": "nexus_cockpit",
@@ -2007,6 +2007,221 @@
         "pagina1_neon_orig.png"
       ],
       "novidades": "Novo na série D. Precisa do app novo (brilho, liga/desliga e velocidade da fita)."
+    },
+    {
+      "id": "btb039",
+      "nome": "BTB N1",
+      "autor": "Cildo Jr",
+      "descricao": "Linha N, Cyber Driver: moldura neon com cor e efeito no botãozinho discreto do canto (esquerdo = cor, bateria = efeito) e LIGHTS = brilho da fita; chave OFF / ACC / ON / START que gira a cada toque, ENGINE START, freios, 15 teclas acesas como na foto, 5 AUX e volume.",
+      "versao": "1.0",
+      "atualizado": "2026-12-21",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.6,
+      "miniatura": "miniaturas/btb_039.jpg",
+      "pasta": "buttonbox/btb039/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png",
+        "pagina1_neon_fundo.png",
+        "pagina1_neon_luz.png",
+        "pagina1_neon_orig.png"
+      ],
+      "novidades": "Nova linha N. Precisa do app novo (chave que gira a cada toque e botão da cor das luzes)."
+    },
+    {
+      "id": "btb040",
+      "nome": "BTB N2",
+      "autor": "Cildo Jr",
+      "descricao": "Linha N, Chrome & Custom: show truck vermelho e cromado; chave OFF / ACC / ON / START que gira a cada toque, ENGINE START, freios, 15 teclas com a luz dourada da foto, 5 AUX com LED, volume e DASH LIGHTS (troca a cor das luzes).",
+      "versao": "1.0",
+      "atualizado": "2026-12-21",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.3,
+      "miniatura": "miniaturas/btb_040.jpg",
+      "pasta": "buttonbox/btb040/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Nova linha N. Precisa do app novo (chave que gira a cada toque e botão da cor das luzes)."
+    },
+    {
+      "id": "btb041",
+      "nome": "BTB N3",
+      "autor": "Cildo Jr",
+      "descricao": "Linha N, E-Drive: caminhão elétrico branco e azul; seletor OFF / STANDBY / READY / DRIVE que gira a cada toque, POWER START, freios de alavanca, 18 teclas acesas como na foto, 5 AUX com LED, volume e HUD DISPLAY (troca a cor das luzes).",
+      "versao": "1.0",
+      "atualizado": "2026-12-21",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.2,
+      "miniatura": "miniaturas/btb_041.jpg",
+      "pasta": "buttonbox/btb041/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Nova linha N. Precisa do app novo (chave que gira a cada toque e botão da cor das luzes)."
+    },
+    {
+      "id": "btb042",
+      "nome": "BTB N4",
+      "autor": "Cildo Jr",
+      "descricao": "Linha N, Stealth Midnight: preto fosco com luz vermelha; chave OFF / ACC / ON / START que gira a cada toque, ENGINE START, freios, 20 teclas acesas como na foto, 5 AUX com LED, AUDIO e BRIGHTNESS (troca a cor das luzes).",
+      "versao": "1.0",
+      "atualizado": "2026-12-21",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 0.9,
+      "miniatura": "miniaturas/btb_042.jpg",
+      "pasta": "buttonbox/btb042/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Nova linha N. Precisa do app novo (chave que gira a cada toque e botão da cor das luzes)."
+    },
+    {
+      "id": "btb043",
+      "nome": "BTB N5",
+      "autor": "Cildo Jr",
+      "descricao": "Linha N, Desert Outlaw: cobre e couro, estilo ATS; chave OFF / ACC / ON / START que gira a cada toque, ENGINE START, freios, 18 teclas acesas como na foto, 5 AUX com LED, volume e CABIN LIGHTS (troca a cor das luzes).",
+      "versao": "1.0",
+      "atualizado": "2026-12-21",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.4,
+      "miniatura": "miniaturas/btb_043.jpg",
+      "pasta": "buttonbox/btb043/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Nova linha N. Precisa do app novo (chave que gira a cada toque e botão da cor das luzes)."
+    },
+    {
+      "id": "btb044",
+      "nome": "BTB N6",
+      "autor": "Cildo Jr",
+      "descricao": "Linha N, Nexus RGB: moldura arco-íris; toque no logo NEXUS para trocar a cor da fita e no giratório RGB FX para o efeito; chave OFF / ACC / ON / START que gira a cada toque, ENGINE START, freios, 18 teclas RGB acesas como na foto, 5 AUX e volume.",
+      "versao": "1.0",
+      "atualizado": "2026-12-21",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.8,
+      "miniatura": "miniaturas/btb_044.jpg",
+      "pasta": "buttonbox/btb044/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png",
+        "pagina1_neon_fundo.png",
+        "pagina1_neon_luz.png",
+        "pagina1_neon_orig.png"
+      ],
+      "novidades": "Nova linha N. Precisa do app novo (chave que gira a cada toque e botão da cor das luzes)."
+    },
+    {
+      "id": "btb045",
+      "nome": "BTB N7",
+      "autor": "Cildo Jr",
+      "descricao": "Linha N, Tactical Truck: verde militar; chave OFF / ACC / ON / START que gira a cada toque, ENGINE START com tampa, freios, 15 teclas acesas como na foto, 5 AUX com capa vermelha, volume e NIGHT PANEL (troca a cor das luzes).",
+      "versao": "1.0",
+      "atualizado": "2026-12-21",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.2,
+      "miniatura": "miniaturas/btb_045.jpg",
+      "pasta": "buttonbox/btb045/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Nova linha N. Precisa do app novo (chave que gira a cada toque e botão da cor das luzes)."
+    },
+    {
+      "id": "btb046",
+      "nome": "BTB N8",
+      "autor": "Cildo Jr",
+      "descricao": "Linha N, Euro Truck: cockpit moderno em fibra de carbono; chave OFF / ACC / ON / START que gira a cada toque, ENGINE START, freios, 18 teclas (cruise SET+/SET−/RESUME, câmeras e QUICK SAVE), 5 AUX com LED, volume e HUD BRIGHTNESS (troca a cor das luzes).",
+      "versao": "1.0",
+      "atualizado": "2026-12-21",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.3,
+      "miniatura": "miniaturas/btb_046.jpg",
+      "pasta": "buttonbox/btb046/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Nova linha N. Precisa do app novo (chave que gira a cada toque e botão da cor das luzes)."
+    },
+    {
+      "id": "btb047",
+      "nome": "BTB N9",
+      "autor": "Cildo Jr",
+      "descricao": "Linha N, Vintage Trucker: madeira e latão com teclas de luz quente; chave OFF / ACC / ON / START que gira a cada toque, START ENGINE, freios, 15 teclas, 5 AUX de latão, volume e INSTRUMENT LIGHTS (troca a cor das luzes).",
+      "versao": "1.0",
+      "atualizado": "2026-12-21",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.7,
+      "miniatura": "miniaturas/btb_047.jpg",
+      "pasta": "buttonbox/btb047/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Nova linha N. Precisa do app novo (chave que gira a cada toque e botão da cor das luzes)."
+    },
+    {
+      "id": "btb048",
+      "nome": "BTB N10",
+      "autor": "Cildo Jr",
+      "descricao": "Linha N, Heavy Haul: industrial amarelo; chave OFF / ACC / ON / START que gira a cada toque, ENGINE START com proteção, freios, 19 teclas acesas como na foto (a tecla em branco do lado troca a cor das luzes), 5 AUX com proteção e LED, volume e DASH DIMMER.",
+      "versao": "1.0",
+      "atualizado": "2026-12-21",
+      "jogos": "ETS2 / ATS",
+      "tamanhoMB": 1.7,
+      "miniatura": "miniaturas/btb_048.jpg",
+      "pasta": "buttonbox/btb048/",
+      "arquivos": [
+        "layout.json",
+        "pagina1.jpg",
+        "pagina1_acesa.jpg",
+        "pagina1_alavancas.png",
+        "pagina1_apagada.jpg",
+        "pagina1_icones.png"
+      ],
+      "novidades": "Nova linha N. Precisa do app novo (chave que gira a cada toque e botão da cor das luzes)."
     }
   ],
   "app": {
